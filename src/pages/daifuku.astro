@@ -1,0 +1,199 @@
+---
+import BuyBox from '../components/BuyBox.astro';
+import PairCard from '../components/PairCard.astro';
+import PluginFrame from '../components/PluginFrame.astro';
+import ProductHero from '../components/ProductHero.astro';
+import TourCard from '../components/TourCard.astro';
+import Base from '../layouts/Base.astro';
+import { DAIFUKU_DESCRIPTION } from '../plugins/describe';
+import Daifuku, { DAIFUKU_SIZE } from '../plugins/daifuku/Daifuku';
+import { site } from '../site';
+
+const presets = [
+  ['House', 'Deep House'],
+  ['House', 'Piano House'],
+  ['House', 'Organ Stab'],
+  ['Lo-fi', 'Sunday Lo-fi'],
+  ['Pop', 'Pop Anthem'],
+  ['Synthwave', 'Night Drive'],
+  ['Ambient', 'Dreamy Dorian'],
+  ['Indie', 'Bright Mixo'],
+  ['Ballad', 'Rainy Piano'],
+];
+const tilts = ['-1deg', '1deg', '-0.5deg', '1.2deg', '-1.2deg', '0.6deg', '-0.8deg', '1deg', '-0.6deg'];
+const stroke = 'stroke: var(--line)';
+const keyChips = ['C', 'D', 'E', 'F', 'G'];
+const chords = [
+  [40, [80, 67, 54]],
+  [105, [80, 67, 54, 41]],
+  [170, [80, 67, 54, 41, 28]],
+  [235, [80, 67, 54, 41, 28, 15]],
+] as const;
+const dotColors = ['#C4B2FF', '#C4B2FF', '#C4B2FF', '#FF9EC0', '#FFE15A', '#9FE0C2'];
+---
+
+<Base title="daifuku, chords & melodies — notebook vsts" description="daifuku writes chord progressions, rhythms, melodies and basslines, then exports them as MIDI." page="daifuku">
+  <ProductHero
+    kind="daifuku"
+    tag="chords & melodies"
+    lead="Stuck on a loop? Pick a key, tap a few chords or roll a fresh progression. daifuku adds rhythm, a melody and a bassline, then exports it all as MIDI."
+    buyHref={site.checkout.daifuku || '#buy'}
+    buyLabel={`Buy daifuku — ${site.prices.daifuku}`}
+    inside={[
+      ['12', 'keys, 4 scales'],
+      ['5', 'chord colours, triad to 11th'],
+      ['8', 'rhythms, plus swing'],
+      ['4', 'melody shapes'],
+      ['4', 'bass patterns'],
+      ['9', 'genre presets'],
+    ]}
+    note={{ bg: '--n3', radius: '2px 22px 2px 2px', rotate: '-1.5deg', tapePeach: true, tapeRotate: '3deg' }}
+  />
+
+  <section id="look" aria-labelledby="look-h" class="wrap" style="padding-top: 48px; padding-bottom: 64px">
+    <div style="display: flex; flex-direction: column; gap: 8px; margin-bottom: 24px">
+      <h2 id="look-h" class="h-section">Up close</h2>
+      <p class="text">The full interface, with the Deep House preset loaded. It follows the page's light or dark theme.</p>
+    </div>
+    <PluginFrame width={DAIFUKU_SIZE.width} height={DAIFUKU_SIZE.height} maxScale={0.9} describe={DAIFUKU_DESCRIPTION} tapes={[
+        { style: 'top: -12px; left: -18px; width: 90px; transform: rotate(-28deg)' },
+        { peach: true, style: 'top: -12px; right: -18px; width: 90px; transform: rotate(28deg)' },
+      ]}>
+      <Daifuku />
+    </PluginFrame>
+  </section>
+
+  <section aria-labelledby="tour-h" class="wrap" style="padding-top: 48px; padding-bottom: 64px">
+    <h2 id="tour-h" class="h-section" style="margin-bottom: 36px">A quick tour</h2>
+    <div class="grid" style="--min: 320px">
+      <TourCard tint="l" radius="9px 5px 8px 4px" screenRadius="5px 4px 6px 3px" title="Key & scale" text="Any of the 12 keys, in major, minor, dorian or mixolydian. Every chord daifuku suggests fits.">
+        <svg width="100%" height="100%" viewBox="0 0 280 90" aria-hidden="true">
+          <g style="font-family: 'Kalam', cursive; font-size: 14px; font-weight: 700">
+            {
+              keyChips.map((k, i) => (
+                <>
+                  <rect x={14 + i * 42} y="10" width="38" height="30" rx="12" fill="none" stroke-width="2" stroke-dasharray="4 4" style={stroke} />
+                  <text x={33 + i * 42} y="30" text-anchor="middle" style="fill: var(--ink)">
+                    {k}
+                  </text>
+                </>
+              ))
+            }
+            <rect x="224" y="8" width="40" height="34" rx="13" fill="rgba(255,225,90,0.85)" stroke-width="2.2" transform="rotate(-5 244 25)" style={stroke}></rect>
+            <text x="244" y="30" text-anchor="middle" style="fill: #2B3A67">A</text>
+            <rect x="14" y="50" width="60" height="30" rx="12" fill="rgba(255,158,192,0.8)" stroke-width="2.2" style={stroke}></rect>
+            <text x="44" y="70" text-anchor="middle" style="fill: #2B3A67">minor</text>
+            <rect x="80" y="50" width="60" height="30" rx="12" fill="none" stroke-width="2" stroke-dasharray="4 4" style={stroke}></rect>
+            <text x="110" y="70" text-anchor="middle" style="fill: var(--ink)">major</text>
+            <rect x="146" y="50" width="60" height="30" rx="12" fill="none" stroke-width="2" stroke-dasharray="4 4" style={stroke}></rect>
+            <text x="176" y="70" text-anchor="middle" style="fill: var(--ink)">dorian</text>
+            <rect x="212" y="50" width="52" height="30" rx="12" fill="none" stroke-width="2" stroke-dasharray="4 4" style={stroke}></rect>
+            <text x="238" y="70" text-anchor="middle" style="fill: var(--ink)">mixo</text>
+          </g>
+        </svg>
+      </TourCard>
+
+      <TourCard tint="a" radius="5px 9px 4px 8px" title="Progression" text="Pick a bar, tap a chord. Or roll a whole new progression. 4 or 8 bars.">
+        <svg width="100%" height="100%" viewBox="0 0 280 90" aria-hidden="true">
+          <g style="font-family: 'Caveat', cursive; font-size: 30px; font-weight: 700">
+            <rect x="12" y="18" width="58" height="54" rx="6" stroke-width="2.2" style="fill: var(--sheet); stroke: var(--line)"></rect>
+            <text x="41" y="54" text-anchor="middle" style="fill: var(--ink)">I</text>
+            <rect x="78" y="18" width="58" height="54" rx="6" stroke-width="2.2" style="fill: var(--sheet); stroke: var(--line)"></rect>
+            <text x="107" y="54" text-anchor="middle" style="fill: var(--ink)">V</text>
+            <rect x="144" y="14" width="58" height="62" rx="6" fill="rgba(255,225,90,0.85)" stroke-width="2.6" transform="rotate(-3 173 45)" style={stroke}></rect>
+            <text x="173" y="54" text-anchor="middle" style="fill: #2B3A67">vi</text>
+            <rect x="210" y="18" width="58" height="54" rx="6" stroke-width="2.2" style="fill: var(--sheet); stroke: var(--line)"></rect>
+            <text x="239" y="54" text-anchor="middle" style="fill: var(--ink)">IV</text>
+          </g>
+        </svg>
+      </TourCard>
+
+      <TourCard tint="f" radius="9px 5px 8px 4px" screenRadius="6px 3px 5px 4px" title="Chord colour" text="Triads, sus, 7ths, 9ths or 11ths. Smooth voice leading, or the same shape on every root for house stabs.">
+        <svg width="100%" height="100%" viewBox="0 0 280 90" aria-hidden="true">
+          <g stroke-width="2" style={stroke}>
+            {chords.map(([cx, ys]) => ys.map((cy, i) => <circle cx={cx} cy={cy} r="7" fill={dotColors[i]} />))}
+          </g>
+        </svg>
+      </TourCard>
+
+      <TourCard tint="e" radius="4px 9px 6px 7px" screenRadius="4px 6px 3px 5px" title="Rhythm" text="Block, strum, pulse, offbeat, stab, 3-3-2, or arps up and up-down. Add swing, set the tempo.">
+        <svg width="100%" height="100%" viewBox="0 0 280 90" aria-hidden="true">
+          <g stroke-width="2" style={stroke}>
+            <rect x="12" y="26" width="44" height="38" rx="5" fill="#9FE0C2"></rect>
+            <rect x="62" y="34" width="10" height="22" rx="3" fill="none" stroke-dasharray="3 3"></rect>
+            <rect x="78" y="26" width="44" height="38" rx="5" fill="#9FE0C2"></rect>
+            <rect x="128" y="34" width="10" height="22" rx="3" fill="none" stroke-dasharray="3 3"></rect>
+            <rect x="144" y="26" width="28" height="38" rx="5" fill="#9FE0C2"></rect>
+            <rect x="178" y="34" width="10" height="22" rx="3" fill="none" stroke-dasharray="3 3"></rect>
+            <rect x="194" y="26" width="44" height="38" rx="5" fill="#9FE0C2"></rect>
+            <rect x="244" y="26" width="24" height="38" rx="5" fill="#FF9EC0"></rect>
+          </g>
+        </svg>
+      </TourCard>
+
+      <TourCard tint="b" radius="8px 4px 9px 5px" screenRadius="6px 3px 5px 4px" title="Melody + bass" text="Melodies that rise, fall, wave or wander, with an optional 1- or 2-bar repeat. Bass on the root, offbeat, octaves or rolling.">
+        <svg width="100%" height="100%" viewBox="0 0 280 90" aria-hidden="true">
+          <path d="M14 52 C 40 14, 66 14, 92 40 S 144 70, 170 34 S 230 10, 266 30" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="2 6" style={stroke}></path>
+          <g stroke-width="2" style={stroke}>
+            {[[14, 52], [52, 25], [92, 40], [130, 58], [170, 34], [214, 18], [266, 30]].map(([cx, cy]) => <circle cx={cx} cy={cy} r="6" fill="#9CC8FF" />)}
+            {[14, 84, 154, 224].map((x) => <rect x={x} y="76" width="30" height="8" rx="3" fill="#FFB59A" />)}
+          </g>
+        </svg>
+      </TourCard>
+
+      <TourCard note={{ bg: '--n1', rotate: '0.8deg' }} radius="2px 2px 18px 2px" title="Piano roll + export" text="See every note on the piano roll. Save chords and melody as one .mid for any instrument.">
+        <div style="flex: 1; height: 88px; box-sizing: border-box; background-color: #FFFEFA; background-image: linear-gradient(#E6EDF5 1px, transparent 1px), linear-gradient(90deg, #E6EDF5 1px, transparent 1px); background-size: 12px 12px; border: 2px solid #2B3A67; border-radius: 3px 6px 4px 5px; overflow: hidden">
+          <svg width="100%" height="100%" viewBox="0 0 200 84" preserveAspectRatio="none" aria-hidden="true">
+            <g fill="#C4B2FF" stroke="#2B3A67" stroke-width="1.6">
+              <rect x="4" y="56" width="44" height="8" rx="2"></rect><rect x="4" y="44" width="44" height="8" rx="2"></rect>
+              <rect x="52" y="60" width="44" height="8" rx="2"></rect><rect x="52" y="48" width="44" height="8" rx="2"></rect>
+              <rect x="100" y="52" width="44" height="8" rx="2"></rect><rect x="100" y="40" width="44" height="8" rx="2"></rect>
+              <rect x="148" y="56" width="48" height="8" rx="2"></rect><rect x="148" y="44" width="48" height="8" rx="2"></rect>
+            </g>
+            <g fill="#FF9EC0" stroke="#2B3A67" stroke-width="1.6">
+              <rect x="6" y="20" width="18" height="7" rx="2"></rect><rect x="30" y="12" width="14" height="7" rx="2"></rect>
+              <rect x="56" y="18" width="24" height="7" rx="2"></rect><rect x="104" y="8" width="18" height="7" rx="2"></rect>
+              <rect x="128" y="16" width="14" height="7" rx="2"></rect><rect x="152" y="24" width="30" height="7" rx="2"></rect>
+            </g>
+          </svg>
+        </div>
+        <svg width="58" height="72" viewBox="0 0 58 72" aria-hidden="true" style="flex: none">
+          <path d="M6 4 L38 4 L52 18 L52 68 L6 68 Z M38 4 L38 18 L52 18" fill="#FFFEFA" stroke="#2B3A67" stroke-width="2.2" stroke-linejoin="round"></path>
+          <text x="29" y="50" text-anchor="middle" style="fill: #2B3A67; font-family: 'Caveat', cursive; font-weight: 700; font-size: 18px">.mid</text>
+        </svg>
+      </TourCard>
+    </div>
+  </section>
+
+  <section aria-labelledby="presets-h" class="wrap" style="padding-top: 40px; padding-bottom: 56px">
+    <h2 id="presets-h" class="hand" style="margin: 0 0 24px; font-size: clamp(40px, 4.4vw, 56px); line-height: 1">Start from a preset</h2>
+    <ul class="presets">
+      {
+        presets.map(([tag, name], i) => (
+          <li style={`transform: rotate(${tilts[i]})`}>
+            <span class="preset-tag">{tag}</span>
+            <span class="hand" style="font-size: 28px; line-height: 1">
+              {name}
+            </span>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <BuyBox
+    product="daifuku"
+    rotate="0.6deg"
+    tape={{ peach: false, rotate: '-6deg' }}
+    details={[
+      ['Formats', site.formats],
+      ['Systems', site.systems],
+      ['Output', '.mid file: chords + melody'],
+      ['Presets', '9, across house, lo-fi, pop and more'],
+      ['Themes', 'light + dark'],
+      ['Download', site.download],
+    ]}
+  />
+
+  <PairCard other="mochi" text="Drop daifuku's .mid on mochi and your chords come out soft and pastel." />
+</Base>

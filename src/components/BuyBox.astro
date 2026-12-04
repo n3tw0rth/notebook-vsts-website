@@ -1,0 +1,46 @@
+---
+import { url } from '../lib/url';
+import { site } from '../site';
+
+// Product page "Take X home": spec list + price card.
+interface Props {
+  product: 'mochi' | 'daifuku';
+  details: Array<[string, string]>;
+  rotate: string;
+  tape: { peach: boolean; rotate: string };
+}
+const { product, details, rotate, tape } = Astro.props;
+const buyHref = site.checkout[product] || '#buy';
+---
+
+<section id="buy" aria-labelledby="buy-h" class="wrap" style="padding-top: 48px; padding-bottom: 64px">
+  <h2 id="buy-h" class="h-section" style="margin-bottom: 32px">Take {product} home</h2>
+  <div class="grid" style="--min: 420px; --gap: 32px; align-items: start">
+    <div class="card" style="padding: 26px 28px; background: var(--sheet); border-radius: 6px 10px 7px 9px; box-shadow: 0 4px 0 var(--shadow)">
+      <h3 class="hand" style="margin: 0 0 12px; font-size: 34px; line-height: 1">the details</h3>
+      <dl class="details">
+        {
+          details.map(([k, v]) => (
+            <>
+              <dt>{k}</dt>
+              <dd>{v}</dd>
+            </>
+          ))
+        }
+      </dl>
+    </div>
+    <div
+      class="card tint-l"
+      style={`padding: 30px 28px; display: flex; flex-direction: column; gap: 16px; background: var(--c-l); border-width: 2.5px; border-radius: 10px 6px 9px 7px; box-shadow: 0 6px 0 var(--shadow); transform: rotate(${rotate})`}>
+      <span aria-hidden="true" class:list={['tape', { 'tape--peach': tape.peach }]} style={`top: -12px; right: 30px; width: 90px; transform: rotate(${tape.rotate})`}></span>
+      <span class="hand" style="font-size: 64px; line-height: 1"><span class="hl">{site.prices[product]}</span></span>
+      <p style="margin: 0; font-size: 18px; line-height: 1.45">One-time price. {site.licenseTerms}. {site.updatesPolicy}.</p>
+      <a href={buyHref} class="btn btn--cta btn--block">buy {product}</a>
+      <a href={url('#bundle')} style="align-self: center; padding: 8px 0; font-size: 18px">or get both plugins — {site.prices.bundle}</a>
+      <p style="margin: 0; display: flex; align-items: center; gap: 8px; font-size: 15px; line-height: 1.4">
+        <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" style="flex: none"><path d="M6 11 V8 A6 6 0 0 1 18 8 V11 M5 11 H19 V21 H5 Z" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="stroke: var(--line)"></path></svg>
+        Checkout by {site.paymentProvider} · {site.refundPolicy}
+      </p>
+    </div>
+  </div>
+</section>

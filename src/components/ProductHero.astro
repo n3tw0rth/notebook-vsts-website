@@ -1,0 +1,56 @@
+---
+import { url } from '../lib/url';
+import Sweet from './art/Sweet.astro';
+
+// Product page hero: mascot + name on the left, a "what's inside" sticky note on the right.
+interface Props {
+  kind: 'mochi' | 'daifuku';
+  tag: string;
+  lead: string;
+  buyHref: string;
+  buyLabel: string;
+  inside: Array<[string, string]>;
+  /** Sticky note colour token, corner and tilt. */
+  note: { bg: string; radius: string; rotate: string; tapePeach: boolean; tapeRotate: string };
+}
+const { kind, tag, lead, buyHref, buyLabel, inside, note } = Astro.props;
+---
+
+<section aria-labelledby="hero-h" class="wrap grid" style="--min: 440px; --gap: 48px; align-items: center; padding-top: 24px; padding-bottom: 64px">
+  <div class="stack" style="gap: 20px">
+    <a href={url()} style="padding: 8px 0; font-size: 17px">← all sweets</a>
+    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 18px">
+      <Sweet kind={kind} size={110} stroke={1.6} cheeks />
+      <div style="display: flex; flex-direction: column; gap: 6px">
+        <h1 id="hero-h" class="hand" style="margin: 0; font-size: clamp(60px, 10vw, 136px); line-height: 0.8; transform: rotate(-2deg)">{kind}</h1>
+        <span class="tag" style="align-self: flex-start; padding: 4px 12px; font-size: 17px">{tag}</span>
+      </div>
+    </div>
+    <p class="lead">{lead}</p>
+    <div style="display: flex; flex-wrap: wrap; gap: 14px">
+      <a href={buyHref} class="btn btn--cta" style="padding: 0 26px">{buyLabel}</a>
+      <a href="#look" class="btn btn--soft">
+        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 4 A6.5 6.5 0 1 1 10.5 17 A6.5 6.5 0 1 1 10.5 4 Z M15.5 15.5 L20.5 20.5" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="stroke: var(--line)"></path></svg>
+        See it up close
+      </a>
+    </div>
+  </div>
+  <div
+    class="note note-card"
+    style={`position: relative; justify-self: center; width: 100%; max-width: 440px; padding: 34px 32px 30px; background: var(${note.bg}); border-radius: ${note.radius}; box-shadow: 0 8px 14px var(--shadow); transform: rotate(${note.rotate})`}>
+    <span aria-hidden="true" class:list={['tape', { 'tape--peach': note.tapePeach }]} style={`top: -12px; left: 50%; width: 100px; margin-left: -50px; transform: rotate(${note.tapeRotate})`}></span>
+    <h2 class="hand" style="margin: 0 0 14px; font-size: 38px; line-height: 1">what's inside</h2>
+    <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 19px; line-height: 1.3">
+      {
+        inside.map(([n, text]) => (
+          <li style="display: flex; gap: 14px; align-items: baseline">
+            <span class="hand" style="width: 34px; flex: none; text-align: right; font-size: 32px; line-height: 1">
+              {n}
+            </span>
+            <span>{text}</span>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</section>

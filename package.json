@@ -1,0 +1,15 @@
+{
+  "name": "mochi-daifuku-website",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@astrojs/preact": "6.1.6",
+    "astro": "7.4.13",
+    "preact": "11.2.0"
+  }
+}

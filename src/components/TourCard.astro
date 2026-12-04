@@ -1,0 +1,45 @@
+---
+// One card in "A quick tour". The illustration goes in the default slot.
+// tint = a | b | f | e | l for a coloured card, or omit and pass note for a sticky note.
+interface Props {
+  title: string;
+  text: string;
+  radius: string;
+  tint?: 'a' | 'b' | 'f' | 'e' | 'l';
+  note?: { bg: string; rotate: string };
+  /** Wrap the illustration in the grid-paper screen. */
+  screen?: boolean;
+  screenRadius?: string;
+}
+const { title, text, radius, tint, note, screen = true, screenRadius = '3px 6px 4px 5px' } = Astro.props;
+---
+
+{
+  note ? (
+    <article class="note note-card" style={`padding: 22px; display: flex; flex-direction: column; gap: 12px; background: var(${note.bg}); border-radius: ${radius}; transform: rotate(${note.rotate})`}>
+      <div style="height: 96px; display: flex; align-items: center; justify-content: center; gap: 14px">
+        <slot />
+      </div>
+      <h3 class="hand" style="margin: 0; font-size: 32px; line-height: 1">
+        {title}
+      </h3>
+      <p style="margin: 0; font-size: 18px; line-height: 1.45">{text}</p>
+    </article>
+  ) : (
+    <article
+      class={`card tint-${tint}`}
+      style={`padding: 22px; display: flex; flex-direction: column; gap: 12px; background: var(--c-${tint}); border-radius: ${radius}; box-shadow: 0 4px 0 var(--shadow)`}>
+      {screen ? (
+        <div class="screen" style={`border-radius: ${screenRadius}`}>
+          <slot />
+        </div>
+      ) : (
+        <slot />
+      )}
+      <h3 class="hand" style="margin: 0; font-size: 32px; line-height: 1">
+        <span class="hl">{title}</span>
+      </h3>
+      <p style="margin: 0; font-size: 18px; line-height: 1.45">{text}</p>
+    </article>
+  )
+}

@@ -1,0 +1,56 @@
+---
+import { site } from '../site';
+---
+
+<section aria-labelledby="news-h" class="wrap" style="padding-top: 48px; padding-bottom: 80px">
+  <div
+    class="card tint-f"
+    style="padding: 40px 36px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px 40px; background: var(--c-f); border-radius: 8px 12px 6px 10px">
+    <span aria-hidden="true" class="tape" style="top: -12px; left: 40px; width: 96px; transform: rotate(-4deg)"></span>
+    <div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 8px">
+      <h2 id="news-h" class="hand" style="margin: 0; font-size: 44px; line-height: 1">Get a note when new sweets drop</h2>
+      <p style="margin: 0; font-size: 18px; line-height: 1.5">New plugins, preset packs and updates. A few emails a year.</p>
+    </div>
+    <form class="news-form" data-news-form data-endpoint={site.newsletterEndpoint}>
+      <div class="news-field">
+        <label for="news-email">your email</label>
+        <input id="news-email" type="email" name="email" required autocomplete="email" placeholder="you@example.com" />
+      </div>
+      <button type="submit" class="btn btn--cta btn--md" style="height: 52px; min-height: 52px; box-shadow: 0 3px 0 var(--shadow)">sign me up</button>
+      <p>We only use it for these emails. <a href={site.links.privacy}>Privacy policy</a></p>
+      <p data-news-error role="alert" hidden></p>
+    </form>
+    <p class="news-done" data-news-done role="status" hidden>Thanks! Check your inbox to confirm.</p>
+  </div>
+</section>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('[data-news-form]');
+  const done = document.querySelector<HTMLElement>('[data-news-done]');
+  const error = document.querySelector<HTMLElement>('[data-news-error]');
+
+  form?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (!done || !error) return;
+    const endpoint = form.dataset.endpoint;
+    error.hidden = true;
+    if (!endpoint) {
+      error.textContent = "Sign-up isn't connected yet. Please check back soon.";
+      error.hidden = false;
+      return;
+    }
+    const button = form.querySelector('button');
+    if (button) button.disabled = true;
+    try {
+      const res = await fetch(endpoint, { method: 'POST', body: new FormData(form) });
+      if (!res.ok) throw new Error(String(res.status));
+      form.hidden = true;
+      done.hidden = false;
+    } catch {
+      error.textContent = "That didn't go through. Please try again in a moment.";
+      error.hidden = false;
+    } finally {
+      if (button) button.disabled = false;
+    }
+  });
+</script>

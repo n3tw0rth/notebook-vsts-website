@@ -1,0 +1,64 @@
+---
+import Daifuku, { DAIFUKU_SIZE } from '../plugins/daifuku/Daifuku';
+import Mochi, { MOCHI_SIZE } from '../plugins/mochi/Mochi';
+import { MOCHI_DESCRIPTION, DAIFUKU_DESCRIPTION } from '../plugins/describe';
+import PluginFrame from './PluginFrame.astro';
+
+// Home page "Take a closer look": tabs switch between pictures of the two plugins.
+// The default slot holds the section heading and intro.
+
+const BODY = 'M6 25 C 4 13, 13 5, 23 5 C 34 5, 40 13, 39 24 C 38 34, 30 39, 21 39 C 12 39, 7 33, 6 25 Z';
+const tapes = [
+  { style: 'top: -12px; left: -18px; width: 90px; transform: rotate(-28deg)' },
+  { peach: true, style: 'bottom: -10px; right: -18px; width: 90px; transform: rotate(-28deg)' },
+];
+---
+
+<div data-showcase>
+  <div class="try-head">
+    <slot />
+    <div role="group" aria-label="Choose a plugin" class="try-tabs">
+      {
+        [
+          ['mochi', '#FFC2D6'],
+          ['daifuku', '#CFE6FF'],
+        ].map(([name, fill], i) => (
+          <button type="button" class="try-tab" data-tab={name} aria-pressed={i === 0 ? 'true' : 'false'}>
+            <svg width="26" height="26" viewBox="0 0 44 44" aria-hidden="true">
+              <path d={BODY} fill={fill} stroke-width="2.5" style="stroke: var(--line)" />
+              <circle cx="16" cy="21" r="2.4" fill="#2B3A67" />
+              <circle cx="28" cy="21" r="2.4" fill="#2B3A67" />
+            </svg>
+            {name}
+          </button>
+        ))
+      }
+    </div>
+  </div>
+
+  <div data-panel="mochi">
+    <PluginFrame width={MOCHI_SIZE.width} height={MOCHI_SIZE.height} maxScale={0.8} label="mochi · pastel synth" describe={MOCHI_DESCRIPTION} tapes={tapes}>
+      <Mochi />
+    </PluginFrame>
+    <p class="try-hint">A filter you steer with a star, two oscillators, envelope, LFO and three sticky-note effects</p>
+  </div>
+  <div data-panel="daifuku" hidden>
+    <PluginFrame width={DAIFUKU_SIZE.width} height={DAIFUKU_SIZE.height} maxScale={0.8} label="daifuku · chords & melodies" describe={DAIFUKU_DESCRIPTION} tapes={tapes}>
+      <Daifuku />
+    </PluginFrame>
+    <p class="try-hint">Key and scale, chord pads, piano roll, rhythm, melody, and one-click MIDI export</p>
+  </div>
+</div>
+
+<script>
+  for (const root of document.querySelectorAll<HTMLElement>('[data-showcase]')) {
+    const tabs = [...root.querySelectorAll<HTMLButtonElement>('[data-tab]')];
+    const panels = [...root.querySelectorAll<HTMLElement>('[data-panel]')];
+    for (const tab of tabs) {
+      tab.addEventListener('click', () => {
+        for (const t of tabs) t.setAttribute('aria-pressed', String(t === tab));
+        for (const p of panels) p.hidden = p.dataset.panel !== tab.dataset.tab;
+      });
+    }
+  }
+</script>

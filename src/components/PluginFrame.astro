@@ -1,0 +1,67 @@
+---
+// A paper sheet that shows a plugin UI as a picture: the real markup, rendered at build time,
+// made inert (no clicks, no focus) and scaled to fit the page. Screen readers get `describe`.
+interface Props {
+  width: number;
+  height: number;
+  maxScale: number;
+  describe: string;
+  /** Window title bar with three dots; leave out for no bar. */
+  label?: string;
+  tapes: Array<{ style: string; peach?: boolean }>;
+}
+const { width, height, maxScale, describe, label, tapes } = Astro.props;
+
+const CHROME = 28; // sheet padding + borders around the scaled view (keep in sync with the script)
+const w = Math.round(width * maxScale);
+const h = Math.round(height * maxScale);
+---
+
+<div class="pw-frame" data-pw data-w={width} data-h={height} data-max={maxScale}>
+  <div class="pw-sheet" style={`width: ${w + CHROME}px`}>
+    {tapes.map((t) => <span aria-hidden="true" class:list={['tape', { 'tape--peach': t.peach }]} style={t.style} />)}
+    {
+      label && (
+        <div class="pw-bar">
+          <svg width="56" height="16" viewBox="0 0 56 16" aria-hidden="true">
+            <circle cx="8" cy="8" r="5.5" fill="#FF9EC0" stroke-width="1.8" style="stroke: var(--line)" />
+            <circle cx="27" cy="8" r="5.5" fill="#FFE15A" stroke-width="1.8" style="stroke: var(--line)" />
+            <circle cx="46" cy="8" r="5.5" fill="#9FE0C2" stroke-width="1.8" style="stroke: var(--line)" />
+          </svg>
+          <span>{label}</span>
+        </div>
+      )
+    }
+    <div class="pw-view" role="img" aria-label={describe} style={`width: ${w}px; height: ${h}px`}>
+      <div class="pw-stage" inert style={`width: ${width}px; height: ${height}px; transform: scale(${maxScale})`}>
+        <slot />
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  // Fit each sheet to its column. Hidden sheets (inactive tabs) refit when they are shown.
+  const CHROME = 28;
+  const PAD = 40; // .pw-frame horizontal padding
+  for (const el of document.querySelectorAll<HTMLElement>('[data-pw]')) {
+    const sheet = el.querySelector<HTMLElement>('.pw-sheet');
+    const view = el.querySelector<HTMLElement>('.pw-view');
+    const stage = el.querySelector<HTMLElement>('.pw-stage');
+    if (!sheet || !view || !stage) continue;
+    const width = Number(el.dataset.w);
+    const height = Number(el.dataset.h);
+    const max = Number(el.dataset.max);
+    const fit = () => {
+      const avail = el.clientWidth - PAD - CHROME;
+      if (avail <= 0) return;
+      const s = Math.min(max, avail / width);
+      sheet.style.width = `${Math.round(width * s) + CHROME}px`;
+      view.style.width = `${Math.round(width * s)}px`;
+      view.style.height = `${Math.round(height * s)}px`;
+      stage.style.transform = `scale(${s})`;
+    };
+    if (typeof ResizeObserver !== 'undefined') new ResizeObserver(fit).observe(el);
+    fit();
+  }
+</script>

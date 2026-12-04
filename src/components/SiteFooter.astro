@@ -1,0 +1,23 @@
+---
+import { url } from '../lib/url';
+import { site } from '../site';
+import Logo from './art/Logo.astro';
+
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div style="display: flex; align-items: center; gap: 12px">
+      <Logo smile={false} />
+      <span style="font-size: 16px; line-height: 1.3">© {year} {site.studio}</span>
+    </div>
+    <nav aria-label="Footer" class="footer-links">
+      <a href={url('mochi/')}>mochi</a>
+      <a href={url('daifuku/')}>daifuku</a>
+      <a href={site.links.support}>support</a>
+      <a href={site.links.privacy}>privacy</a>
+      <a href={site.links.terms}>terms</a>
+    </nav>
+  </div>
+</footer>
