@@ -1,0 +1,156 @@
+{
+  "id": "konpeito",
+  "title": "konpeito: seed synth",
+  "tag": "seed synth",
+  "lead": "Every number is a sound. Roll a seed and konpeito builds a whole patch from it. Mutate the ones you like, blend two together, and star your favourites.",
+  "titleSize": "clamp(80px, 10vw, 136px)",
+  "heroCta": "Buy konpeito for {price}",
+  "note": {
+    "bg": "--n1",
+    "radius": "2px 2px 22px 2px",
+    "rotate": "1.2deg",
+    "tapePeach": false,
+    "tapeRotate": "-3deg"
+  },
+  "face": {
+    "viewBox": "-2 0 50 46",
+    "inner": "<path d=\"M11.6 34.1 Q14.5 36.0 11.6 37.9 Q12.3 41.3 8.9 40.6 Q7.0 43.5 5.1 40.6 Q1.7 41.3 2.4 37.9 Q-0.5 36.0 2.4 34.1 Q1.7 30.7 5.1 31.4 Q7.0 28.5 8.9 31.4 Q12.3 30.7 11.6 34.1 Z\" fill=\"#FFE08A\" stroke-width=\"1.6\" stroke-linejoin=\"round\" style=\"stroke: var(--line)\"></path><path d=\"M43.6 31.9 Q47.0 34.0 43.6 36.1 Q44.9 39.8 41.0 39.2 Q39.6 42.9 37.0 39.9 Q33.5 41.8 33.4 37.9 Q29.5 37.1 32.0 34.0 Q29.5 30.9 33.4 30.1 Q33.5 26.2 37.0 28.1 Q39.6 25.1 41.0 28.8 Q44.9 28.2 43.6 31.9 Z\" fill=\"#B9E4B0\" stroke-width=\"1.6\" stroke-linejoin=\"round\" style=\"stroke: var(--line)\"></path><path d=\"M32.6 16.6 Q39.0 20.0 32.6 23.4 Q36.5 29.5 29.2 29.2 Q29.5 36.5 23.4 32.6 Q20.0 39.0 16.6 32.6 Q10.5 36.5 10.8 29.2 Q3.5 29.5 7.4 23.4 Q1.0 20.0 7.4 16.6 Q3.5 10.5 10.8 10.8 Q10.5 3.5 16.6 7.4 Q20.0 1.0 23.4 7.4 Q29.5 3.5 29.2 10.8 Q36.5 10.5 32.6 16.6 Z\" fill=\"#FFB3CC\" stroke-width=\"2\" stroke-linejoin=\"round\" style=\"stroke: var(--line)\"></path><circle cx=\"17\" cy=\"19\" r=\"1.3\" fill=\"#2B3A67\"></circle><circle cx=\"23\" cy=\"19\" r=\"1.3\" fill=\"#2B3A67\"></circle><path d=\"M17.5 22.5 Q20 24.4 22.5 22.5\" fill=\"none\" stroke=\"#2B3A67\" stroke-width=\"1.5\" stroke-linecap=\"round\"></path><path d=\"M12 14 Q14 11 17 11\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\"0.8\"></path>"
+  },
+  "inside": [
+    [
+      "4B+",
+      "seeds, each its own sound"
+    ],
+    [
+      "6",
+      "categories, bass to fx"
+    ],
+    [
+      "4",
+      "macros that stay put"
+    ],
+    [
+      "1",
+      "press to mutate"
+    ],
+    [
+      "2",
+      "seeds blended into one"
+    ],
+    [
+      "2",
+      "themes: light + dark"
+    ]
+  ],
+  "lookText": "The whole plugin on one notebook page, in light or dark.",
+  "lookTapes": [
+    {
+      "peach": true,
+      "style": "top: -12px; left: -18px; width: 90px; transform: rotate(-28deg)"
+    },
+    {
+      "peach": false,
+      "style": "top: -12px; right: -18px; width: 90px; transform: rotate(28deg)"
+    }
+  ],
+  "tour": [
+    {
+      "title": "Seeds",
+      "text": "Roll a random seed or type a number. Narrow it to bass, lead, pad, pluck, keys or fx.",
+      "radius": "5px 9px 4px 8px",
+      "tint": "l",
+      "screenRadius": "4px 9px 6px 7px",
+      "art": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 90\" aria-hidden=\"true\"><text x=\"140\" y=\"26\" text-anchor=\"middle\" style=\"fill: var(--ink); font-family: 'Kalam', cursive; font-size: 13px\">seed no.</text><text x=\"140\" y=\"64\" text-anchor=\"middle\" style=\"fill: var(--ink); font-family: 'Caveat', cursive; font-weight: 700; font-size: 38px\">3 141 592 653</text><path d=\"M60 74 C 110 80, 170 70, 220 76\" fill=\"none\" stroke=\"#FFE15A\" stroke-width=\"5\" stroke-linecap=\"round\" opacity=\"0.9\"></path></svg>"
+    },
+    {
+      "title": "Peek",
+      "text": "See what the seed built, read-only, so you know why it sounds the way it does.",
+      "radius": "9px 5px 8px 4px",
+      "tint": "f",
+      "screenRadius": "8px 4px 9px 5px",
+      "art": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 90\" aria-hidden=\"true\"><rect x=\"20\" y=\"12\" width=\"240\" height=\"12\" rx=\"6\" fill=\"none\" stroke-width=\"1.8\" stroke-dasharray=\"4 4\" style=\"stroke: var(--line)\"></rect><rect x=\"20\" y=\"12\" width=\"170\" height=\"12\" rx=\"6\" fill=\"#C4B2FF\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></rect><rect x=\"20\" y=\"30\" width=\"240\" height=\"12\" rx=\"6\" fill=\"none\" stroke-width=\"1.8\" stroke-dasharray=\"4 4\" style=\"stroke: var(--line)\"></rect><rect x=\"20\" y=\"30\" width=\"96\" height=\"12\" rx=\"6\" fill=\"#C4B2FF\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></rect><rect x=\"20\" y=\"48\" width=\"240\" height=\"12\" rx=\"6\" fill=\"none\" stroke-width=\"1.8\" stroke-dasharray=\"4 4\" style=\"stroke: var(--line)\"></rect><rect x=\"20\" y=\"48\" width=\"210\" height=\"12\" rx=\"6\" fill=\"#C4B2FF\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></rect><rect x=\"20\" y=\"66\" width=\"240\" height=\"12\" rx=\"6\" fill=\"none\" stroke-width=\"1.8\" stroke-dasharray=\"4 4\" style=\"stroke: var(--line)\"></rect><rect x=\"20\" y=\"66\" width=\"130\" height=\"12\" rx=\"6\" fill=\"#C4B2FF\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></rect></svg>"
+    },
+    {
+      "title": "Mutate",
+      "text": "A cousin of the current sound, a bit different each press. Undo if you liked the last one better.",
+      "radius": "4px 9px 6px 7px",
+      "tint": "a",
+      "screenRadius": "6px 8px 5px 9px",
+      "art": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 90\" aria-hidden=\"true\"><g transform=\"translate(46 8) scale(1.85)\"><path d=\"M32.6 16.6 Q39.0 20.0 32.6 23.4 Q36.5 29.5 29.2 29.2 Q29.5 36.5 23.4 32.6 Q20.0 39.0 16.6 32.6 Q10.5 36.5 10.8 29.2 Q3.5 29.5 7.4 23.4 Q1.0 20.0 7.4 16.6 Q3.5 10.5 10.8 10.8 Q10.5 3.5 16.6 7.4 Q20.0 1.0 23.4 7.4 Q29.5 3.5 29.2 10.8 Q36.5 10.5 32.6 16.6 Z\" fill=\"#FFB3CC\" stroke-width=\"2\" vector-effect=\"non-scaling-stroke\" stroke-linejoin=\"round\" style=\"stroke: var(--line)\"></path></g><path d=\"M124 30 C 140 16, 152 16, 166 30\" fill=\"none\" stroke-width=\"2.2\" stroke-linecap=\"round\" style=\"stroke: var(--line)\"></path><path d=\"M158 24 L167 31 L157 35\" fill=\"none\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"stroke: var(--line)\"></path><g transform=\"translate(168 12) rotate(14 37 37) scale(1.75)\"><path d=\"M32.6 16.6 Q39.0 20.0 32.6 23.4 Q36.5 29.5 29.2 29.2 Q29.5 36.5 23.4 32.6 Q20.0 39.0 16.6 32.6 Q10.5 36.5 10.8 29.2 Q3.5 29.5 7.4 23.4 Q1.0 20.0 7.4 16.6 Q3.5 10.5 10.8 10.8 Q10.5 3.5 16.6 7.4 Q20.0 1.0 23.4 7.4 Q29.5 3.5 29.2 10.8 Q36.5 10.5 32.6 16.6 Z\" fill=\"#E0C8FF\" stroke-width=\"2\" vector-effect=\"non-scaling-stroke\" stroke-linejoin=\"round\" style=\"stroke: var(--line)\"></path></g></svg>"
+    },
+    {
+      "title": "Blend",
+      "text": "Mix the numbers of two patches: with a random seed, or the last one you heard.",
+      "radius": "8px 4px 9px 5px",
+      "tint": "b",
+      "screenRadius": "9px 6px 7px 4px",
+      "art": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 90\" aria-hidden=\"true\"><circle cx=\"112\" cy=\"45\" r=\"32\" fill=\"rgba(255,179,204,0.75)\" stroke-width=\"2\" style=\"stroke: var(--line)\"></circle><circle cx=\"168\" cy=\"45\" r=\"32\" fill=\"rgba(156,200,255,0.7)\" stroke-width=\"2\" style=\"stroke: var(--line)\"></circle><text x=\"96\" y=\"52\" text-anchor=\"middle\" style=\"fill: #2B3A67; font-family: 'Caveat', cursive; font-weight: 700; font-size: 26px\">A</text><text x=\"184\" y=\"52\" text-anchor=\"middle\" style=\"fill: #2B3A67; font-family: 'Caveat', cursive; font-weight: 700; font-size: 26px\">B</text></svg>"
+    },
+    {
+      "title": "Macros + sugar",
+      "text": "Bright, space, drive and volume stay put while you browse. Sugar adds glue, warmth and shine on top of every seed.",
+      "radius": "6px 8px 5px 9px",
+      "tint": "e",
+      "screenRadius": "5px 9px 4px 8px",
+      "art": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 90\" aria-hidden=\"true\"><circle cx=\"44\" cy=\"36\" r=\"20\" fill=\"#FFFEFA\" stroke-width=\"2\" style=\"stroke: var(--line)\"></circle><path d=\"M44 36 L35.0 25.3\" fill=\"none\" stroke=\"#2B3A67\" stroke-width=\"2.6\" stroke-linecap=\"round\"></path><text x=\"44\" y=\"78\" text-anchor=\"middle\" style=\"fill: var(--ink); font-family: 'Kalam', cursive; font-size: 12px; font-weight: 700\">Bright</text><circle cx=\"108\" cy=\"36\" r=\"20\" fill=\"#FFFEFA\" stroke-width=\"2\" style=\"stroke: var(--line)\"></circle><path d=\"M108 36 L112.8 22.8\" fill=\"none\" stroke=\"#2B3A67\" stroke-width=\"2.6\" stroke-linecap=\"round\"></path><text x=\"108\" y=\"78\" text-anchor=\"middle\" style=\"fill: var(--ink); font-family: 'Kalam', cursive; font-size: 12px; font-weight: 700\">Space</text><circle cx=\"172\" cy=\"36\" r=\"20\" fill=\"#FFFEFA\" stroke-width=\"2\" style=\"stroke: var(--line)\"></circle><path d=\"M172 36 L158.2 38.4\" fill=\"none\" stroke=\"#2B3A67\" stroke-width=\"2.6\" stroke-linecap=\"round\"></path><text x=\"172\" y=\"78\" text-anchor=\"middle\" style=\"fill: var(--ink); font-family: 'Kalam', cursive; font-size: 12px; font-weight: 700\">Drive</text><circle cx=\"236\" cy=\"36\" r=\"20\" fill=\"#FFFEFA\" stroke-width=\"2\" style=\"stroke: var(--line)\"></circle><path d=\"M236 36 L236.0 22.0\" fill=\"none\" stroke=\"#2B3A67\" stroke-width=\"2.6\" stroke-linecap=\"round\"></path><text x=\"236\" y=\"78\" text-anchor=\"middle\" style=\"fill: var(--ink); font-family: 'Kalam', cursive; font-size: 12px; font-weight: 700\">Volume</text></svg>"
+    },
+    {
+      "title": "Stars + sharing",
+      "text": "Star the sounds you love, step back through history, and copy any sound as a code.",
+      "radius": "2px 2px 2px 18px",
+      "note": {
+        "bg": "--n2",
+        "rotate": "-0.8deg"
+      },
+      "art": "<svg width=\"210\" height=\"96\" viewBox=\"0 0 210 96\" aria-hidden=\"true\"><path d=\"M26 12 l4.4 9 9.9 1.4 -7.2 7 1.7 9.8 -8.8 -4.6 -8.8 4.6 1.7 -9.8 -7.2 -7 9.9 -1.4 Z\" fill=\"#FFE15A\" stroke=\"#2B3A67\" stroke-width=\"1.8\" stroke-linejoin=\"round\"></path><path d=\"M60 8 l4.4 9 9.9 1.4 -7.2 7 1.7 9.8 -8.8 -4.6 -8.8 4.6 1.7 -9.8 -7.2 -7 9.9 -1.4 Z\" fill=\"#FFE15A\" stroke=\"#2B3A67\" stroke-width=\"1.8\" stroke-linejoin=\"round\"></path><path d=\"M94 12 l4.4 9 9.9 1.4 -7.2 7 1.7 9.8 -8.8 -4.6 -8.8 4.6 1.7 -9.8 -7.2 -7 9.9 -1.4 Z\" fill=\"none\" stroke=\"#2B3A67\" stroke-width=\"1.8\" stroke-linejoin=\"round\"></path><rect x=\"18\" y=\"56\" width=\"174\" height=\"30\" rx=\"15\" fill=\"#FFFEFA\" stroke=\"#2B3A67\" stroke-width=\"2\"></rect><text x=\"105\" y=\"76\" text-anchor=\"middle\" style=\"fill: #2B3A67; font-family: 'Kalam', cursive; font-size: 14px; font-weight: 700\">copy code</text></svg>"
+    }
+  ],
+  "banner": {
+    "title": "4 294 967 296 sounds in the jar",
+    "text": "Most of them nobody has heard yet. Star the ones you find, and share any of them as a code."
+  },
+  "buy": {
+    "details": [
+      [
+        "Formats",
+        "{formats}"
+      ],
+      [
+        "Systems",
+        "{systems}"
+      ],
+      [
+        "Sounds",
+        "4,294,967,296 seeds in 6 categories"
+      ],
+      [
+        "Sharing",
+        "copy any sound as a code"
+      ],
+      [
+        "Themes",
+        "light + dark"
+      ],
+      [
+        "Download",
+        "{download}"
+      ]
+    ],
+    "tint": "f",
+    "rotate": "-0.6deg",
+    "tape": {
+      "peach": true,
+      "rotate": "6deg"
+    },
+    "price": "{price}",
+    "note": "One-time price, in USD.",
+    "button": "buy konpeito",
+    "alt": null,
+    "foot": "Secure checkout · license key sent to your email",
+    "footIcon": "M6 11 V8 A6 6 0 0 1 18 8 V11 M5 11 H19 V21 H5 Z"
+  },
+  "pair": {
+    "other": "dango",
+    "text": "Find a sound in konpeito, then put a beat under it with dango."
+  }
+}

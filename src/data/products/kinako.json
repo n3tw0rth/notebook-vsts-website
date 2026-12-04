@@ -1,0 +1,192 @@
+{
+  "id": "kinako",
+  "title": "kinako: pitch correction",
+  "tag": "pitch correction",
+  "lead": "Pitch correction that shows its work. See what you sang next to what comes out, choose which notes count, and go from natural to full robot with one knob.",
+  "titleSize": "clamp(80px, 10vw, 136px)",
+  "heroCta": "Buy kinako for {price}",
+  "note": {
+    "bg": "--n1",
+    "radius": "2px 2px 22px 2px",
+    "rotate": "1.2deg",
+    "tapePeach": false,
+    "tapeRotate": "-3deg"
+  },
+  "face": {
+    "viewBox": "0 0 44 44",
+    "inner": "<path d=\"M6 25 C 4 13, 13 5, 23 5 C 34 5, 40 13, 39 24 C 38 34, 30 39, 21 39 C 12 39, 7 33, 6 25 Z\" fill=\"#F2DCA8\" stroke-width=\"1.6\" stroke-linejoin=\"round\" style=\"stroke: var(--line)\"></path><circle cx=\"12\" cy=\"13\" r=\"1.2\" fill=\"#B98A4A\"></circle><circle cx=\"19\" cy=\"9\" r=\"1.1\" fill=\"#B98A4A\"></circle><circle cx=\"27\" cy=\"10\" r=\"1.2\" fill=\"#B98A4A\"></circle><circle cx=\"33\" cy=\"15\" r=\"1.1\" fill=\"#B98A4A\"></circle><circle cx=\"23\" cy=\"14\" r=\"1\" fill=\"#B98A4A\"></circle><ellipse cx=\"12.5\" cy=\"26\" rx=\"2.6\" ry=\"1.5\" fill=\"#FF8FB8\" opacity=\"0.5\"></ellipse><ellipse cx=\"31.5\" cy=\"26\" rx=\"2.6\" ry=\"1.5\" fill=\"#FF8FB8\" opacity=\"0.5\"></ellipse><circle cx=\"16\" cy=\"21\" r=\"2.2\" fill=\"#2B3A67\"></circle><circle cx=\"28\" cy=\"21\" r=\"2.2\" fill=\"#2B3A67\"></circle><path d=\"M18.5 26.5 Q 22 29.5 25.5 26.5\" fill=\"none\" stroke=\"#2B3A67\" stroke-width=\"1.6\" stroke-linecap=\"round\"></path>"
+  },
+  "inside": [
+    [
+      "6",
+      "seconds of pitch on the graph"
+    ],
+    [
+      "4",
+      "scales, or pick notes by hand"
+    ],
+    [
+      "4",
+      "voice ranges, instrument too"
+    ],
+    [
+      "3",
+      "vibrato shapes"
+    ],
+    [
+      "7",
+      "presets to start from"
+    ],
+    [
+      "2",
+      "themes: light + dark"
+    ]
+  ],
+  "lookText": "The whole plugin on one notebook page, in light or dark.",
+  "lookTapes": [
+    {
+      "peach": true,
+      "style": "top: -12px; left: -18px; width: 90px; transform: rotate(-28deg)"
+    },
+    {
+      "peach": false,
+      "style": "top: -12px; right: -18px; width: 90px; transform: rotate(28deg)"
+    }
+  ],
+  "tour": [
+    {
+      "title": "Pitch graph",
+      "text": "The last 6 seconds at a glance: the dotted line is what was sung, the pink line is what comes out tuned.",
+      "radius": "8px 4px 9px 5px",
+      "tint": "b",
+      "screenRadius": "6px 3px 5px 4px",
+      "art": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 90\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><path d=\"M0 62 C 20 52, 30 72, 50 60 S 80 32, 100 42 S 130 64, 150 52 S 190 22, 210 32 S 250 52, 280 44\" fill=\"none\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-dasharray=\"4 5\" vector-effect=\"non-scaling-stroke\" style=\"stroke: var(--line)\"></path><path d=\"M0 60 H58 V40 H142 V52 H200 V30 H280\" fill=\"none\" stroke=\"#FF8FB8\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" vector-effect=\"non-scaling-stroke\"></path></svg>"
+    },
+    {
+      "title": "Key & notes",
+      "text": "Chromatic, major, minor or dorian. Click any note to cycle it: tune, bypass, remove.",
+      "radius": "9px 5px 8px 4px",
+      "tint": "l",
+      "screenRadius": "5px 4px 6px 3px",
+      "art": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 90\" aria-hidden=\"true\"><g style=\"font-family: 'Kalam', cursive; font-size: 14px; font-weight: 700\"><rect x=\"8\" y=\"18\" width=\"32\" height=\"32\" rx=\"11\" fill=\"rgba(255,225,90,0.85)\" stroke-width=\"2\" style=\"stroke: var(--line)\"></rect><text x=\"24\" y=\"39\" text-anchor=\"middle\" style=\"fill: #2B3A67\">C</text><rect x=\"46\" y=\"18\" width=\"32\" height=\"32\" rx=\"11\" fill=\"rgba(255,225,90,0.85)\" stroke-width=\"2\" style=\"stroke: var(--line)\"></rect><text x=\"62\" y=\"39\" text-anchor=\"middle\" style=\"fill: #2B3A67\">D</text><rect x=\"84\" y=\"18\" width=\"32\" height=\"32\" rx=\"11\" fill=\"rgba(255,225,90,0.85)\" stroke-width=\"2\" style=\"stroke: var(--line)\"></rect><text x=\"100\" y=\"39\" text-anchor=\"middle\" style=\"fill: #2B3A67\">E</text><rect x=\"122\" y=\"18\" width=\"32\" height=\"32\" rx=\"11\" fill=\"none\" stroke-width=\"2\" stroke-dasharray=\"4 4\" style=\"stroke: var(--line)\"></rect><text x=\"138\" y=\"39\" text-anchor=\"middle\" style=\"fill: var(--ink)\">F</text><rect x=\"160\" y=\"18\" width=\"32\" height=\"32\" rx=\"11\" fill=\"rgba(255,225,90,0.85)\" stroke-width=\"2\" style=\"stroke: var(--line)\"></rect><text x=\"176\" y=\"39\" text-anchor=\"middle\" style=\"fill: #2B3A67\">G</text><rect x=\"198\" y=\"18\" width=\"32\" height=\"32\" rx=\"11\" fill=\"rgba(255,225,90,0.85)\" stroke-width=\"2\" style=\"stroke: var(--line)\"></rect><text x=\"214\" y=\"39\" text-anchor=\"middle\" style=\"fill: #2B3A67\">A</text><rect x=\"236\" y=\"18\" width=\"32\" height=\"32\" rx=\"11\" fill=\"none\" stroke-width=\"2\" stroke-dasharray=\"2 5\" style=\"stroke: var(--line)\"></rect><text x=\"252\" y=\"39\" text-anchor=\"middle\" style=\"fill: var(--ink)\">B</text><path d=\"M242 46 L262 22\" fill=\"none\" stroke=\"#FF6FA5\" stroke-width=\"2.4\" stroke-linecap=\"round\"></path><g style=\"font-size: 12px; font-weight: 400\"><text x=\"8\" y=\"72\" style=\"fill: var(--ink)\">tune</text><text x=\"122\" y=\"72\" style=\"fill: var(--ink)\">bypass</text><text x=\"236\" y=\"72\" style=\"fill: var(--ink)\">remove</text></g></g></svg>"
+    },
+    {
+      "title": "Tuning",
+      "text": "Retune speed from natural to robotic, where 0 ms is hard-tune. Humanize, flex and mix keep it sounding like you.",
+      "radius": "9px 5px 8px 4px",
+      "tint": "f",
+      "screenRadius": "6px 3px 5px 4px",
+      "art": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 90\" aria-hidden=\"true\"><path d=\"M24 40 C 90 37, 170 43, 256 40\" fill=\"none\" stroke-width=\"5\" stroke-linecap=\"round\" style=\"stroke: var(--line)\"></path><path d=\"M24 40 C 90 37, 150 41, 196 40\" fill=\"none\" stroke=\"#C4B2FF\" stroke-width=\"3\" stroke-linecap=\"round\"></path><g transform=\"translate(196 40)\"><path d=\"M0 -14 L4 -5 L13.5 -4.2 L6.2 2.4 L8.4 12 L0 7 L-8.4 12 L-6.2 2.4 L-13.5 -4.2 L-4 -5 Z\" fill=\"#FFE15A\" stroke-width=\"2\" stroke-linejoin=\"round\" style=\"stroke: var(--line)\"></path></g><text x=\"24\" y=\"76\" style=\"fill: var(--ink); font-family: 'Kalam', cursive; font-size: 15px\">natural</text><text x=\"256\" y=\"76\" text-anchor=\"end\" style=\"fill: var(--ink); font-family: 'Kalam', cursive; font-size: 15px\">robotic</text></svg>"
+    },
+    {
+      "title": "Voice",
+      "text": "Pick soprano, alto / tenor, low male or instrument so kinako listens in the right range. Transpose, fine-tune and shift formant.",
+      "radius": "5px 9px 4px 8px",
+      "tint": "a",
+      "screenRadius": "3px 6px 4px 5px",
+      "art": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 90\" aria-hidden=\"true\"><g stroke-width=\"1.8\" style=\"stroke: var(--line)\"><rect x=\"168\" y=\"6\" width=\"96\" height=\"17\" rx=\"8\" fill=\"#FFB59A\"></rect><rect x=\"104\" y=\"26\" width=\"104\" height=\"17\" rx=\"8\" fill=\"#FFE15A\"></rect><rect x=\"36\" y=\"46\" width=\"104\" height=\"17\" rx=\"8\" fill=\"#9CC8FF\"></rect><rect x=\"16\" y=\"66\" width=\"248\" height=\"17\" rx=\"8\" fill=\"#9FE0C2\"></rect></g><g style=\"font-family: 'Kalam', cursive; font-size: 12px; font-weight: 700; fill: #2B3A67\"><text x=\"216\" y=\"19\" text-anchor=\"middle\">soprano</text><text x=\"156\" y=\"39\" text-anchor=\"middle\">alto / tenor</text><text x=\"88\" y=\"59\" text-anchor=\"middle\">low male</text><text x=\"140\" y=\"79\" text-anchor=\"middle\">instrument</text></g></svg>"
+    },
+    {
+      "title": "Vibrato",
+      "text": "Sine, triangle or square, with rate and depth. It only joins on held notes, after a delay you set.",
+      "radius": "4px 9px 6px 7px",
+      "tint": "e",
+      "screenRadius": "4px 6px 3px 5px",
+      "art": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 90\" aria-hidden=\"true\"><path d=\"M92 10 V80\" fill=\"none\" stroke-width=\"1.8\" stroke-dasharray=\"4 4\" style=\"stroke: var(--line)\"></path><text x=\"52\" y=\"78\" text-anchor=\"middle\" style=\"fill: var(--ink); font-family: 'Kalam', cursive; font-size: 13px\">delay</text><path d=\"M12 45 H92 C 100 45, 104 37, 112 37 S 124 53, 132 53 S 146 31, 154 31 S 168 59, 176 59 S 190 27, 198 27 S 212 63, 220 63 S 234 25, 242 25 S 256 65, 268 64\" fill=\"none\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"stroke: var(--line)\"></path></svg>"
+    },
+    {
+      "title": "Tuner",
+      "text": "A live readout of the pitch you sang against the nearest note.",
+      "radius": "2px 2px 2px 18px",
+      "note": {
+        "bg": "--n2",
+        "rotate": "-0.8deg"
+      },
+      "art": "<svg width=\"200\" height=\"96\" viewBox=\"0 0 200 96\" aria-hidden=\"true\"><path d=\"M30 86 A70 70 0 0 1 170 86\" fill=\"none\" stroke=\"#2B3A67\" stroke-width=\"2.4\" stroke-linecap=\"round\"></path><path d=\"M100 16 V28 M50.5 36.5 L58.9 44.9 M149.5 36.5 L141.1 44.9 M30 86 H42 M170 86 H158\" fill=\"none\" stroke=\"#2B3A67\" stroke-width=\"2.4\" stroke-linecap=\"round\"></path><path d=\"M100 86 L116 34\" fill=\"none\" stroke=\"#FF6FA5\" stroke-width=\"3.2\" stroke-linecap=\"round\"></path><circle cx=\"100\" cy=\"86\" r=\"6\" fill=\"#FFFEFA\" stroke=\"#2B3A67\" stroke-width=\"2.2\"></circle><text x=\"100\" y=\"70\" text-anchor=\"middle\" style=\"fill: #2B3A67; font-family: 'Caveat', cursive; font-weight: 700; font-size: 30px\">A</text></svg>"
+    }
+  ],
+  "presets": {
+    "heading": "Start from a preset",
+    "items": [
+      [
+        "Vocal",
+        "Natural Vocal",
+        "-1deg"
+      ],
+      [
+        "Effect",
+        "Hard Tune",
+        "1deg"
+      ],
+      [
+        "Vocal",
+        "Soft Backing",
+        "-0.5deg"
+      ],
+      [
+        "Effect",
+        "Robot Pop",
+        "1.2deg"
+      ],
+      [
+        "Vocal",
+        "Dreamy Vibrato",
+        "-1.2deg"
+      ],
+      [
+        "Effect",
+        "Octave Up",
+        "0.6deg"
+      ],
+      [
+        "Effect",
+        "Deep Voice",
+        "-0.8deg"
+      ]
+    ]
+  },
+  "buy": {
+    "details": [
+      [
+        "Formats",
+        "{formats}"
+      ],
+      [
+        "Systems",
+        "{systems}"
+      ],
+      [
+        "Latency",
+        "{latency}"
+      ],
+      [
+        "Presets",
+        "7, natural vocals to robot effects"
+      ],
+      [
+        "Themes",
+        "light + dark"
+      ],
+      [
+        "Download",
+        "{download}"
+      ]
+    ],
+    "tint": "l",
+    "rotate": "-0.6deg",
+    "tape": {
+      "peach": true,
+      "rotate": "6deg"
+    },
+    "price": "{price}",
+    "note": "One-time price, in USD.",
+    "button": "buy kinako",
+    "alt": "or get the trio for {prices.all}",
+    "foot": "Secure checkout · license key sent to your email",
+    "footIcon": "M6 11 V8 A6 6 0 0 1 18 8 V11 M5 11 H19 V21 H5 Z"
+  },
+  "pair": {
+    "other": "daifuku",
+    "text": "Let daifuku write the melody, sing it, then let kinako keep it in tune."
+  }
+}

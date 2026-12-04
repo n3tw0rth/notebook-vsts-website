@@ -1,0 +1,191 @@
+{
+  "id": "tteokbokki",
+  "title": "tteokbokki: wobble bass",
+  "tag": "wobble bass",
+  "lead": "A spicy wobble bass. Draw the wobble or write it as a formula, push it through a growl filter and a dirt stack, then hold a note and let it chew.",
+  "titleSize": "clamp(56px, 6vw, 88px)",
+  "heroCta": "Buy tteokbokki for {price}",
+  "note": {
+    "bg": "--n2",
+    "radius": "2px 2px 22px 2px",
+    "rotate": "1.2deg",
+    "tapePeach": false,
+    "tapeRotate": "-3deg"
+  },
+  "face": {
+    "viewBox": "0 0 48 46",
+    "inner": "<path d=\"M14 9 Q12 5 15 3 M24 8 Q22 4 25 1.5 M34 9 Q32 5 35 3\" fill=\"none\" stroke=\"#FF8A65\" stroke-width=\"2\" stroke-linecap=\"round\"></path><path d=\"M3 22 H45 Q44 40 24 42 Q4 40 3 22 Z\" fill=\"#FFFDF6\" stroke-width=\"2\" stroke-linejoin=\"round\" style=\"stroke: var(--line)\"></path><path d=\"M5 22 H43 Q42.5 27 40 30 Q24 33 8 30 Q5.5 27 5 22 Z\" fill=\"#FF6F5E\"></path><rect x=\"9\" y=\"14\" width=\"15\" height=\"7\" rx=\"3.5\" transform=\"rotate(-14 16 17)\" fill=\"#FFF3E0\" stroke-width=\"1.8\" style=\"stroke: var(--line)\"></rect><rect x=\"22\" y=\"12\" width=\"15\" height=\"7\" rx=\"3.5\" transform=\"rotate(10 29 15)\" fill=\"#FFF3E0\" stroke-width=\"1.8\" style=\"stroke: var(--line)\"></rect><rect x=\"15\" y=\"18\" width=\"15\" height=\"7\" rx=\"3.5\" fill=\"#FFF3E0\" stroke-width=\"1.8\" style=\"stroke: var(--line)\"></rect><circle cx=\"20\" cy=\"33.5\" r=\"1.3\" fill=\"#2B3A67\"></circle><circle cx=\"28\" cy=\"33.5\" r=\"1.3\" fill=\"#2B3A67\"></circle><path d=\"M21.5 36.5 Q24 38.3 26.5 36.5\" fill=\"none\" stroke=\"#2B3A67\" stroke-width=\"1.5\" stroke-linecap=\"round\"></path><path d=\"M3 22 H45\" fill=\"none\" stroke-width=\"2\" stroke-linecap=\"round\" style=\"stroke: var(--line)\"></path>"
+  },
+  "inside": [
+    [
+      "2",
+      "oscillators, and B can bend A"
+    ],
+    [
+      "16",
+      "wobble steps, locked to the host"
+    ],
+    [
+      "4",
+      "filters: low-pass, notch, comb, vowel"
+    ],
+    [
+      "4",
+      "dirt stages: drive, fold, crush, squash"
+    ],
+    [
+      "6",
+      "presets, Classic wub to Riddim"
+    ],
+    [
+      "2",
+      "themes: light + dark"
+    ]
+  ],
+  "lookText": "The whole plugin on one notebook page, in light or dark.",
+  "lookTapes": [
+    {
+      "peach": true,
+      "style": "top: -12px; left: -18px; width: 90px; transform: rotate(-28deg)"
+    },
+    {
+      "peach": false,
+      "style": "top: -12px; right: -18px; width: 90px; transform: rotate(28deg)"
+    }
+  ],
+  "tour": [
+    {
+      "title": "Wobble",
+      "text": "Draw it with points (diamonds bend them) or write it as a formula. Steps are eighth notes over two bars, locked to your host, and arrows restart the wobble.",
+      "radius": "5px 9px 4px 8px",
+      "tint": "a",
+      "screenRadius": "4px 9px 6px 7px",
+      "art": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 90\" aria-hidden=\"true\"><path d=\"M12 70 C 30 70, 36 16, 60 16 S 86 70, 110 70 C 130 70, 136 30, 160 30 S 190 70, 210 70 C 228 70, 240 20, 268 18\" fill=\"none\" stroke-width=\"2.8\" stroke-linecap=\"round\" style=\"stroke: var(--line)\"></path><path d=\"M60 10 l6 6 -6 6 -6 -6 Z\" fill=\"#FF8A65\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></path><path d=\"M160 24 l6 6 -6 6 -6 -6 Z\" fill=\"#FF8A65\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></path><path d=\"M268 12 l6 6 -6 6 -6 -6 Z\" fill=\"#FF8A65\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></path><path d=\"M12.0 80 V86\" fill=\"none\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></path><path d=\"M28.4 80 V86\" fill=\"none\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></path><path d=\"M44.8 80 V86\" fill=\"none\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></path><path d=\"M61.2 80 V86\" fill=\"none\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></path><path d=\"M77.6 80 V86\" fill=\"none\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></path><path d=\"M94.0 80 V86\" fill=\"none\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></path><path d=\"M110.4 80 V86\" fill=\"none\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></path><path d=\"M126.8 80 V86\" fill=\"none\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></path><path d=\"M143.2 80 V86\" fill=\"none\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></path><path d=\"M159.6 80 V86\" fill=\"none\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></path><path d=\"M176.0 80 V86\" fill=\"none\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></path><path d=\"M192.4 80 V86\" fill=\"none\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></path><path d=\"M208.8 80 V86\" fill=\"none\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></path><path d=\"M225.2 80 V86\" fill=\"none\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></path><path d=\"M241.6 80 V86\" fill=\"none\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></path><path d=\"M258.0 80 V86\" fill=\"none\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></path><path d=\"M12 88 l-4 -6 h8 Z\" fill=\"#FF6F5E\"></path><path d=\"M143 88 l-4 -6 h8 Z\" fill=\"#FF6F5E\"></path></svg>"
+    },
+    {
+      "title": "Source",
+      "text": "Two oscillators: saw, square, triangle or sine. Unison and detune for width, and growl lets B bend A.",
+      "radius": "9px 5px 8px 4px",
+      "tint": "b",
+      "screenRadius": "8px 4px 9px 5px",
+      "art": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 90\" aria-hidden=\"true\"><path d=\"M14 64 L54 24 L54 64 L94 24 L94 64\" fill=\"none\" stroke-width=\"2.6\" stroke-linejoin=\"round\" style=\"stroke: var(--line)\"></path><path d=\"M150 64 V24 H180 V64 H210 V24 H240 V64 H266\" fill=\"none\" stroke=\"#FF6F5E\" stroke-width=\"2.6\" stroke-linejoin=\"round\"></path><text x=\"54\" y=\"84\" text-anchor=\"middle\" style=\"fill: var(--ink); font-family: 'Kalam', cursive; font-size: 15px; font-weight: 700\">A</text><text x=\"208\" y=\"84\" text-anchor=\"middle\" style=\"fill: var(--ink); font-family: 'Kalam', cursive; font-size: 15px; font-weight: 700\">B</text><path d=\"M196 18 C 170 4, 130 4, 104 18\" fill=\"none\" stroke-width=\"2\" stroke-dasharray=\"4 4\" stroke-linecap=\"round\" style=\"stroke: var(--line)\"></path><path d=\"M110 12 L103 19 L112 22\" fill=\"none\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"stroke: var(--line)\"></path><text x=\"150\" y=\"12\" text-anchor=\"middle\" style=\"fill: var(--ink); font-family: 'Kalam', cursive; font-size: 12px; font-weight: 400\">growl = B bends A</text></svg>"
+    },
+    {
+      "title": "Growl filter",
+      "text": "Low-pass, notch, comb or vowel. Vowel mode talks: oh-ee, wow, yah or yoy, and the wobble moves it.",
+      "radius": "4px 9px 6px 7px",
+      "tint": "f",
+      "screenRadius": "6px 8px 5px 9px",
+      "art": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 90\" aria-hidden=\"true\"><path d=\"M10 30 C 60 30, 70 12, 90 26 S 120 70, 150 74 L 270 76\" fill=\"none\" stroke-width=\"2.6\" stroke-linecap=\"round\" style=\"stroke: var(--line)\"></path><rect x=\"132\" y=\"8\" width=\"32\" height=\"22\" rx=\"11\" fill=\"none\" stroke-width=\"1.6\" stroke-dasharray=\"3 3\" style=\"stroke: var(--line)\"></rect><text x=\"148\" y=\"23\" text-anchor=\"middle\" style=\"fill: var(--ink); font-family: 'Kalam', cursive; font-size: 11px; font-weight: 700\">oh-ee</text><rect x=\"168\" y=\"8\" width=\"32\" height=\"22\" rx=\"11\" fill=\"none\" stroke-width=\"1.6\" stroke-dasharray=\"3 3\" style=\"stroke: var(--line)\"></rect><text x=\"184\" y=\"23\" text-anchor=\"middle\" style=\"fill: var(--ink); font-family: 'Kalam', cursive; font-size: 11px; font-weight: 700\">wow</text><rect x=\"204\" y=\"8\" width=\"32\" height=\"22\" rx=\"11\" fill=\"none\" stroke-width=\"1.6\" stroke-dasharray=\"3 3\" style=\"stroke: var(--line)\"></rect><text x=\"220\" y=\"23\" text-anchor=\"middle\" style=\"fill: var(--ink); font-family: 'Kalam', cursive; font-size: 11px; font-weight: 700\">yah</text><rect x=\"240\" y=\"8\" width=\"32\" height=\"22\" rx=\"11\" fill=\"rgba(255,225,90,0.85)\" stroke-width=\"2.2\" style=\"stroke: var(--line)\"></rect><text x=\"256\" y=\"23\" text-anchor=\"middle\" style=\"fill: #2B3A67; font-family: 'Kalam', cursive; font-size: 11px; font-weight: 700\">yoy</text></svg>"
+    },
+    {
+      "title": "Dirt stack",
+      "text": "Drive warms, fold adds teeth, crush lowers the bits. Squash comes after the filter and pulls lows, mids and highs up together.",
+      "radius": "8px 4px 9px 5px",
+      "tint": "l",
+      "screenRadius": "9px 6px 7px 4px",
+      "art": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 90\" aria-hidden=\"true\"><rect x=\"8\" y=\"24\" width=\"46\" height=\"32\" rx=\"8\" fill=\"#FFB59A\" stroke-width=\"1.8\" style=\"stroke: var(--line)\"></rect><text x=\"31\" y=\"44\" text-anchor=\"middle\" style=\"fill: #2B3A67; font-family: 'Kalam', cursive; font-size: 11px; font-weight: 700\">drive</text><path d=\"M55 40 h6\" fill=\"none\" stroke-width=\"2\" stroke-linecap=\"round\" style=\"stroke: var(--line)\"></path><rect x=\"62\" y=\"24\" width=\"46\" height=\"32\" rx=\"8\" fill=\"#FFE15A\" stroke-width=\"1.8\" style=\"stroke: var(--line)\"></rect><text x=\"85\" y=\"44\" text-anchor=\"middle\" style=\"fill: #2B3A67; font-family: 'Kalam', cursive; font-size: 11px; font-weight: 700\">fold</text><path d=\"M109 40 h6\" fill=\"none\" stroke-width=\"2\" stroke-linecap=\"round\" style=\"stroke: var(--line)\"></path><rect x=\"116\" y=\"24\" width=\"46\" height=\"32\" rx=\"8\" fill=\"#C4B2FF\" stroke-width=\"1.8\" style=\"stroke: var(--line)\"></rect><text x=\"139\" y=\"44\" text-anchor=\"middle\" style=\"fill: #2B3A67; font-family: 'Kalam', cursive; font-size: 11px; font-weight: 700\">crush</text><path d=\"M163 40 h6\" fill=\"none\" stroke-width=\"2\" stroke-linecap=\"round\" style=\"stroke: var(--line)\"></path><rect x=\"170\" y=\"24\" width=\"46\" height=\"32\" rx=\"8\" fill=\"none\" stroke-width=\"1.8\" stroke-dasharray=\"4 4\" style=\"stroke: var(--line)\"></rect><text x=\"193\" y=\"44\" text-anchor=\"middle\" style=\"fill: var(--ink); font-family: 'Kalam', cursive; font-size: 11px; font-weight: 700\">filter</text><path d=\"M217 40 h6\" fill=\"none\" stroke-width=\"2\" stroke-linecap=\"round\" style=\"stroke: var(--line)\"></path><rect x=\"224\" y=\"24\" width=\"46\" height=\"32\" rx=\"8\" fill=\"#9FE0C2\" stroke-width=\"1.8\" style=\"stroke: var(--line)\"></rect><text x=\"247\" y=\"44\" text-anchor=\"middle\" style=\"fill: #2B3A67; font-family: 'Kalam', cursive; font-size: 11px; font-weight: 700\">squash</text><text x=\"140\" y=\"78\" text-anchor=\"middle\" style=\"fill: var(--ink); font-family: 'Kalam', cursive; font-size: 12px; font-weight: 400\">left to right · squash after the filter</text></svg>"
+    },
+    {
+      "title": "Sub + pitch",
+      "text": "A clean sub underneath. Dive drops the pitch into each new note, and glide slides between held ones.",
+      "radius": "6px 8px 5px 9px",
+      "tint": "e",
+      "screenRadius": "5px 9px 4px 8px",
+      "art": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 90\" aria-hidden=\"true\"><path d=\"M12 22 C 40 22, 44 66, 80 66 L 268 66\" fill=\"none\" stroke=\"#FF6F5E\" stroke-width=\"2.6\" stroke-linecap=\"round\"></path><text x=\"46\" y=\"16\" text-anchor=\"start\" style=\"fill: var(--ink); font-family: 'Kalam', cursive; font-size: 13px; font-weight: 400\">dive</text><path d=\"M100 50 C 116 38, 132 38, 148 50 S 180 62, 196 50 S 228 38, 244 50 S 260 58, 268 54\" fill=\"none\" stroke-width=\"2.4\" stroke-linecap=\"round\" style=\"stroke: var(--line)\"></path><text x=\"184\" y=\"86\" text-anchor=\"middle\" style=\"fill: var(--ink); font-family: 'Kalam', cursive; font-size: 12px; font-weight: 400\">clean sub underneath</text></svg>"
+    },
+    {
+      "title": "Hold to wobble",
+      "text": "Mono with glide. Hold a key and the wobble runs from that note.",
+      "radius": "2px 2px 2px 18px",
+      "note": {
+        "bg": "--n3",
+        "rotate": "-0.8deg"
+      },
+      "art": "<svg width=\"220\" height=\"96\" viewBox=\"0 0 220 96\" aria-hidden=\"true\"><rect x=\"10\" y=\"20\" width=\"200\" height=\"66\" rx=\"6\" fill=\"#FFFEFA\" stroke=\"#2B3A67\" stroke-width=\"2\"></rect><path d=\"M35 20 V86\" stroke=\"#2B3A67\" stroke-width=\"1.6\"></path><path d=\"M60 20 V86\" stroke=\"#2B3A67\" stroke-width=\"1.6\"></path><path d=\"M85 20 V86\" stroke=\"#2B3A67\" stroke-width=\"1.6\"></path><path d=\"M110 20 V86\" stroke=\"#2B3A67\" stroke-width=\"1.6\"></path><path d=\"M135 20 V86\" stroke=\"#2B3A67\" stroke-width=\"1.6\"></path><path d=\"M160 20 V86\" stroke=\"#2B3A67\" stroke-width=\"1.6\"></path><path d=\"M185 20 V86\" stroke=\"#2B3A67\" stroke-width=\"1.6\"></path><rect x=\"60\" y=\"20\" width=\"25\" height=\"66\" fill=\"#FFE15A\" opacity=\"0.9\"></rect><path d=\"M60 20 V86 M85 20 V86\" stroke=\"#2B3A67\" stroke-width=\"1.6\"></path><rect x=\"28\" y=\"20\" width=\"15\" height=\"38\" rx=\"2\" fill=\"#2B3A67\"></rect><rect x=\"53\" y=\"20\" width=\"15\" height=\"38\" rx=\"2\" fill=\"#2B3A67\"></rect><rect x=\"103\" y=\"20\" width=\"15\" height=\"38\" rx=\"2\" fill=\"#2B3A67\"></rect><rect x=\"128\" y=\"20\" width=\"15\" height=\"38\" rx=\"2\" fill=\"#2B3A67\"></rect><rect x=\"153\" y=\"20\" width=\"15\" height=\"38\" rx=\"2\" fill=\"#2B3A67\"></rect><text x=\"72\" y=\"14\" text-anchor=\"middle\" style=\"fill: #2B3A67; font-family: 'Caveat', cursive; font-weight: 700; font-size: 18px\">hold</text></svg>"
+    }
+  ],
+  "presets": {
+    "heading": "Start from a preset",
+    "items": [
+      [
+        "Wobble",
+        "Classic wub",
+        "-1deg"
+      ],
+      [
+        "Vowel",
+        "Yoy machine",
+        "1deg"
+      ],
+      [
+        "Comb",
+        "Robot talk",
+        "-0.5deg"
+      ],
+      [
+        "Growl",
+        "Neuro growl",
+        "1.2deg"
+      ],
+      [
+        "Riddim",
+        "Riddim",
+        "-1.2deg"
+      ],
+      [
+        "Sub",
+        "Deep sub wub",
+        "0.6deg"
+      ]
+    ]
+  },
+  "buy": {
+    "details": [
+      [
+        "Formats",
+        "{formats}"
+      ],
+      [
+        "Systems",
+        "{systems}"
+      ],
+      [
+        "Voice",
+        "mono with glide"
+      ],
+      [
+        "Filters",
+        "low-pass, notch, comb, vowel"
+      ],
+      [
+        "Presets",
+        "6"
+      ],
+      [
+        "Themes",
+        "light + dark"
+      ],
+      [
+        "Download",
+        "{download}"
+      ]
+    ],
+    "tint": "a",
+    "rotate": "-0.6deg",
+    "tape": {
+      "peach": true,
+      "rotate": "6deg"
+    },
+    "price": "{price}",
+    "note": "One-time price, in USD.",
+    "button": "buy tteokbokki",
+    "alt": null,
+    "foot": "Secure checkout · license key sent to your email",
+    "footIcon": "M6 11 V8 A6 6 0 0 1 18 8 V11 M5 11 H19 V21 H5 Z"
+  },
+  "pair": {
+    "other": "dango",
+    "text": "Put dango drums under it and you have a whole drop."
+  }
+}

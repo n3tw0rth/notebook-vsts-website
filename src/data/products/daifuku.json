@@ -1,0 +1,205 @@
+{
+  "id": "daifuku",
+  "title": "daifuku: chords & melodies",
+  "tag": "chords & melodies",
+  "lead": "Stuck on a loop? Pick a key, tap a few chords or roll a fresh progression. daifuku adds rhythm, a melody and a bassline, then exports it all as MIDI.",
+  "titleSize": "clamp(80px, 10vw, 136px)",
+  "heroCta": "Buy daifuku for {price}",
+  "note": {
+    "bg": "--n3",
+    "radius": "2px 22px 2px 2px",
+    "rotate": "-1.5deg",
+    "tapePeach": true,
+    "tapeRotate": "3deg"
+  },
+  "face": {
+    "viewBox": "0 0 44 44",
+    "inner": "<path d=\"M6 25 C 4 13, 13 5, 23 5 C 34 5, 40 13, 39 24 C 38 34, 30 39, 21 39 C 12 39, 7 33, 6 25 Z\" fill=\"#CFE6FF\" stroke-width=\"1.6\" stroke-linejoin=\"round\" style=\"stroke: var(--line)\"></path><ellipse cx=\"12.5\" cy=\"26\" rx=\"2.6\" ry=\"1.5\" fill=\"#FF8FB8\" opacity=\"0.55\"></ellipse><ellipse cx=\"31.5\" cy=\"26\" rx=\"2.6\" ry=\"1.5\" fill=\"#FF8FB8\" opacity=\"0.55\"></ellipse><circle cx=\"16\" cy=\"21\" r=\"2.2\" fill=\"#2B3A67\"></circle><circle cx=\"28\" cy=\"21\" r=\"2.2\" fill=\"#2B3A67\"></circle><path d=\"M18.5 26.5 Q 22 29.5 25.5 26.5\" fill=\"none\" stroke=\"#2B3A67\" stroke-width=\"1.6\" stroke-linecap=\"round\"></path><path d=\"M33 4 L33 14 M33 4 L39 3 L39 12\" fill=\"none\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"stroke: var(--line)\"></path><ellipse cx=\"31.5\" cy=\"14\" rx=\"2.4\" ry=\"1.8\" style=\"fill: var(--line)\"></ellipse><ellipse cx=\"37.5\" cy=\"12\" rx=\"2.4\" ry=\"1.8\" style=\"fill: var(--line)\"></ellipse>"
+  },
+  "inside": [
+    [
+      "12",
+      "keys, 4 scales"
+    ],
+    [
+      "5",
+      "chord colours, triad to 11th"
+    ],
+    [
+      "8",
+      "rhythms, plus swing"
+    ],
+    [
+      "4",
+      "melody shapes"
+    ],
+    [
+      "4",
+      "bass patterns"
+    ],
+    [
+      "9",
+      "genre presets"
+    ]
+  ],
+  "lookText": "The whole plugin on one notebook page, in light or dark.",
+  "lookTapes": [
+    {
+      "peach": false,
+      "style": "top: -12px; left: -18px; width: 90px; transform: rotate(-28deg)"
+    },
+    {
+      "peach": true,
+      "style": "top: -12px; right: -18px; width: 90px; transform: rotate(28deg)"
+    }
+  ],
+  "tour": [
+    {
+      "title": "Key & scale",
+      "text": "Any of the 12 keys, in major, minor, dorian or mixolydian. Every chord daifuku suggests fits.",
+      "radius": "9px 5px 8px 4px",
+      "tint": "l",
+      "screenRadius": "5px 4px 6px 3px",
+      "art": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 90\" aria-hidden=\"true\"><g style=\"font-family: 'Kalam', cursive; font-size: 14px; font-weight: 700\"><rect x=\"14\" y=\"10\" width=\"38\" height=\"30\" rx=\"12\" fill=\"none\" stroke-width=\"2\" stroke-dasharray=\"4 4\" style=\"stroke: var(--line)\"></rect><text x=\"33\" y=\"30\" text-anchor=\"middle\" style=\"fill: var(--ink)\">C</text><rect x=\"56\" y=\"10\" width=\"38\" height=\"30\" rx=\"12\" fill=\"none\" stroke-width=\"2\" stroke-dasharray=\"4 4\" style=\"stroke: var(--line)\"></rect><text x=\"75\" y=\"30\" text-anchor=\"middle\" style=\"fill: var(--ink)\">D</text><rect x=\"98\" y=\"10\" width=\"38\" height=\"30\" rx=\"12\" fill=\"none\" stroke-width=\"2\" stroke-dasharray=\"4 4\" style=\"stroke: var(--line)\"></rect><text x=\"117\" y=\"30\" text-anchor=\"middle\" style=\"fill: var(--ink)\">E</text><rect x=\"140\" y=\"10\" width=\"38\" height=\"30\" rx=\"12\" fill=\"none\" stroke-width=\"2\" stroke-dasharray=\"4 4\" style=\"stroke: var(--line)\"></rect><text x=\"159\" y=\"30\" text-anchor=\"middle\" style=\"fill: var(--ink)\">F</text><rect x=\"182\" y=\"10\" width=\"38\" height=\"30\" rx=\"12\" fill=\"none\" stroke-width=\"2\" stroke-dasharray=\"4 4\" style=\"stroke: var(--line)\"></rect><text x=\"201\" y=\"30\" text-anchor=\"middle\" style=\"fill: var(--ink)\">G</text><rect x=\"224\" y=\"8\" width=\"40\" height=\"34\" rx=\"13\" fill=\"rgba(255,225,90,0.85)\" stroke-width=\"2.2\" transform=\"rotate(-5 244 25)\" style=\"stroke: var(--line)\"></rect><text x=\"244\" y=\"30\" text-anchor=\"middle\" style=\"fill: #2B3A67\">A</text><rect x=\"14\" y=\"50\" width=\"60\" height=\"30\" rx=\"12\" fill=\"rgba(255,158,192,0.8)\" stroke-width=\"2.2\" style=\"stroke: var(--line)\"></rect><text x=\"44\" y=\"70\" text-anchor=\"middle\" style=\"fill: #2B3A67\">minor</text><rect x=\"80\" y=\"50\" width=\"60\" height=\"30\" rx=\"12\" fill=\"none\" stroke-width=\"2\" stroke-dasharray=\"4 4\" style=\"stroke: var(--line)\"></rect><text x=\"110\" y=\"70\" text-anchor=\"middle\" style=\"fill: var(--ink)\">major</text><rect x=\"146\" y=\"50\" width=\"60\" height=\"30\" rx=\"12\" fill=\"none\" stroke-width=\"2\" stroke-dasharray=\"4 4\" style=\"stroke: var(--line)\"></rect><text x=\"176\" y=\"70\" text-anchor=\"middle\" style=\"fill: var(--ink)\">dorian</text><rect x=\"212\" y=\"50\" width=\"52\" height=\"30\" rx=\"12\" fill=\"none\" stroke-width=\"2\" stroke-dasharray=\"4 4\" style=\"stroke: var(--line)\"></rect><text x=\"238\" y=\"70\" text-anchor=\"middle\" style=\"fill: var(--ink)\">mixo</text></g></svg>"
+    },
+    {
+      "title": "Progression",
+      "text": "Pick a bar, tap a chord. Or roll a whole new progression. 4 or 8 bars.",
+      "radius": "5px 9px 4px 8px",
+      "tint": "a",
+      "screenRadius": "3px 6px 4px 5px",
+      "art": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 90\" aria-hidden=\"true\"><g style=\"font-family: 'Caveat', cursive; font-size: 30px; font-weight: 700\"><rect x=\"12\" y=\"18\" width=\"58\" height=\"54\" rx=\"6\" stroke-width=\"2.2\" style=\"fill: var(--sheet); stroke: var(--line)\"></rect><text x=\"41\" y=\"54\" text-anchor=\"middle\" style=\"fill: var(--ink)\">I</text><rect x=\"78\" y=\"18\" width=\"58\" height=\"54\" rx=\"6\" stroke-width=\"2.2\" style=\"fill: var(--sheet); stroke: var(--line)\"></rect><text x=\"107\" y=\"54\" text-anchor=\"middle\" style=\"fill: var(--ink)\">V</text><rect x=\"144\" y=\"14\" width=\"58\" height=\"62\" rx=\"6\" fill=\"rgba(255,225,90,0.85)\" stroke-width=\"2.6\" transform=\"rotate(-3 173 45)\" style=\"stroke: var(--line)\"></rect><text x=\"173\" y=\"54\" text-anchor=\"middle\" style=\"fill: #2B3A67\">vi</text><rect x=\"210\" y=\"18\" width=\"58\" height=\"54\" rx=\"6\" stroke-width=\"2.2\" style=\"fill: var(--sheet); stroke: var(--line)\"></rect><text x=\"239\" y=\"54\" text-anchor=\"middle\" style=\"fill: var(--ink)\">IV</text></g></svg>"
+    },
+    {
+      "title": "Chord colour",
+      "text": "Triads, sus, 7ths, 9ths or 11ths. Smooth voice leading, or the same shape on every root for house stabs.",
+      "radius": "9px 5px 8px 4px",
+      "tint": "f",
+      "screenRadius": "6px 3px 5px 4px",
+      "art": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 90\" aria-hidden=\"true\"><g stroke-width=\"2\" style=\"stroke: var(--line)\"><circle cx=\"40\" cy=\"80\" r=\"7\" fill=\"#C4B2FF\"></circle><circle cx=\"40\" cy=\"67\" r=\"7\" fill=\"#C4B2FF\"></circle><circle cx=\"40\" cy=\"54\" r=\"7\" fill=\"#C4B2FF\"></circle><circle cx=\"105\" cy=\"80\" r=\"7\" fill=\"#C4B2FF\"></circle><circle cx=\"105\" cy=\"67\" r=\"7\" fill=\"#C4B2FF\"></circle><circle cx=\"105\" cy=\"54\" r=\"7\" fill=\"#C4B2FF\"></circle><circle cx=\"105\" cy=\"41\" r=\"7\" fill=\"#FF9EC0\"></circle><circle cx=\"170\" cy=\"80\" r=\"7\" fill=\"#C4B2FF\"></circle><circle cx=\"170\" cy=\"67\" r=\"7\" fill=\"#C4B2FF\"></circle><circle cx=\"170\" cy=\"54\" r=\"7\" fill=\"#C4B2FF\"></circle><circle cx=\"170\" cy=\"41\" r=\"7\" fill=\"#FF9EC0\"></circle><circle cx=\"170\" cy=\"28\" r=\"7\" fill=\"#FFE15A\"></circle><circle cx=\"235\" cy=\"80\" r=\"7\" fill=\"#C4B2FF\"></circle><circle cx=\"235\" cy=\"67\" r=\"7\" fill=\"#C4B2FF\"></circle><circle cx=\"235\" cy=\"54\" r=\"7\" fill=\"#C4B2FF\"></circle><circle cx=\"235\" cy=\"41\" r=\"7\" fill=\"#FF9EC0\"></circle><circle cx=\"235\" cy=\"28\" r=\"7\" fill=\"#FFE15A\"></circle><circle cx=\"235\" cy=\"15\" r=\"7\" fill=\"#9FE0C2\"></circle></g></svg>"
+    },
+    {
+      "title": "Rhythm",
+      "text": "Block, strum, pulse, offbeat, stab, 3-3-2, or arps up and up-down. Add swing, set the tempo.",
+      "radius": "4px 9px 6px 7px",
+      "tint": "e",
+      "screenRadius": "4px 6px 3px 5px",
+      "art": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 90\" aria-hidden=\"true\"><g stroke-width=\"2\" style=\"stroke: var(--line)\"><rect x=\"12\" y=\"26\" width=\"44\" height=\"38\" rx=\"5\" fill=\"#9FE0C2\"></rect><rect x=\"62\" y=\"34\" width=\"10\" height=\"22\" rx=\"3\" fill=\"none\" stroke-dasharray=\"3 3\"></rect><rect x=\"78\" y=\"26\" width=\"44\" height=\"38\" rx=\"5\" fill=\"#9FE0C2\"></rect><rect x=\"128\" y=\"34\" width=\"10\" height=\"22\" rx=\"3\" fill=\"none\" stroke-dasharray=\"3 3\"></rect><rect x=\"144\" y=\"26\" width=\"28\" height=\"38\" rx=\"5\" fill=\"#9FE0C2\"></rect><rect x=\"178\" y=\"34\" width=\"10\" height=\"22\" rx=\"3\" fill=\"none\" stroke-dasharray=\"3 3\"></rect><rect x=\"194\" y=\"26\" width=\"44\" height=\"38\" rx=\"5\" fill=\"#9FE0C2\"></rect><rect x=\"244\" y=\"26\" width=\"24\" height=\"38\" rx=\"5\" fill=\"#FF9EC0\"></rect></g></svg>"
+    },
+    {
+      "title": "Melody + bass",
+      "text": "Melodies that rise, fall, wave or wander, with an optional 1- or 2-bar repeat. Bass on the root, offbeat, octaves or rolling.",
+      "radius": "8px 4px 9px 5px",
+      "tint": "b",
+      "screenRadius": "6px 3px 5px 4px",
+      "art": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 90\" aria-hidden=\"true\"><path d=\"M14 52 C 40 14, 66 14, 92 40 S 144 70, 170 34 S 230 10, 266 30\" fill=\"none\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-dasharray=\"2 6\" style=\"stroke: var(--line)\"></path><g stroke-width=\"2\" style=\"stroke: var(--line)\"><circle cx=\"14\" cy=\"52\" r=\"6\" fill=\"#9CC8FF\"></circle><circle cx=\"52\" cy=\"25\" r=\"6\" fill=\"#9CC8FF\"></circle><circle cx=\"92\" cy=\"40\" r=\"6\" fill=\"#9CC8FF\"></circle><circle cx=\"130\" cy=\"58\" r=\"6\" fill=\"#9CC8FF\"></circle><circle cx=\"170\" cy=\"34\" r=\"6\" fill=\"#9CC8FF\"></circle><circle cx=\"214\" cy=\"18\" r=\"6\" fill=\"#9CC8FF\"></circle><circle cx=\"266\" cy=\"30\" r=\"6\" fill=\"#9CC8FF\"></circle><rect x=\"14\" y=\"76\" width=\"30\" height=\"8\" rx=\"3\" fill=\"#FFB59A\"></rect><rect x=\"84\" y=\"76\" width=\"30\" height=\"8\" rx=\"3\" fill=\"#FFB59A\"></rect><rect x=\"154\" y=\"76\" width=\"30\" height=\"8\" rx=\"3\" fill=\"#FFB59A\"></rect><rect x=\"224\" y=\"76\" width=\"30\" height=\"8\" rx=\"3\" fill=\"#FFB59A\"></rect></g></svg>"
+    },
+    {
+      "title": "Piano roll + export",
+      "text": "See every note on the piano roll. Save chords and melody as one .mid for any instrument.",
+      "radius": "2px 2px 18px 2px",
+      "note": {
+        "bg": "--n1",
+        "rotate": "0.8deg"
+      },
+      "art": "\n<div style=\"flex: 1; height: 88px; box-sizing: border-box; background-color: #FFFEFA; background-image: linear-gradient(#E6EDF5 1px, transparent 1px), linear-gradient(90deg, #E6EDF5 1px, transparent 1px); background-size: 12px 12px; border: 2px solid #2B3A67; border-radius: 3px 6px 4px 5px; overflow: hidden\"><svg width=\"100%\" height=\"100%\" viewBox=\"0 0 200 84\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><g fill=\"#C4B2FF\" stroke=\"#2B3A67\" stroke-width=\"1.6\"><rect x=\"4\" y=\"56\" width=\"44\" height=\"8\" rx=\"2\"></rect><rect x=\"4\" y=\"44\" width=\"44\" height=\"8\" rx=\"2\"></rect><rect x=\"52\" y=\"60\" width=\"44\" height=\"8\" rx=\"2\"></rect><rect x=\"52\" y=\"48\" width=\"44\" height=\"8\" rx=\"2\"></rect><rect x=\"100\" y=\"52\" width=\"44\" height=\"8\" rx=\"2\"></rect><rect x=\"100\" y=\"40\" width=\"44\" height=\"8\" rx=\"2\"></rect><rect x=\"148\" y=\"56\" width=\"48\" height=\"8\" rx=\"2\"></rect><rect x=\"148\" y=\"44\" width=\"48\" height=\"8\" rx=\"2\"></rect></g><g fill=\"#FF9EC0\" stroke=\"#2B3A67\" stroke-width=\"1.6\"><rect x=\"6\" y=\"20\" width=\"18\" height=\"7\" rx=\"2\"></rect><rect x=\"30\" y=\"12\" width=\"14\" height=\"7\" rx=\"2\"></rect><rect x=\"56\" y=\"18\" width=\"24\" height=\"7\" rx=\"2\"></rect><rect x=\"104\" y=\"8\" width=\"18\" height=\"7\" rx=\"2\"></rect><rect x=\"128\" y=\"16\" width=\"14\" height=\"7\" rx=\"2\"></rect><rect x=\"152\" y=\"24\" width=\"30\" height=\"7\" rx=\"2\"></rect></g></svg></div>\n<svg width=\"58\" height=\"72\" viewBox=\"0 0 58 72\" aria-hidden=\"true\" style=\"flex: none\"><path d=\"M6 4 L38 4 L52 18 L52 68 L6 68 Z M38 4 L38 18 L52 18\" fill=\"#FFFEFA\" stroke=\"#2B3A67\" stroke-width=\"2.2\" stroke-linejoin=\"round\"></path><text x=\"29\" y=\"50\" text-anchor=\"middle\" style=\"fill: #2B3A67; font-family: 'Caveat', cursive; font-weight: 700; font-size: 18px\">.mid</text></svg>\n"
+    }
+  ],
+  "presets": {
+    "heading": "Start from a preset",
+    "items": [
+      [
+        "House",
+        "Deep House",
+        "-1deg"
+      ],
+      [
+        "House",
+        "Piano House",
+        "1deg"
+      ],
+      [
+        "House",
+        "Organ Stab",
+        "-0.5deg"
+      ],
+      [
+        "Lo-fi",
+        "Sunday Lo-fi",
+        "1.2deg"
+      ],
+      [
+        "Pop",
+        "Pop Anthem",
+        "-1.2deg"
+      ],
+      [
+        "Synthwave",
+        "Night Drive",
+        "0.6deg"
+      ],
+      [
+        "Ambient",
+        "Dreamy Dorian",
+        "-0.8deg"
+      ],
+      [
+        "Indie",
+        "Bright Mixo",
+        "1deg"
+      ],
+      [
+        "Ballad",
+        "Rainy Piano",
+        "-0.6deg"
+      ]
+    ]
+  },
+  "buy": {
+    "details": [
+      [
+        "Formats",
+        "{formats}"
+      ],
+      [
+        "Systems",
+        "{systems}"
+      ],
+      [
+        "Output",
+        ".mid file: chords + melody"
+      ],
+      [
+        "Presets",
+        "9, across house, lo-fi, pop and more"
+      ],
+      [
+        "Themes",
+        "light + dark"
+      ],
+      [
+        "Download",
+        "{download}"
+      ]
+    ],
+    "tint": "l",
+    "rotate": "0.6deg",
+    "tape": {
+      "peach": false,
+      "rotate": "-6deg"
+    },
+    "price": "{price}",
+    "note": "One-time price, in USD.",
+    "button": "buy daifuku",
+    "alt": "or get the trio for {prices.all}",
+    "foot": "Secure checkout · license key sent to your email",
+    "footIcon": "M6 11 V8 A6 6 0 0 1 18 8 V11 M5 11 H19 V21 H5 Z"
+  },
+  "pair": {
+    "other": "mochi",
+    "text": "Drop daifuku's .mid on mochi and your chords come out soft and pastel."
+  },
+  "_skipped": [
+    "roll-h"
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "id": "kakigori",
+  "title": "kakigori: spectrum analyzer",
+  "tag": "spectrum analyzer",
+  "lead": "A spectrum analyzer that tells you what it sees. Spectrum, spectrogram, stereo field and loudness on one page, plus a target curve that says when your mix is a bit bright or bass heavy.",
+  "titleSize": "clamp(64px, 8vw, 112px)",
+  "heroCta": "Get kakigori free",
+  "note": {
+    "bg": "--n4",
+    "radius": "2px 2px 22px 2px",
+    "rotate": "1.2deg",
+    "tapePeach": false,
+    "tapeRotate": "-3deg"
+  },
+  "face": {
+    "viewBox": "0 0 44 46",
+    "inner": "<path d=\"M6 24 Q6 6 22 5 Q38 6 38 24 Z\" fill=\"#FFFEFA\" stroke-width=\"2\" stroke-linejoin=\"round\" style=\"stroke: var(--line)\"></path><path d=\"M9 17 Q14 9 22 8 Q24 16 20 24 L9 24 Z\" fill=\"#FF9EC0\" opacity=\"0.85\"></path><path d=\"M22 8 Q30 9 35 17 L35 24 L20 24 Q24 16 22 8 Z\" fill=\"#9CC8FF\" opacity=\"0.8\"></path><path d=\"M13 24 Q18 18 27 19 Q33 20 36 24 Z\" fill=\"#FFE08A\" opacity=\"0.9\"></path><circle cx=\"18\" cy=\"16\" r=\"1.3\" fill=\"#2B3A67\"></circle><circle cx=\"26\" cy=\"16\" r=\"1.3\" fill=\"#2B3A67\"></circle><path d=\"M19.5 19 Q22 20.8 24.5 19\" fill=\"none\" stroke=\"#2B3A67\" stroke-width=\"1.5\" stroke-linecap=\"round\"></path><path d=\"M4 24 H40 L35 42 H9 Z\" fill=\"#C3B0FF\" stroke-width=\"2\" stroke-linejoin=\"round\" style=\"stroke: var(--line)\"></path><path d=\"M10 30 H34 M12 36 H32\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"1.6\" stroke-linecap=\"round\" opacity=\"0.7\"></path>"
+  },
+  "inside": [
+    [
+      "4",
+      "views: spectrum, spectrogram, stereo, loudness"
+    ],
+    [
+      "3",
+      "genre target curves"
+    ],
+    [
+      "2",
+      "snapshots to compare, A and B"
+    ],
+    [
+      "8",
+      "seconds of spectrogram history"
+    ],
+    [
+      "1",
+      "sidechain overlay that shows clashes"
+    ],
+    [
+      "2",
+      "themes: light + dark"
+    ]
+  ],
+  "lookText": "The whole plugin on one notebook page, in light or dark.",
+  "lookTapes": [
+    {
+      "peach": true,
+      "style": "top: -12px; left: -18px; width: 90px; transform: rotate(-28deg)"
+    },
+    {
+      "peach": false,
+      "style": "top: -12px; right: -18px; width: 90px; transform: rotate(28deg)"
+    }
+  ],
+  "tour": [
+    {
+      "title": "Spectrum",
+      "text": "A live spectrum with speed and slope controls. Turn on peak hold, or point at the curve to read a frequency.",
+      "radius": "5px 9px 4px 8px",
+      "tint": "b",
+      "screenRadius": "4px 9px 6px 7px",
+      "art": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 90\" aria-hidden=\"true\"><path d=\"M8 70 C 30 40, 50 24, 80 30 S 120 46, 150 40 S 200 56, 230 64 S 262 78, 272 82 L272 90 L8 90 Z\" fill=\"rgba(156,200,255,0.45)\"></path><path d=\"M8 70 C 30 40, 50 24, 80 30 S 120 46, 150 40 S 200 56, 230 64 S 262 78, 272 82\" fill=\"none\" stroke-width=\"2.6\" stroke-linecap=\"round\" style=\"stroke: var(--line)\"></path><path d=\"M150 8 V86\" fill=\"none\" stroke-width=\"1.4\" stroke-dasharray=\"3 3\" style=\"stroke: var(--line)\"></path><rect x=\"156\" y=\"8\" width=\"66\" height=\"22\" rx=\"6\" fill=\"#FFFEFA\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></rect><text x=\"189\" y=\"23\" text-anchor=\"middle\" style=\"fill: #2B3A67; font-family: 'Kalam', cursive; font-size: 12px; font-weight: 700\">1.2 kHz</text></svg>"
+    },
+    {
+      "title": "Target curves",
+      "text": "Pick EDM / pop, hip-hop or acoustic and kakigori compares your lows and highs: on target, a bit bright, bass heavy or thin lows.",
+      "radius": "9px 5px 8px 4px",
+      "tint": "l",
+      "screenRadius": "8px 4px 9px 5px",
+      "art": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 90\" aria-hidden=\"true\"><path d=\"M8 50 C 60 42, 120 44, 200 52 S 260 60, 272 62\" fill=\"none\" stroke-width=\"2\" stroke-dasharray=\"6 5\" style=\"stroke: var(--line)\"></path><path d=\"M8 56 C 50 40, 100 40, 150 44 S 220 30, 272 22\" fill=\"none\" stroke=\"#FF8FB8\" stroke-width=\"2.8\" stroke-linecap=\"round\"></path><rect x=\"150\" y=\"62\" width=\"110\" height=\"22\" rx=\"11\" fill=\"rgba(255,225,90,0.85)\" stroke-width=\"1.8\" style=\"stroke: var(--line)\"></rect><text x=\"205\" y=\"77\" text-anchor=\"middle\" style=\"fill: #2B3A67; font-family: 'Kalam', cursive; font-size: 12px; font-weight: 700\">a bit bright</text><text x=\"14\" y=\"80\" text-anchor=\"start\" style=\"fill: var(--ink); font-family: 'Kalam', cursive; font-size: 12px; font-weight: 400\">target</text></svg>"
+    },
+    {
+      "title": "Snapshots",
+      "text": "Freeze the current curve as A or B, then compare it with what is playing now.",
+      "radius": "4px 9px 6px 7px",
+      "tint": "f",
+      "screenRadius": "6px 8px 5px 9px",
+      "art": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 90\" aria-hidden=\"true\"><path d=\"M8 66 C 40 36, 70 26, 110 34 S 170 54, 210 56 S 260 70, 272 74\" fill=\"none\" stroke=\"#5B9BEA\" stroke-width=\"2.6\" stroke-linecap=\"round\"></path><path d=\"M8 74 C 40 50, 70 40, 110 42 S 170 40, 210 46 S 260 62, 272 66\" fill=\"none\" stroke=\"#FF8FB8\" stroke-width=\"2.6\" stroke-linecap=\"round\"></path><circle cx=\"24\" cy=\"14\" r=\"5\" fill=\"#5B9BEA\"></circle><text x=\"34\" y=\"19\" text-anchor=\"start\" style=\"fill: var(--ink); font-family: 'Kalam', cursive; font-size: 13px; font-weight: 700\">A</text><circle cx=\"64\" cy=\"14\" r=\"5\" fill=\"#FF8FB8\"></circle><text x=\"74\" y=\"19\" text-anchor=\"start\" style=\"fill: var(--ink); font-family: 'Kalam', cursive; font-size: 13px; font-weight: 700\">B</text></svg>"
+    },
+    {
+      "title": "Sidechain clashes",
+      "text": "Show the sidechain on top and kakigori shades where it fights with your track.",
+      "radius": "8px 4px 9px 5px",
+      "tint": "a",
+      "screenRadius": "9px 6px 7px 4px",
+      "art": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 90\" aria-hidden=\"true\"><path d=\"M60 90 L60 20 C 80 18, 100 26, 120 40 L120 90 Z\" fill=\"rgba(255,111,165,0.3)\"></path><path d=\"M8 80 C 30 30, 60 18, 90 24 S 150 60, 200 70 S 260 80, 272 84\" fill=\"none\" stroke-width=\"2.6\" stroke-linecap=\"round\" style=\"stroke: var(--line)\"></path><path d=\"M8 86 C 40 70, 70 30, 100 34 S 140 76, 180 84 S 260 88, 272 88\" fill=\"none\" stroke=\"#FFB59A\" stroke-width=\"2.4\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"></path><text x=\"90\" y=\"14\" text-anchor=\"middle\" style=\"fill: var(--ink); font-family: 'Kalam', cursive; font-size: 12px; font-weight: 700\">clash</text></svg>"
+    },
+    {
+      "title": "Spectrogram",
+      "text": "Frequency over time, newest on the right, with about 8 seconds of history.",
+      "radius": "6px 8px 5px 9px",
+      "tint": "e",
+      "screenRadius": "5px 9px 4px 8px",
+      "art": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 90\" aria-hidden=\"true\"><rect x=\"8\" y=\"6\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"8\" y=\"19\" width=\"11\" height=\"12\" fill=\"#FF8FB8\"></rect><rect x=\"8\" y=\"32\" width=\"11\" height=\"12\" fill=\"#FFB59A\"></rect><rect x=\"8\" y=\"45\" width=\"11\" height=\"12\" fill=\"#FFE15A\"></rect><rect x=\"8\" y=\"58\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"8\" y=\"71\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"20\" y=\"6\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"20\" y=\"19\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"20\" y=\"32\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"20\" y=\"45\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"20\" y=\"58\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"20\" y=\"71\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"32\" y=\"6\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"32\" y=\"19\" width=\"11\" height=\"12\" fill=\"#C4B2FF\"></rect><rect x=\"32\" y=\"32\" width=\"11\" height=\"12\" fill=\"#9CC8FF\"></rect><rect x=\"32\" y=\"45\" width=\"11\" height=\"12\" fill=\"#FFB59A\"></rect><rect x=\"32\" y=\"58\" width=\"11\" height=\"12\" fill=\"#9FE0C2\"></rect><rect x=\"32\" y=\"71\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"44\" y=\"6\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"44\" y=\"19\" width=\"11\" height=\"12\" fill=\"#9CC8FF\"></rect><rect x=\"44\" y=\"32\" width=\"11\" height=\"12\" fill=\"#FF8FB8\"></rect><rect x=\"44\" y=\"45\" width=\"11\" height=\"12\" fill=\"#C4B2FF\"></rect><rect x=\"44\" y=\"58\" width=\"11\" height=\"12\" fill=\"#9CC8FF\"></rect><rect x=\"44\" y=\"71\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"56\" y=\"6\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"56\" y=\"19\" width=\"11\" height=\"12\" fill=\"#9FE0C2\"></rect><rect x=\"56\" y=\"32\" width=\"11\" height=\"12\" fill=\"#C4B2FF\"></rect><rect x=\"56\" y=\"45\" width=\"11\" height=\"12\" fill=\"#FF8FB8\"></rect><rect x=\"56\" y=\"58\" width=\"11\" height=\"12\" fill=\"#C4B2FF\"></rect><rect x=\"56\" y=\"71\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"68\" y=\"6\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"68\" y=\"19\" width=\"11\" height=\"12\" fill=\"#FF8FB8\"></rect><rect x=\"68\" y=\"32\" width=\"11\" height=\"12\" fill=\"#FFB59A\"></rect><rect x=\"68\" y=\"45\" width=\"11\" height=\"12\" fill=\"#FFE15A\"></rect><rect x=\"68\" y=\"58\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"68\" y=\"71\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"80\" y=\"6\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"80\" y=\"19\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"80\" y=\"32\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"80\" y=\"45\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"80\" y=\"58\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"80\" y=\"71\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"92\" y=\"6\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"92\" y=\"19\" width=\"11\" height=\"12\" fill=\"#C4B2FF\"></rect><rect x=\"92\" y=\"32\" width=\"11\" height=\"12\" fill=\"#9CC8FF\"></rect><rect x=\"92\" y=\"45\" width=\"11\" height=\"12\" fill=\"#FFB59A\"></rect><rect x=\"92\" y=\"58\" width=\"11\" height=\"12\" fill=\"#9FE0C2\"></rect><rect x=\"92\" y=\"71\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"104\" y=\"6\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"104\" y=\"19\" width=\"11\" height=\"12\" fill=\"#9CC8FF\"></rect><rect x=\"104\" y=\"32\" width=\"11\" height=\"12\" fill=\"#FF8FB8\"></rect><rect x=\"104\" y=\"45\" width=\"11\" height=\"12\" fill=\"#C4B2FF\"></rect><rect x=\"104\" y=\"58\" width=\"11\" height=\"12\" fill=\"#9CC8FF\"></rect><rect x=\"104\" y=\"71\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"116\" y=\"6\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"116\" y=\"19\" width=\"11\" height=\"12\" fill=\"#9FE0C2\"></rect><rect x=\"116\" y=\"32\" width=\"11\" height=\"12\" fill=\"#C4B2FF\"></rect><rect x=\"116\" y=\"45\" width=\"11\" height=\"12\" fill=\"#FF8FB8\"></rect><rect x=\"116\" y=\"58\" width=\"11\" height=\"12\" fill=\"#C4B2FF\"></rect><rect x=\"116\" y=\"71\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"128\" y=\"6\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"128\" y=\"19\" width=\"11\" height=\"12\" fill=\"#FF8FB8\"></rect><rect x=\"128\" y=\"32\" width=\"11\" height=\"12\" fill=\"#FFB59A\"></rect><rect x=\"128\" y=\"45\" width=\"11\" height=\"12\" fill=\"#FFE15A\"></rect><rect x=\"128\" y=\"58\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"128\" y=\"71\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"140\" y=\"6\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"140\" y=\"19\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"140\" y=\"32\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"140\" y=\"45\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"140\" y=\"58\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"140\" y=\"71\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"152\" y=\"6\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"152\" y=\"19\" width=\"11\" height=\"12\" fill=\"#C4B2FF\"></rect><rect x=\"152\" y=\"32\" width=\"11\" height=\"12\" fill=\"#9CC8FF\"></rect><rect x=\"152\" y=\"45\" width=\"11\" height=\"12\" fill=\"#FFB59A\"></rect><rect x=\"152\" y=\"58\" width=\"11\" height=\"12\" fill=\"#9FE0C2\"></rect><rect x=\"152\" y=\"71\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"164\" y=\"6\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"164\" y=\"19\" width=\"11\" height=\"12\" fill=\"#9CC8FF\"></rect><rect x=\"164\" y=\"32\" width=\"11\" height=\"12\" fill=\"#FF8FB8\"></rect><rect x=\"164\" y=\"45\" width=\"11\" height=\"12\" fill=\"#C4B2FF\"></rect><rect x=\"164\" y=\"58\" width=\"11\" height=\"12\" fill=\"#9CC8FF\"></rect><rect x=\"164\" y=\"71\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"176\" y=\"6\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"176\" y=\"19\" width=\"11\" height=\"12\" fill=\"#9FE0C2\"></rect><rect x=\"176\" y=\"32\" width=\"11\" height=\"12\" fill=\"#C4B2FF\"></rect><rect x=\"176\" y=\"45\" width=\"11\" height=\"12\" fill=\"#FF8FB8\"></rect><rect x=\"176\" y=\"58\" width=\"11\" height=\"12\" fill=\"#C4B2FF\"></rect><rect x=\"176\" y=\"71\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"188\" y=\"6\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"188\" y=\"19\" width=\"11\" height=\"12\" fill=\"#FF8FB8\"></rect><rect x=\"188\" y=\"32\" width=\"11\" height=\"12\" fill=\"#FFB59A\"></rect><rect x=\"188\" y=\"45\" width=\"11\" height=\"12\" fill=\"#FFE15A\"></rect><rect x=\"188\" y=\"58\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"188\" y=\"71\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"200\" y=\"6\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"200\" y=\"19\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"200\" y=\"32\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"200\" y=\"45\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"200\" y=\"58\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"200\" y=\"71\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"212\" y=\"6\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"212\" y=\"19\" width=\"11\" height=\"12\" fill=\"#C4B2FF\"></rect><rect x=\"212\" y=\"32\" width=\"11\" height=\"12\" fill=\"#9CC8FF\"></rect><rect x=\"212\" y=\"45\" width=\"11\" height=\"12\" fill=\"#FFB59A\"></rect><rect x=\"212\" y=\"58\" width=\"11\" height=\"12\" fill=\"#9FE0C2\"></rect><rect x=\"212\" y=\"71\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"224\" y=\"6\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"224\" y=\"19\" width=\"11\" height=\"12\" fill=\"#9CC8FF\"></rect><rect x=\"224\" y=\"32\" width=\"11\" height=\"12\" fill=\"#FF8FB8\"></rect><rect x=\"224\" y=\"45\" width=\"11\" height=\"12\" fill=\"#C4B2FF\"></rect><rect x=\"224\" y=\"58\" width=\"11\" height=\"12\" fill=\"#9CC8FF\"></rect><rect x=\"224\" y=\"71\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"236\" y=\"6\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"236\" y=\"19\" width=\"11\" height=\"12\" fill=\"#9FE0C2\"></rect><rect x=\"236\" y=\"32\" width=\"11\" height=\"12\" fill=\"#C4B2FF\"></rect><rect x=\"236\" y=\"45\" width=\"11\" height=\"12\" fill=\"#FF8FB8\"></rect><rect x=\"236\" y=\"58\" width=\"11\" height=\"12\" fill=\"#C4B2FF\"></rect><rect x=\"236\" y=\"71\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"248\" y=\"6\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"248\" y=\"19\" width=\"11\" height=\"12\" fill=\"#FF8FB8\"></rect><rect x=\"248\" y=\"32\" width=\"11\" height=\"12\" fill=\"#FFB59A\"></rect><rect x=\"248\" y=\"45\" width=\"11\" height=\"12\" fill=\"#FFE15A\"></rect><rect x=\"248\" y=\"58\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"248\" y=\"71\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"260\" y=\"6\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"260\" y=\"19\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"260\" y=\"32\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"260\" y=\"45\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"260\" y=\"58\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><rect x=\"260\" y=\"71\" width=\"11\" height=\"12\" fill=\"#E8E0FF\"></rect><path d=\"M272 4 V86\" fill=\"none\" stroke-width=\"2\" style=\"stroke: var(--line)\"></path><text x=\"266\" y=\"86\" text-anchor=\"end\" style=\"fill: var(--ink); font-family: 'Kalam', cursive; font-size: 11px; font-weight: 700\">now</text></svg>"
+    },
+    {
+      "title": "Stereo + loudness",
+      "text": "A stereo scope with correlation, width and balance. Momentary, short-term and integrated loudness, plus true peak.",
+      "radius": "2px 2px 2px 18px",
+      "note": {
+        "bg": "--n3",
+        "rotate": "-0.8deg"
+      },
+      "art": "<svg width=\"220\" height=\"96\" viewBox=\"0 0 220 96\" aria-hidden=\"true\"><circle cx=\"50\" cy=\"48\" r=\"34\" fill=\"#FFFEFA\" stroke=\"#2B3A67\" stroke-width=\"2\"></circle><path d=\"M50 14 V82 M16 48 H84\" fill=\"none\" stroke=\"#2B3A67\" stroke-width=\"1\" opacity=\"0.4\"></path><path d=\"M42 30 L58 64 M36 52 L62 40 M46 60 L56 34\" fill=\"none\" stroke=\"#FF6FA5\" stroke-width=\"2\" stroke-linecap=\"round\"></path><rect x=\"110\" y=\"30\" width=\"16\" height=\"56\" rx=\"3\" fill=\"#9FE0C2\" stroke=\"#2B3A67\" stroke-width=\"1.6\"></rect><rect x=\"134\" y=\"42\" width=\"16\" height=\"44\" rx=\"3\" fill=\"#9CC8FF\" stroke=\"#2B3A67\" stroke-width=\"1.6\"></rect><rect x=\"158\" y=\"24\" width=\"16\" height=\"62\" rx=\"3\" fill=\"#FFE15A\" stroke=\"#2B3A67\" stroke-width=\"1.6\"></rect><rect x=\"182\" y=\"56\" width=\"16\" height=\"30\" rx=\"3\" fill=\"#FF8FB8\" stroke=\"#2B3A67\" stroke-width=\"1.6\"></rect><text x=\"160\" y=\"16\" text-anchor=\"middle\" style=\"fill: #2B3A67; font-family: 'Caveat', cursive; font-weight: 700; font-size: 18px\">LUFS</text></svg>"
+    }
+  ],
+  "buy": {
+    "details": [
+      [
+        "Formats",
+        "{formats}"
+      ],
+      [
+        "Systems",
+        "{systems}"
+      ],
+      [
+        "Views",
+        "spectrum, spectrogram, stereo, loudness"
+      ],
+      [
+        "Loudness",
+        "momentary, short-term, integrated, true peak"
+      ],
+      [
+        "Targets",
+        "EDM / pop, hip-hop, acoustic"
+      ],
+      [
+        "Themes",
+        "light + dark"
+      ],
+      [
+        "Download",
+        "{download}"
+      ]
+    ],
+    "tint": "b",
+    "rotate": "-0.6deg",
+    "tape": {
+      "peach": true,
+      "rotate": "6deg"
+    },
+    "price": "free",
+    "note": "Free to download.",
+    "button": "download kakigori",
+    "alt": null,
+    "foot": "No payment needed · just download and play",
+    "footIcon": "M6 11 V8 A6 6 0 0 1 18 8 V11 M5 11 H19 V21 H5 Z"
+  },
+  "pair": {
+    "other": "tteokbokki",
+    "text": "See how much low end tteokbokki is really pushing."
+  }
+}

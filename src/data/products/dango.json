@@ -1,0 +1,186 @@
+{
+  "id": "dango",
+  "title": "dango: drum machine",
+  "tag": "drum machine",
+  "lead": "A 16-step drum machine with eight sounds, four patterns and a groove section. Use the built-in synth drums or drop in your own samples.",
+  "titleSize": "clamp(80px, 10vw, 136px)",
+  "heroCta": "Get dango free",
+  "note": {
+    "bg": "--n2",
+    "radius": "2px 2px 22px 2px",
+    "rotate": "1.2deg",
+    "tapePeach": false,
+    "tapeRotate": "-3deg"
+  },
+  "face": {
+    "viewBox": "0 0 44 44",
+    "inner": "<path d=\"M22 2 V42\" fill=\"none\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke=\"#B98A4A\"></path><circle cx=\"22\" cy=\"10\" r=\"7.5\" fill=\"#FFB3CC\" stroke-width=\"2\" style=\"stroke: var(--line)\"></circle><circle cx=\"22\" cy=\"22\" r=\"7.5\" fill=\"#FFFDF6\" stroke-width=\"2\" style=\"stroke: var(--line)\"></circle><circle cx=\"22\" cy=\"34\" r=\"7.5\" fill=\"#B9E4B0\" stroke-width=\"2\" style=\"stroke: var(--line)\"></circle><circle cx=\"19.5\" cy=\"21\" r=\"1.2\" fill=\"#2B3A67\"></circle><circle cx=\"24.5\" cy=\"21\" r=\"1.2\" fill=\"#2B3A67\"></circle><path d=\"M20 24 Q 22 25.6 24 24\" fill=\"none\" stroke=\"#2B3A67\" stroke-width=\"1.4\" stroke-linecap=\"round\"></path>"
+  },
+  "inside": [
+    [
+      "8",
+      "sounds, kick to perc"
+    ],
+    [
+      "16",
+      "steps per pattern"
+    ],
+    [
+      "4",
+      "patterns, chain A to D"
+    ],
+    [
+      "3",
+      "step lanes: velocity, chance, ratchet"
+    ],
+    [
+      "6",
+      "knobs on every sound"
+    ],
+    [
+      "5",
+      "kits to start from"
+    ]
+  ],
+  "lookText": "The whole plugin on one notebook page, in light or dark.",
+  "lookTapes": [
+    {
+      "peach": true,
+      "style": "top: -12px; left: -18px; width: 90px; transform: rotate(-28deg)"
+    },
+    {
+      "peach": false,
+      "style": "top: -12px; right: -18px; width: 90px; transform: rotate(28deg)"
+    }
+  ],
+  "tour": [
+    {
+      "title": "Step sequencer",
+      "text": "16 steps for every sound. Click a step to toggle it, drag it to set its value.",
+      "radius": "5px 9px 4px 8px",
+      "tint": "a",
+      "screenRadius": "4px 9px 6px 7px",
+      "art": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 90\" aria-hidden=\"true\"><rect x=\"12.0\" y=\"8\" width=\"13\" height=\"14\" rx=\"3\" fill=\"#FFB3CC\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></rect><rect x=\"28.2\" y=\"8\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"44.5\" y=\"8\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"60.8\" y=\"8\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"77.0\" y=\"8\" width=\"13\" height=\"14\" rx=\"3\" fill=\"#FFB3CC\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></rect><rect x=\"93.2\" y=\"8\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"109.5\" y=\"8\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"125.8\" y=\"8\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"142.0\" y=\"8\" width=\"13\" height=\"14\" rx=\"3\" fill=\"#FFB3CC\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></rect><rect x=\"158.2\" y=\"8\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"174.5\" y=\"8\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"190.8\" y=\"8\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"207.0\" y=\"8\" width=\"13\" height=\"14\" rx=\"3\" fill=\"#FFB3CC\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></rect><rect x=\"223.2\" y=\"8\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"239.5\" y=\"8\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"255.8\" y=\"8\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"12.0\" y=\"28\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"28.2\" y=\"28\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"44.5\" y=\"28\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"60.8\" y=\"28\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"77.0\" y=\"28\" width=\"13\" height=\"14\" rx=\"3\" fill=\"#9CC8FF\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></rect><rect x=\"93.2\" y=\"28\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"109.5\" y=\"28\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"125.8\" y=\"28\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"142.0\" y=\"28\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"158.2\" y=\"28\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"174.5\" y=\"28\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"190.8\" y=\"28\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"207.0\" y=\"28\" width=\"13\" height=\"14\" rx=\"3\" fill=\"#9CC8FF\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></rect><rect x=\"223.2\" y=\"28\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"239.5\" y=\"28\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"255.8\" y=\"28\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"12.0\" y=\"48\" width=\"13\" height=\"14\" rx=\"3\" fill=\"#FFE15A\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></rect><rect x=\"28.2\" y=\"48\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"44.5\" y=\"48\" width=\"13\" height=\"14\" rx=\"3\" fill=\"#FFE15A\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></rect><rect x=\"60.8\" y=\"48\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"77.0\" y=\"48\" width=\"13\" height=\"14\" rx=\"3\" fill=\"#FFE15A\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></rect><rect x=\"93.2\" y=\"48\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"109.5\" y=\"48\" width=\"13\" height=\"14\" rx=\"3\" fill=\"#FFE15A\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></rect><rect x=\"125.8\" y=\"48\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"142.0\" y=\"48\" width=\"13\" height=\"14\" rx=\"3\" fill=\"#FFE15A\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></rect><rect x=\"158.2\" y=\"48\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"174.5\" y=\"48\" width=\"13\" height=\"14\" rx=\"3\" fill=\"#FFE15A\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></rect><rect x=\"190.8\" y=\"48\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"207.0\" y=\"48\" width=\"13\" height=\"14\" rx=\"3\" fill=\"#FFE15A\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></rect><rect x=\"223.2\" y=\"48\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"239.5\" y=\"48\" width=\"13\" height=\"14\" rx=\"3\" fill=\"#FFE15A\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></rect><rect x=\"255.8\" y=\"48\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"12.0\" y=\"68\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"28.2\" y=\"68\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"44.5\" y=\"68\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"60.8\" y=\"68\" width=\"13\" height=\"14\" rx=\"3\" fill=\"#9FE0C2\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></rect><rect x=\"77.0\" y=\"68\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"93.2\" y=\"68\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"109.5\" y=\"68\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"125.8\" y=\"68\" width=\"13\" height=\"14\" rx=\"3\" fill=\"#9FE0C2\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></rect><rect x=\"142.0\" y=\"68\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"158.2\" y=\"68\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"174.5\" y=\"68\" width=\"13\" height=\"14\" rx=\"3\" fill=\"#9FE0C2\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></rect><rect x=\"190.8\" y=\"68\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"207.0\" y=\"68\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"223.2\" y=\"68\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect><rect x=\"239.5\" y=\"68\" width=\"13\" height=\"14\" rx=\"3\" fill=\"#9FE0C2\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></rect><rect x=\"255.8\" y=\"68\" width=\"13\" height=\"14\" rx=\"3\" fill=\"none\" stroke-width=\"1.2\" opacity=\"0.45\" style=\"stroke: var(--line)\"></rect></svg>"
+    },
+    {
+      "title": "Step lanes",
+      "text": "Velocity, chance and ratchet live on each step. Pick a lane, then drag across the steps.",
+      "radius": "9px 5px 8px 4px",
+      "tint": "f",
+      "screenRadius": "8px 4px 9px 5px",
+      "art": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 90\" aria-hidden=\"true\"><rect x=\"12.0\" y=\"20\" width=\"11\" height=\"62\" rx=\"2\" fill=\"#C4B2FF\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></rect><rect x=\"28.2\" y=\"52\" width=\"11\" height=\"30\" rx=\"2\" fill=\"#C4B2FF\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></rect><rect x=\"44.5\" y=\"38\" width=\"11\" height=\"44\" rx=\"2\" fill=\"#C4B2FF\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></rect><rect x=\"60.8\" y=\"56\" width=\"11\" height=\"26\" rx=\"2\" fill=\"none\" stroke-width=\"1.6\" stroke-dasharray=\"3 3\" style=\"stroke: var(--line)\"></rect><rect x=\"77.0\" y=\"24\" width=\"11\" height=\"58\" rx=\"2\" fill=\"#C4B2FF\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></rect><rect x=\"93.2\" y=\"48\" width=\"11\" height=\"34\" rx=\"2\" fill=\"#C4B2FF\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></rect><rect x=\"109.5\" y=\"34\" width=\"11\" height=\"48\" rx=\"2\" fill=\"#C4B2FF\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></rect><text x=\"115.0\" y=\"30\" text-anchor=\"middle\" style=\"fill: var(--ink); font-family: 'Kalam', cursive; font-size: 11px; font-weight: 700\">×2</text><rect x=\"125.8\" y=\"60\" width=\"11\" height=\"22\" rx=\"2\" fill=\"#C4B2FF\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></rect><rect x=\"142.0\" y=\"18\" width=\"11\" height=\"64\" rx=\"2\" fill=\"#C4B2FF\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></rect><rect x=\"158.2\" y=\"54\" width=\"11\" height=\"28\" rx=\"2\" fill=\"#C4B2FF\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></rect><rect x=\"174.5\" y=\"42\" width=\"11\" height=\"40\" rx=\"2\" fill=\"#C4B2FF\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></rect><rect x=\"190.8\" y=\"52\" width=\"11\" height=\"30\" rx=\"2\" fill=\"none\" stroke-width=\"1.6\" stroke-dasharray=\"3 3\" style=\"stroke: var(--line)\"></rect><rect x=\"207.0\" y=\"26\" width=\"11\" height=\"56\" rx=\"2\" fill=\"#C4B2FF\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></rect><rect x=\"223.2\" y=\"46\" width=\"11\" height=\"36\" rx=\"2\" fill=\"#C4B2FF\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></rect><rect x=\"239.5\" y=\"32\" width=\"11\" height=\"50\" rx=\"2\" fill=\"#C4B2FF\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></rect><text x=\"245.0\" y=\"28\" text-anchor=\"middle\" style=\"fill: var(--ink); font-family: 'Kalam', cursive; font-size: 11px; font-weight: 700\">×2</text><rect x=\"255.8\" y=\"58\" width=\"11\" height=\"24\" rx=\"2\" fill=\"#C4B2FF\" stroke-width=\"1.6\" style=\"stroke: var(--line)\"></rect></svg>"
+    },
+    {
+      "title": "Patterns",
+      "text": "Four patterns per kit. Copy one to the next, or chain A to D for a longer loop.",
+      "radius": "4px 9px 6px 7px",
+      "tint": "b",
+      "screenRadius": "6px 8px 5px 9px",
+      "art": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 90\" aria-hidden=\"true\"><rect x=\"20\" y=\"16\" width=\"44\" height=\"44\" rx=\"8\" fill=\"none\" stroke-width=\"2\" style=\"stroke: var(--line)\"></rect><text x=\"42\" y=\"48\" text-anchor=\"middle\" style=\"fill: var(--ink); font-family: 'Caveat', cursive; font-weight: 700; font-size: 30px\">A</text><path d=\"M67 38 H83 M78 33 L83 38 L78 43\" fill=\"none\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"stroke: var(--line)\"></path><rect x=\"86\" y=\"16\" width=\"44\" height=\"44\" rx=\"8\" fill=\"rgba(255,225,90,0.85)\" stroke-width=\"2.4\" transform=\"rotate(-4 108 38)\" style=\"stroke: var(--line)\"></rect><text x=\"108\" y=\"48\" text-anchor=\"middle\" style=\"fill: #2B3A67; font-family: 'Caveat', cursive; font-weight: 700; font-size: 30px\">B</text><path d=\"M133 38 H149 M144 33 L149 38 L144 43\" fill=\"none\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"stroke: var(--line)\"></path><rect x=\"152\" y=\"16\" width=\"44\" height=\"44\" rx=\"8\" fill=\"none\" stroke-width=\"2\" style=\"stroke: var(--line)\"></rect><text x=\"174\" y=\"48\" text-anchor=\"middle\" style=\"fill: var(--ink); font-family: 'Caveat', cursive; font-weight: 700; font-size: 30px\">C</text><path d=\"M199 38 H215 M210 33 L215 38 L210 43\" fill=\"none\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"stroke: var(--line)\"></path><rect x=\"218\" y=\"16\" width=\"44\" height=\"44\" rx=\"8\" fill=\"none\" stroke-width=\"2\" style=\"stroke: var(--line)\"></rect><text x=\"240\" y=\"48\" text-anchor=\"middle\" style=\"fill: var(--ink); font-family: 'Caveat', cursive; font-weight: 700; font-size: 30px\">D</text><text x=\"140\" y=\"80\" text-anchor=\"middle\" style=\"fill: var(--ink); font-family: 'Kalam', cursive; font-size: 13px\">chain A → D</text></svg>"
+    },
+    {
+      "title": "Sounds + pads",
+      "text": "Kick, snare, clap, hats, tom, rim and perc. Each gets tune, decay, tone, pan, level and flam. Mute or solo from the pads.",
+      "radius": "8px 4px 9px 5px",
+      "tint": "e",
+      "screenRadius": "9px 6px 7px 4px",
+      "art": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 90\" aria-hidden=\"true\"><rect x=\"12\" y=\"8\" width=\"58\" height=\"34\" rx=\"9\" fill=\"#FFB3CC\" stroke-width=\"1.8\" style=\"stroke: var(--line)\"></rect><text x=\"41\" y=\"30\" text-anchor=\"middle\" style=\"fill: #2B3A67; font-family: 'Kalam', cursive; font-size: 12px; font-weight: 700\">Kick</text><rect x=\"78\" y=\"8\" width=\"58\" height=\"34\" rx=\"9\" fill=\"#9CC8FF\" stroke-width=\"1.8\" style=\"stroke: var(--line)\"></rect><text x=\"107\" y=\"30\" text-anchor=\"middle\" style=\"fill: #2B3A67; font-family: 'Kalam', cursive; font-size: 12px; font-weight: 700\">Snare</text><rect x=\"144\" y=\"8\" width=\"58\" height=\"34\" rx=\"9\" fill=\"#FFE15A\" stroke-width=\"1.8\" style=\"stroke: var(--line)\"></rect><text x=\"173\" y=\"30\" text-anchor=\"middle\" style=\"fill: #2B3A67; font-family: 'Kalam', cursive; font-size: 12px; font-weight: 700\">Clap</text><rect x=\"210\" y=\"8\" width=\"58\" height=\"34\" rx=\"9\" fill=\"#9FE0C2\" stroke-width=\"1.8\" style=\"stroke: var(--line)\"></rect><text x=\"239\" y=\"30\" text-anchor=\"middle\" style=\"fill: #2B3A67; font-family: 'Kalam', cursive; font-size: 12px; font-weight: 700\">Hat</text><rect x=\"12\" y=\"50\" width=\"58\" height=\"34\" rx=\"9\" fill=\"#9FE0C2\" stroke-width=\"1.8\" style=\"stroke: var(--line)\"></rect><text x=\"41\" y=\"72\" text-anchor=\"middle\" style=\"fill: #2B3A67; font-family: 'Kalam', cursive; font-size: 12px; font-weight: 700\">Open hat</text><rect x=\"78\" y=\"50\" width=\"58\" height=\"34\" rx=\"9\" fill=\"#FFB59A\" stroke-width=\"1.8\" style=\"stroke: var(--line)\"></rect><text x=\"107\" y=\"72\" text-anchor=\"middle\" style=\"fill: #2B3A67; font-family: 'Kalam', cursive; font-size: 12px; font-weight: 700\">Tom</text><rect x=\"144\" y=\"50\" width=\"58\" height=\"34\" rx=\"9\" fill=\"#C4B2FF\" stroke-width=\"1.8\" style=\"stroke: var(--line)\"></rect><text x=\"173\" y=\"72\" text-anchor=\"middle\" style=\"fill: #2B3A67; font-family: 'Kalam', cursive; font-size: 12px; font-weight: 700\">Rim</text><rect x=\"210\" y=\"50\" width=\"58\" height=\"34\" rx=\"9\" fill=\"#FFE15A\" stroke-width=\"1.8\" style=\"stroke: var(--line)\"></rect><text x=\"239\" y=\"72\" text-anchor=\"middle\" style=\"fill: #2B3A67; font-family: 'Kalam', cursive; font-size: 12px; font-weight: 700\">Perc</text></svg>"
+    },
+    {
+      "title": "Your own samples",
+      "text": "Every sound can be the built-in synth or a sample. Drop a file on it, or browse.",
+      "radius": "2px 2px 2px 18px",
+      "note": {
+        "bg": "--n3",
+        "rotate": "-0.8deg"
+      },
+      "art": "<svg width=\"220\" height=\"96\" viewBox=\"0 0 220 96\" aria-hidden=\"true\"><path d=\"M10 14 L46 14 L60 28 L60 84 L10 84 Z M46 14 L46 28 L60 28\" fill=\"#FFFEFA\" stroke=\"#2B3A67\" stroke-width=\"2.2\" stroke-linejoin=\"round\"></path><path d=\"M18 56 L22 48 L26 64 L30 40 L34 70 L38 50 L42 60 L46 54 L52 56\" fill=\"none\" stroke=\"#2B3A67\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M70 50 C 100 20, 130 20, 148 40\" fill=\"none\" stroke=\"#2B3A67\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 5\"></path><path d=\"M140 34 L149 42 L138 46\" fill=\"none\" stroke=\"#2B3A67\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><rect x=\"150\" y=\"40\" width=\"62\" height=\"40\" rx=\"10\" fill=\"#FFB3CC\" stroke=\"#2B3A67\" stroke-width=\"2\"></rect><text x=\"181\" y=\"65\" text-anchor=\"middle\" style=\"fill: #2B3A67; font-family: 'Kalam', cursive; font-size: 14px; font-weight: 700\">Kick</text></svg>"
+    },
+    {
+      "title": "Groove",
+      "text": "Tempo, swing and humanize. Roll one sound or the whole pattern, and density decides how busy it gets.",
+      "radius": "9px 6px 7px 4px",
+      "tint": "l",
+      "screenRadius": "9px 5px 8px 4px",
+      "art": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 90\" aria-hidden=\"true\"><path d=\"M14 50 H266\" fill=\"none\" stroke-width=\"2\" style=\"stroke: var(--line)\"></path><circle cx=\"24\" cy=\"50\" r=\"9\" fill=\"#FFE15A\" stroke-width=\"2\" style=\"stroke: var(--line)\"></circle><circle cx=\"66\" cy=\"50\" r=\"9\" fill=\"#FF8FB8\" stroke-width=\"2\" style=\"stroke: var(--line)\"></circle><circle cx=\"88\" cy=\"50\" r=\"9\" fill=\"#FFE15A\" stroke-width=\"2\" style=\"stroke: var(--line)\"></circle><circle cx=\"130\" cy=\"50\" r=\"9\" fill=\"#FF8FB8\" stroke-width=\"2\" style=\"stroke: var(--line)\"></circle><circle cx=\"152\" cy=\"50\" r=\"9\" fill=\"#FFE15A\" stroke-width=\"2\" style=\"stroke: var(--line)\"></circle><circle cx=\"194\" cy=\"50\" r=\"9\" fill=\"#FF8FB8\" stroke-width=\"2\" style=\"stroke: var(--line)\"></circle><circle cx=\"216\" cy=\"50\" r=\"9\" fill=\"#FFE15A\" stroke-width=\"2\" style=\"stroke: var(--line)\"></circle><circle cx=\"258\" cy=\"50\" r=\"9\" fill=\"#FF8FB8\" stroke-width=\"2\" style=\"stroke: var(--line)\"></circle><text x=\"14\" y=\"82\" style=\"fill: var(--ink); font-family: 'Kalam', cursive; font-size: 13px\">swing pushes every other step late</text></svg>"
+    }
+  ],
+  "presets": {
+    "heading": "Start from a kit",
+    "items": [
+      [
+        "House",
+        "House Party",
+        "-1deg"
+      ],
+      [
+        "Hip-hop",
+        "Boom Bap",
+        "1deg"
+      ],
+      [
+        "Trap",
+        "Trap Night",
+        "-0.5deg"
+      ],
+      [
+        "Lo-fi",
+        "Lo-fi Lazy",
+        "1.2deg"
+      ],
+      [
+        "Breaks",
+        "Breakbeat",
+        "-1.2deg"
+      ]
+    ]
+  },
+  "buy": {
+    "details": [
+      [
+        "Formats",
+        "{formats}"
+      ],
+      [
+        "Systems",
+        "{systems}"
+      ],
+      [
+        "Sounds",
+        "8, synth drums or your own samples"
+      ],
+      [
+        "Samples",
+        "[SUPPORTED FILE TYPES]"
+      ],
+      [
+        "Kits",
+        "5: house, hip-hop, trap, lo-fi, breaks"
+      ],
+      [
+        "Themes",
+        "light + dark"
+      ],
+      [
+        "Download",
+        "{download}"
+      ]
+    ],
+    "tint": "e",
+    "rotate": "-0.6deg",
+    "tape": {
+      "peach": true,
+      "rotate": "6deg"
+    },
+    "price": "free",
+    "note": "Free to download.",
+    "button": "download dango",
+    "alt": null,
+    "foot": "No payment needed · just download and play",
+    "footIcon": "M6 11 V8 A6 6 0 0 1 18 8 V11 M5 11 H19 V21 H5 Z"
+  },
+  "pair": {
+    "other": "daifuku",
+    "text": "daifuku writes the chords, dango keeps the beat."
+  }
+}

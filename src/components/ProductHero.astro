@@ -1,10 +1,14 @@
 ---
 import { url } from '../lib/url';
-import Sweet from './art/Sweet.astro';
+import type { Product } from '../site';
+import Mascot from './art/Mascot.astro';
 
 // Product page hero: mascot + name on the left, a "what's inside" sticky note on the right.
 interface Props {
-  kind: 'mochi' | 'daifuku';
+  /** Heading size from the design: long names are set smaller. */
+  titleSize: string;
+  kind: Product;
+  face: { viewBox: string; inner: string };
   tag: string;
   lead: string;
   buyHref: string;
@@ -13,16 +17,16 @@ interface Props {
   /** Sticky note colour token, corner and tilt. */
   note: { bg: string; radius: string; rotate: string; tapePeach: boolean; tapeRotate: string };
 }
-const { kind, tag, lead, buyHref, buyLabel, inside, note } = Astro.props;
+const { kind, face, tag, lead, buyHref, buyLabel, inside, note, titleSize } = Astro.props;
 ---
 
 <section aria-labelledby="hero-h" class="wrap grid" style="--min: 440px; --gap: 48px; align-items: center; padding-top: 24px; padding-bottom: 64px">
   <div class="stack" style="gap: 20px">
-    <a href={url()} style="padding: 8px 0; font-size: 17px">← all sweets</a>
+    <a href={url()} style="padding: 8px 0; font-size: 17px">← all plugins</a>
     <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 18px">
-      <Sweet kind={kind} size={110} stroke={1.6} cheeks />
+      <Mascot kind={kind} face={face} size={110} />
       <div style="display: flex; flex-direction: column; gap: 6px">
-        <h1 id="hero-h" class="hand" style="margin: 0; font-size: clamp(60px, 10vw, 136px); line-height: 0.8; transform: rotate(-2deg)">{kind}</h1>
+        <h1 id="hero-h" class="hand" style={`margin: 0; font-size: ${titleSize}; line-height: 0.8; transform: rotate(-2deg)`}>{kind}</h1>
         <span class="tag" style="align-self: flex-start; padding: 4px 12px; font-size: 17px">{tag}</span>
       </div>
     </div>
@@ -30,8 +34,8 @@ const { kind, tag, lead, buyHref, buyLabel, inside, note } = Astro.props;
     <div style="display: flex; flex-wrap: wrap; gap: 14px">
       <a href={buyHref} class="btn btn--cta" style="padding: 0 26px">{buyLabel}</a>
       <a href="#look" class="btn btn--soft">
-        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 4 A6.5 6.5 0 1 1 10.5 17 A6.5 6.5 0 1 1 10.5 4 Z M15.5 15.5 L20.5 20.5" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="stroke: var(--line)"></path></svg>
-        See it up close
+        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12 C 5 6, 9 4, 12 4 C 15 4, 19 6, 22 12 C 19 18, 15 20, 12 20 C 9 20, 5 18, 2 12 Z M15 12 A3 3 0 1 1 9 12 A3 3 0 1 1 15 12 Z" fill="none" stroke-width="2.2" stroke-linejoin="round" style="stroke: var(--line)"></path></svg>
+        Peek inside
       </a>
     </div>
   </div>

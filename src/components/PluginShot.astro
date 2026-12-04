@@ -1,0 +1,39 @@
+---
+import { Image } from 'astro:assets';
+import { type Plugin, windowLabel } from '../lib/plugins';
+
+// A plugin screenshot on a taped paper sheet. Light and dark shots swap with the page theme.
+// The images scale down with the column; `maxWidth` is the largest the screenshot is shown.
+interface Props {
+  plugin: Plugin;
+  maxWidth: number;
+  /** Show the window bar with three dots and the plugin's label. */
+  bar?: boolean;
+  tapes: Array<{ style: string; peach?: boolean }>;
+}
+const { plugin, maxWidth, bar = false, tapes } = Astro.props;
+const widths = [640, 960, 1280, 1600, 2000, 2400].filter((w) => w <= plugin.shot.light.width);
+const sizes = `(min-width: ${maxWidth + 80}px) ${maxWidth}px, calc(100vw - 72px)`;
+---
+
+<div class="shot-frame">
+  <div class="shot-sheet" style={`max-width: ${maxWidth + 28}px`}>
+    {tapes.map((t) => <span aria-hidden="true" class:list={['tape', { 'tape--peach': t.peach }]} style={t.style} />)}
+    {
+      bar && (
+        <div class="shot-bar">
+          <svg width="56" height="16" viewBox="0 0 56 16" aria-hidden="true">
+            <circle cx="8" cy="8" r="5.5" fill="#FF9EC0" stroke-width="1.8" style="stroke: var(--line)" />
+            <circle cx="27" cy="8" r="5.5" fill="#FFE15A" stroke-width="1.8" style="stroke: var(--line)" />
+            <circle cx="46" cy="8" r="5.5" fill="#9FE0C2" stroke-width="1.8" style="stroke: var(--line)" />
+          </svg>
+          <span>{windowLabel(plugin)}</span>
+        </div>
+      )
+    }
+    <div class="shot-view">
+      <Image src={plugin.shot.light} widths={widths} sizes={sizes} alt={plugin.alt} class="if-light" loading="lazy" decoding="async" />
+      <Image src={plugin.shot.dark} widths={widths} sizes={sizes} alt={plugin.alt} class="if-dark" loading="lazy" decoding="async" />
+    </div>
+  </div>
+</div>

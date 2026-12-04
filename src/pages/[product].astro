@@ -1,0 +1,97 @@
+---
+// One page per plugin, filled from src/data/products/<id>.json (extracted from the design).
+// The plugin itself appears only as a screenshot: see CLAUDE.md.
+import BuyBox from '../components/BuyBox.astro';
+import PairCard from '../components/PairCard.astro';
+import PluginShot from '../components/PluginShot.astro';
+import ProductHero from '../components/ProductHero.astro';
+import TourCard from '../components/TourCard.astro';
+import Base from '../layouts/Base.astro';
+import { fill } from '../lib/fill';
+import { plugin } from '../lib/plugins';
+import { PRODUCTS, type ProductData } from '../lib/products';
+import { site } from '../site';
+
+export function getStaticPaths() {
+  return PRODUCTS.map((data) => ({ params: { product: data.id }, props: { data } }));
+}
+
+interface Props {
+  data: ProductData;
+}
+const { data } = Astro.props;
+const { id } = data;
+---
+
+<Base title={`${id}, ${data.tag} — ${site.name}`} description={data.lead} page={id}>
+  <ProductHero
+    kind={id}
+    face={data.face}
+    tag={data.tag}
+    lead={data.lead}
+    titleSize={data.titleSize}
+    buyHref={site.checkout[id] || '#buy'}
+    buyLabel={fill(data.heroCta, id)}
+    inside={data.inside}
+    note={data.note}
+  />
+
+  <section id="look" aria-labelledby="look-h" class="wrap" style="padding-top: 48px; padding-bottom: 64px">
+    <div style="display: flex; flex-direction: column; gap: 8px; margin-bottom: 24px">
+      <h2 id="look-h" class="h-section">A peek inside</h2>
+      <p class="text">{data.lookText}</p>
+    </div>
+    <PluginShot plugin={plugin(id)} maxWidth={1080} tapes={data.lookTapes} />
+  </section>
+
+  <section aria-labelledby="tour-h" class="wrap" style="padding-top: 48px; padding-bottom: 64px">
+    <h2 id="tour-h" class="h-section" style="margin-bottom: 36px">A quick tour</h2>
+    <div class="grid" style="--min: 320px">
+      {
+        data.tour.map((c) => (
+          <TourCard title={c.title} text={c.text} radius={c.radius} tint={c.tint} note={c.note} screen={c.screen !== false} screenRadius={c.screenRadius}>
+            <Fragment set:html={c.art} />
+          </TourCard>
+        ))
+      }
+    </div>
+  </section>
+
+  {
+    data.banner && (
+      <section aria-labelledby="banner-h" class="wrap" style="padding-top: 24px; padding-bottom: 56px">
+        <div class="note note-card" style="position: relative; padding: 40px 36px; text-align: center; background: var(--n1); border-radius: 2px 2px 22px 2px; box-shadow: 0 8px 14px var(--shadow); transform: rotate(-0.6deg)">
+          <span aria-hidden="true" class="tape tape--peach" style="top: -12px; left: 50%; margin-left: -55px; transform: rotate(2deg)" />
+          <h2 id="banner-h" class="hand" style="margin: 0; font-size: clamp(40px, 5vw, 64px); line-height: 1">
+            {data.banner.title}
+          </h2>
+          <p style="margin: 12px auto 0; max-width: 620px; font-size: 19px; line-height: 1.5">{data.banner.text}</p>
+        </div>
+      </section>
+    )
+  }
+
+  {
+    data.presets && (
+      <section aria-labelledby="presets-h" class="wrap" style="padding-top: 40px; padding-bottom: 56px">
+        <h2 id="presets-h" class="hand" style="margin: 0 0 24px; font-size: clamp(40px, 4.4vw, 56px); line-height: 1">
+          {data.presets.heading}
+        </h2>
+        <ul class="presets">
+          {data.presets.items.map(([tag, name, rotate]) => (
+            <li style={`transform: rotate(${rotate})`}>
+              <span class="preset-tag">{tag}</span>
+              <span class="hand" style="font-size: 28px; line-height: 1">
+                {name}
+              </span>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+
+  <BuyBox data={data} />
+
+  <PairCard other={data.pair.other} text={data.pair.text} />
+</Base>

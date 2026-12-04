@@ -1,0 +1,211 @@
+{
+  "id": "warabi",
+  "title": "warabi: formula shaper",
+  "tag": "formula shaper",
+  "lead": "A volume shaper you can draw or write. Sketch a curve with points or type a formula, then let the beat, your MIDI notes or a sidechain kick play it.",
+  "titleSize": "clamp(80px, 10vw, 136px)",
+  "heroCta": "Get warabi free",
+  "note": {
+    "bg": "--n3",
+    "radius": "2px 2px 22px 2px",
+    "rotate": "1.2deg",
+    "tapePeach": false,
+    "tapeRotate": "-3deg"
+  },
+  "face": {
+    "viewBox": "0 0 48 44",
+    "inner": "<path d=\"M4 22 Q4 17 9 17 L19 17 Q24 17 24 22 L24 33 Q24 38 19 38 L9 38 Q4 38 4 33 Z\" fill=\"rgba(196,228,214,0.95)\" stroke-width=\"2\" style=\"stroke: var(--line)\"></path><path d=\"M26 24 Q26 19 31 19 L40 19 Q45 19 45 24 L45 34 Q45 39 40 39 L31 39 Q26 39 26 34 Z\" fill=\"rgba(255,214,170,0.95)\" stroke-width=\"2\" style=\"stroke: var(--line)\"></path><path d=\"M14 9 Q14 4 19 4 L29 4 Q34 4 34 9 L34 20 Q34 25 29 25 L19 25 Q14 25 14 20 Z\" fill=\"rgba(232,224,255,0.97)\" stroke-width=\"2\" style=\"stroke: var(--line)\"></path><path d=\"M17 8 Q19 6 22 6\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\"0.9\"></path><circle cx=\"21\" cy=\"14\" r=\"1.3\" fill=\"#2B3A67\"></circle><circle cx=\"27\" cy=\"14\" r=\"1.3\" fill=\"#2B3A67\"></circle><path d=\"M21.5 17.5 Q24 19.3 26.5 17.5\" fill=\"none\" stroke=\"#2B3A67\" stroke-width=\"1.5\" stroke-linecap=\"round\"></path><g fill=\"#C9A26A\"><circle cx=\"18\" cy=\"3.2\" r=\"1\"></circle><circle cx=\"24\" cy=\"2.6\" r=\"1\"></circle><circle cx=\"30\" cy=\"3.4\" r=\"1\"></circle><circle cx=\"8\" cy=\"16.2\" r=\"1\"></circle><circle cx=\"34\" cy=\"18.2\" r=\"1\"></circle><circle cx=\"41\" cy=\"18.4\" r=\"1\"></circle></g>"
+  },
+  "inside": [
+    [
+      "2",
+      "ways to shape: draw or formula"
+    ],
+    [
+      "3",
+      "triggers: tempo, MIDI, audio"
+    ],
+    [
+      "4",
+      "knobs of your own: a, b, c, d"
+    ],
+    [
+      "3",
+      "output knobs: depth, offset, smooth"
+    ],
+    [
+      "10",
+      "shape presets"
+    ],
+    [
+      "2",
+      "themes: light + dark"
+    ]
+  ],
+  "lookText": "The whole plugin on one notebook page, in light or dark.",
+  "lookTapes": [
+    {
+      "peach": true,
+      "style": "top: -12px; left: -18px; width: 90px; transform: rotate(-28deg)"
+    },
+    {
+      "peach": false,
+      "style": "top: -12px; right: -18px; width: 90px; transform: rotate(28deg)"
+    }
+  ],
+  "tour": [
+    {
+      "title": "Draw it",
+      "text": "Add points and drag them to bend the curve. Mirror it, flip it, or snap it to the grid.",
+      "radius": "5px 9px 4px 8px",
+      "tint": "f",
+      "screenRadius": "4px 9px 6px 7px",
+      "art": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 90\" aria-hidden=\"true\"><path d=\"M12 80 C 36 80, 56 30, 96 22 S 190 14, 268 14\" fill=\"none\" stroke-width=\"2.8\" stroke-linecap=\"round\" style=\"stroke: var(--line)\"></path><circle cx=\"12\" cy=\"80\" r=\"6\" fill=\"#E0D6FF\" stroke-width=\"2\" style=\"stroke: var(--line)\"></circle><circle cx=\"60\" cy=\"40\" r=\"6\" fill=\"#E0D6FF\" stroke-width=\"2\" style=\"stroke: var(--line)\"></circle><circle cx=\"140\" cy=\"17\" r=\"6\" fill=\"#E0D6FF\" stroke-width=\"2\" style=\"stroke: var(--line)\"></circle><circle cx=\"268\" cy=\"14\" r=\"6\" fill=\"#E0D6FF\" stroke-width=\"2\" style=\"stroke: var(--line)\"></circle><path d=\"M60 40 L84 26\" fill=\"none\" stroke-width=\"1.6\" stroke-dasharray=\"3 3\" style=\"stroke: var(--line)\"></path><circle cx=\"84\" cy=\"26\" r=\"3.5\" fill=\"#FF8FB8\"></circle></svg>"
+    },
+    {
+      "title": "Or write it",
+      "text": "Type a formula using x and your four knobs, a to d. Bake it into points when you want to hand-tweak it.",
+      "radius": "9px 5px 8px 4px",
+      "tint": "l",
+      "screenRadius": "8px 4px 9px 5px",
+      "art": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 90\" aria-hidden=\"true\"><rect x=\"14\" y=\"20\" width=\"252\" height=\"40\" rx=\"8\" fill=\"#FFFEFA\" stroke-width=\"2\" style=\"stroke: var(--line)\"></rect><text x=\"26\" y=\"46\" style=\"fill: #2B3A67; font-family: 'Courier Prime', monospace; font-size: 16px; font-weight: 700\">1 - (1 - x) ^ (2 + 6 * a)</text><text x=\"14\" y=\"80\" style=\"fill: var(--ink); font-family: 'Kalam', cursive; font-size: 13px\">x = position in the cycle · a to d = your knobs</text></svg>"
+    },
+    {
+      "title": "Triggers",
+      "text": "Loop on the host's beat grid, restart on every MIDI note (velocity included), or follow a sidechain kick past a threshold.",
+      "radius": "4px 9px 6px 7px",
+      "tint": "b",
+      "screenRadius": "6px 8px 5px 9px",
+      "art": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 90\" aria-hidden=\"true\"><rect x=\"18\" y=\"22\" width=\"74\" height=\"36\" rx=\"18\" fill=\"none\" stroke-width=\"2\" stroke-dasharray=\"4 4\" style=\"stroke: var(--line)\"></rect><text x=\"55\" y=\"45\" text-anchor=\"middle\" style=\"fill: var(--ink); font-family: 'Kalam', cursive; font-size: 15px; font-weight: 700\">tempo</text><rect x=\"104\" y=\"22\" width=\"74\" height=\"36\" rx=\"18\" fill=\"none\" stroke-width=\"2\" stroke-dasharray=\"4 4\" style=\"stroke: var(--line)\"></rect><text x=\"141\" y=\"45\" text-anchor=\"middle\" style=\"fill: var(--ink); font-family: 'Kalam', cursive; font-size: 15px; font-weight: 700\">MIDI</text><rect x=\"190\" y=\"22\" width=\"74\" height=\"36\" rx=\"18\" fill=\"rgba(255,225,90,0.85)\" stroke-width=\"2.4\" style=\"stroke: var(--line)\"></rect><text x=\"227\" y=\"45\" text-anchor=\"middle\" style=\"fill: #2B3A67; font-family: 'Kalam', cursive; font-size: 15px; font-weight: 700\">audio</text></svg>"
+    },
+    {
+      "title": "Scope",
+      "text": "Watch your track going in and coming out, with restart ticks on top and the threshold in pink.",
+      "radius": "8px 4px 9px 5px",
+      "tint": "e",
+      "screenRadius": "9px 6px 7px 4px",
+      "art": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 90\" aria-hidden=\"true\"><rect x=\"12\" y=\"33.0\" width=\"5\" height=\"26.0\" rx=\"1.5\" fill=\"#9CC8FF\" opacity=\"0.55\"></rect><rect x=\"12\" y=\"44.0\" width=\"5\" height=\"3.9\" rx=\"1.5\" fill=\"#FF8FB8\"></rect><rect x=\"20\" y=\"31.0\" width=\"5\" height=\"30.0\" rx=\"1.5\" fill=\"#9CC8FF\" opacity=\"0.55\"></rect><rect x=\"20\" y=\"38.5\" width=\"5\" height=\"15.1\" rx=\"1.5\" fill=\"#FF8FB8\"></rect><rect x=\"28\" y=\"29.0\" width=\"5\" height=\"34.0\" rx=\"1.5\" fill=\"#9CC8FF\" opacity=\"0.55\"></rect><rect x=\"28\" y=\"33.6\" width=\"5\" height=\"24.9\" rx=\"1.5\" fill=\"#FF8FB8\"></rect><rect x=\"36\" y=\"32.5\" width=\"5\" height=\"27.0\" rx=\"1.5\" fill=\"#9CC8FF\" opacity=\"0.55\"></rect><rect x=\"36\" y=\"34.3\" width=\"5\" height=\"23.5\" rx=\"1.5\" fill=\"#FF8FB8\"></rect><rect x=\"44\" y=\"30.5\" width=\"5\" height=\"31.0\" rx=\"1.5\" fill=\"#9CC8FF\" opacity=\"0.55\"></rect><rect x=\"44\" y=\"31.3\" width=\"5\" height=\"29.4\" rx=\"1.5\" fill=\"#FF8FB8\"></rect><rect x=\"52\" y=\"28.5\" width=\"5\" height=\"35.0\" rx=\"1.5\" fill=\"#9CC8FF\" opacity=\"0.55\"></rect><rect x=\"52\" y=\"28.8\" width=\"5\" height=\"34.4\" rx=\"1.5\" fill=\"#FF8FB8\"></rect><rect x=\"60\" y=\"32.0\" width=\"5\" height=\"28.0\" rx=\"1.5\" fill=\"#9CC8FF\" opacity=\"0.55\"></rect><rect x=\"60\" y=\"32.0\" width=\"5\" height=\"27.9\" rx=\"1.5\" fill=\"#FF8FB8\"></rect><rect x=\"68\" y=\"30.0\" width=\"5\" height=\"32.0\" rx=\"1.5\" fill=\"#9CC8FF\" opacity=\"0.55\"></rect><rect x=\"68\" y=\"30.0\" width=\"5\" height=\"32.0\" rx=\"1.5\" fill=\"#FF8FB8\"></rect><rect x=\"76\" y=\"28.0\" width=\"5\" height=\"36.0\" rx=\"1.5\" fill=\"#9CC8FF\" opacity=\"0.55\"></rect><rect x=\"76\" y=\"43.3\" width=\"5\" height=\"5.4\" rx=\"1.5\" fill=\"#FF8FB8\"></rect><rect x=\"84\" y=\"31.5\" width=\"5\" height=\"29.0\" rx=\"1.5\" fill=\"#9CC8FF\" opacity=\"0.55\"></rect><rect x=\"84\" y=\"38.7\" width=\"5\" height=\"14.6\" rx=\"1.5\" fill=\"#FF8FB8\"></rect><rect x=\"92\" y=\"29.5\" width=\"5\" height=\"33.0\" rx=\"1.5\" fill=\"#9CC8FF\" opacity=\"0.55\"></rect><rect x=\"92\" y=\"33.9\" width=\"5\" height=\"24.1\" rx=\"1.5\" fill=\"#FF8FB8\"></rect><rect x=\"100\" y=\"33.0\" width=\"5\" height=\"26.0\" rx=\"1.5\" fill=\"#9CC8FF\" opacity=\"0.55\"></rect><rect x=\"100\" y=\"34.7\" width=\"5\" height=\"22.6\" rx=\"1.5\" fill=\"#FF8FB8\"></rect><rect x=\"108\" y=\"31.0\" width=\"5\" height=\"30.0\" rx=\"1.5\" fill=\"#9CC8FF\" opacity=\"0.55\"></rect><rect x=\"108\" y=\"31.8\" width=\"5\" height=\"28.4\" rx=\"1.5\" fill=\"#FF8FB8\"></rect><rect x=\"116\" y=\"29.0\" width=\"5\" height=\"34.0\" rx=\"1.5\" fill=\"#9CC8FF\" opacity=\"0.55\"></rect><rect x=\"116\" y=\"29.3\" width=\"5\" height=\"33.4\" rx=\"1.5\" fill=\"#FF8FB8\"></rect><rect x=\"124\" y=\"32.5\" width=\"5\" height=\"27.0\" rx=\"1.5\" fill=\"#9CC8FF\" opacity=\"0.55\"></rect><rect x=\"124\" y=\"32.5\" width=\"5\" height=\"26.9\" rx=\"1.5\" fill=\"#FF8FB8\"></rect><rect x=\"132\" y=\"30.5\" width=\"5\" height=\"31.0\" rx=\"1.5\" fill=\"#9CC8FF\" opacity=\"0.55\"></rect><rect x=\"132\" y=\"30.5\" width=\"5\" height=\"31.0\" rx=\"1.5\" fill=\"#FF8FB8\"></rect><rect x=\"140\" y=\"28.5\" width=\"5\" height=\"35.0\" rx=\"1.5\" fill=\"#9CC8FF\" opacity=\"0.55\"></rect><rect x=\"140\" y=\"43.4\" width=\"5\" height=\"5.2\" rx=\"1.5\" fill=\"#FF8FB8\"></rect><rect x=\"148\" y=\"32.0\" width=\"5\" height=\"28.0\" rx=\"1.5\" fill=\"#9CC8FF\" opacity=\"0.55\"></rect><rect x=\"148\" y=\"39.0\" width=\"5\" height=\"14.0\" rx=\"1.5\" fill=\"#FF8FB8\"></rect><rect x=\"156\" y=\"30.0\" width=\"5\" height=\"32.0\" rx=\"1.5\" fill=\"#9CC8FF\" opacity=\"0.55\"></rect><rect x=\"156\" y=\"34.3\" width=\"5\" height=\"23.4\" rx=\"1.5\" fill=\"#FF8FB8\"></rect><rect x=\"164\" y=\"28.0\" width=\"5\" height=\"36.0\" rx=\"1.5\" fill=\"#9CC8FF\" opacity=\"0.55\"></rect><rect x=\"164\" y=\"30.3\" width=\"5\" height=\"31.3\" rx=\"1.5\" fill=\"#FF8FB8\"></rect><rect x=\"172\" y=\"31.5\" width=\"5\" height=\"29.0\" rx=\"1.5\" fill=\"#9CC8FF\" opacity=\"0.55\"></rect><rect x=\"172\" y=\"32.3\" width=\"5\" height=\"27.5\" rx=\"1.5\" fill=\"#FF8FB8\"></rect><rect x=\"180\" y=\"29.5\" width=\"5\" height=\"33.0\" rx=\"1.5\" fill=\"#9CC8FF\" opacity=\"0.55\"></rect><rect x=\"180\" y=\"29.8\" width=\"5\" height=\"32.4\" rx=\"1.5\" fill=\"#FF8FB8\"></rect><rect x=\"188\" y=\"33.0\" width=\"5\" height=\"26.0\" rx=\"1.5\" fill=\"#9CC8FF\" opacity=\"0.55\"></rect><rect x=\"188\" y=\"33.0\" width=\"5\" height=\"25.9\" rx=\"1.5\" fill=\"#FF8FB8\"></rect><rect x=\"196\" y=\"31.0\" width=\"5\" height=\"30.0\" rx=\"1.5\" fill=\"#9CC8FF\" opacity=\"0.55\"></rect><rect x=\"196\" y=\"31.0\" width=\"5\" height=\"30.0\" rx=\"1.5\" fill=\"#FF8FB8\"></rect><rect x=\"204\" y=\"29.0\" width=\"5\" height=\"34.0\" rx=\"1.5\" fill=\"#9CC8FF\" opacity=\"0.55\"></rect><rect x=\"204\" y=\"43.5\" width=\"5\" height=\"5.1\" rx=\"1.5\" fill=\"#FF8FB8\"></rect><rect x=\"212\" y=\"32.5\" width=\"5\" height=\"27.0\" rx=\"1.5\" fill=\"#9CC8FF\" opacity=\"0.55\"></rect><rect x=\"212\" y=\"39.2\" width=\"5\" height=\"13.5\" rx=\"1.5\" fill=\"#FF8FB8\"></rect><rect x=\"220\" y=\"30.5\" width=\"5\" height=\"31.0\" rx=\"1.5\" fill=\"#9CC8FF\" opacity=\"0.55\"></rect><rect x=\"220\" y=\"34.7\" width=\"5\" height=\"22.7\" rx=\"1.5\" fill=\"#FF8FB8\"></rect><rect x=\"228\" y=\"28.5\" width=\"5\" height=\"35.0\" rx=\"1.5\" fill=\"#9CC8FF\" opacity=\"0.55\"></rect><rect x=\"228\" y=\"30.8\" width=\"5\" height=\"30.5\" rx=\"1.5\" fill=\"#FF8FB8\"></rect><rect x=\"236\" y=\"32.0\" width=\"5\" height=\"28.0\" rx=\"1.5\" fill=\"#9CC8FF\" opacity=\"0.55\"></rect><rect x=\"236\" y=\"32.7\" width=\"5\" height=\"26.5\" rx=\"1.5\" fill=\"#FF8FB8\"></rect><rect x=\"244\" y=\"30.0\" width=\"5\" height=\"32.0\" rx=\"1.5\" fill=\"#9CC8FF\" opacity=\"0.55\"></rect><rect x=\"244\" y=\"30.3\" width=\"5\" height=\"31.5\" rx=\"1.5\" fill=\"#FF8FB8\"></rect><rect x=\"252\" y=\"28.0\" width=\"5\" height=\"36.0\" rx=\"1.5\" fill=\"#9CC8FF\" opacity=\"0.55\"></rect><rect x=\"252\" y=\"28.1\" width=\"5\" height=\"35.9\" rx=\"1.5\" fill=\"#FF8FB8\"></rect><rect x=\"260\" y=\"31.5\" width=\"5\" height=\"29.0\" rx=\"1.5\" fill=\"#9CC8FF\" opacity=\"0.55\"></rect><rect x=\"260\" y=\"31.5\" width=\"5\" height=\"29.0\" rx=\"1.5\" fill=\"#FF8FB8\"></rect><path d=\"M12 4 V12\" fill=\"none\" stroke-width=\"2\" stroke-linecap=\"round\" style=\"stroke: var(--line)\"></path><path d=\"M76 4 V12\" fill=\"none\" stroke-width=\"2\" stroke-linecap=\"round\" style=\"stroke: var(--line)\"></path><path d=\"M140 4 V12\" fill=\"none\" stroke-width=\"2\" stroke-linecap=\"round\" style=\"stroke: var(--line)\"></path><path d=\"M204 4 V12\" fill=\"none\" stroke-width=\"2\" stroke-linecap=\"round\" style=\"stroke: var(--line)\"></path><path d=\"M10 22 H270\" fill=\"none\" stroke=\"#FF6FA5\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"></path></svg>"
+    },
+    {
+      "title": "Knobs",
+      "text": "Depth sets how far it dips, offset nudges it later, smooth stops clicks. a to d are yours, and you can automate them from your DAW.",
+      "radius": "6px 8px 5px 9px",
+      "tint": "a",
+      "screenRadius": "5px 9px 4px 8px",
+      "art": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 90\" aria-hidden=\"true\"><circle cx=\"36\" cy=\"34\" r=\"19\" fill=\"#FFFEFA\" stroke-width=\"2\" style=\"stroke: var(--line)\"></circle><path d=\"M36 34 L46.0 25.6\" fill=\"none\" stroke=\"#2B3A67\" stroke-width=\"2.6\" stroke-linecap=\"round\"></path><text x=\"36\" y=\"76\" text-anchor=\"middle\" style=\"fill: var(--ink); font-family: 'Kalam', cursive; font-size: 12px; font-weight: 700\">Depth</text><circle cx=\"94\" cy=\"34\" r=\"19\" fill=\"#FFFEFA\" stroke-width=\"2\" style=\"stroke: var(--line)\"></circle><path d=\"M94 34 L82.7 27.5\" fill=\"none\" stroke=\"#2B3A67\" stroke-width=\"2.6\" stroke-linecap=\"round\"></path><text x=\"94\" y=\"76\" text-anchor=\"middle\" style=\"fill: var(--ink); font-family: 'Kalam', cursive; font-size: 12px; font-weight: 700\">Offset</text><circle cx=\"152\" cy=\"34\" r=\"19\" fill=\"#FFFEFA\" stroke-width=\"2\" style=\"stroke: var(--line)\"></circle><path d=\"M152 34 L154.3 21.2\" fill=\"none\" stroke=\"#2B3A67\" stroke-width=\"2.6\" stroke-linecap=\"round\"></path><text x=\"152\" y=\"76\" text-anchor=\"middle\" style=\"fill: var(--ink); font-family: 'Kalam', cursive; font-size: 12px; font-weight: 700\">Smooth</text><circle cx=\"206\" cy=\"22\" r=\"13\" fill=\"#E0D6FF\" stroke-width=\"1.8\" style=\"stroke: var(--line)\"></circle><text x=\"206\" y=\"27\" text-anchor=\"middle\" style=\"fill: #2B3A67; font-family: 'Courier Prime', monospace; font-size: 14px; font-weight: 700\">a</text><circle cx=\"240\" cy=\"22\" r=\"13\" fill=\"#E0D6FF\" stroke-width=\"1.8\" style=\"stroke: var(--line)\"></circle><text x=\"240\" y=\"27\" text-anchor=\"middle\" style=\"fill: #2B3A67; font-family: 'Courier Prime', monospace; font-size: 14px; font-weight: 700\">b</text><circle cx=\"206\" cy=\"58\" r=\"13\" fill=\"#E0D6FF\" stroke-width=\"1.8\" style=\"stroke: var(--line)\"></circle><text x=\"206\" y=\"63\" text-anchor=\"middle\" style=\"fill: #2B3A67; font-family: 'Courier Prime', monospace; font-size: 14px; font-weight: 700\">c</text><circle cx=\"240\" cy=\"58\" r=\"13\" fill=\"#E0D6FF\" stroke-width=\"1.8\" style=\"stroke: var(--line)\"></circle><text x=\"240\" y=\"63\" text-anchor=\"middle\" style=\"fill: #2B3A67; font-family: 'Courier Prime', monospace; font-size: 14px; font-weight: 700\">d</text></svg>"
+    },
+    {
+      "title": "Safe formulas",
+      "text": "Formulas only use a short list of maths names and functions, with size limits. Anything else is rejected, so a shared preset can't run code.",
+      "radius": "2px 2px 2px 18px",
+      "note": {
+        "bg": "--n2",
+        "rotate": "-0.8deg"
+      },
+      "art": "<svg width=\"200\" height=\"96\" viewBox=\"0 0 200 96\" aria-hidden=\"true\"><rect x=\"70\" y=\"40\" width=\"60\" height=\"46\" rx=\"8\" fill=\"#FFFEFA\" stroke=\"#2B3A67\" stroke-width=\"2.4\"></rect><path d=\"M82 40 V30 A18 18 0 0 1 118 30 V40\" fill=\"none\" stroke=\"#2B3A67\" stroke-width=\"2.4\" stroke-linecap=\"round\"></path><circle cx=\"100\" cy=\"60\" r=\"5\" fill=\"#2B3A67\"></circle><path d=\"M100 64 V74\" fill=\"none\" stroke=\"#2B3A67\" stroke-width=\"3\" stroke-linecap=\"round\"></path><text x=\"18\" y=\"30\" style=\"fill: #2B3A67; font-family: 'Courier Prime', monospace; font-size: 14px; font-weight: 700\">sin</text><text x=\"150\" y=\"30\" style=\"fill: #2B3A67; font-family: 'Courier Prime', monospace; font-size: 14px; font-weight: 700\">abs</text><text x=\"22\" y=\"78\" style=\"fill: #2B3A67; font-family: 'Courier Prime', monospace; font-size: 14px; font-weight: 700\">x^a</text><text x=\"148\" y=\"78\" style=\"fill: #2B3A67; font-family: 'Courier Prime', monospace; font-size: 14px; font-weight: 700\">400</text></svg>"
+    }
+  ],
+  "presets": {
+    "heading": "Start from a shape",
+    "items": [
+      [
+        "Sidechain",
+        "Classic duck",
+        "-1deg"
+      ],
+      [
+        "Sidechain",
+        "House pump",
+        "1deg"
+      ],
+      [
+        "Audio",
+        "Kick follow",
+        "-0.5deg"
+      ],
+      [
+        "Points",
+        "Drawn duck",
+        "1.2deg"
+      ],
+      [
+        "Gate",
+        "Trance gate",
+        "-1.2deg"
+      ],
+      [
+        "Points",
+        "Stair steps",
+        "0.6deg"
+      ],
+      [
+        "Motion",
+        "Tremolo",
+        "-0.8deg"
+      ],
+      [
+        "Motion",
+        "Bounce",
+        "1deg"
+      ],
+      [
+        "MIDI",
+        "Note swell",
+        "-0.6deg"
+      ],
+      [
+        "Random",
+        "Glitch",
+        "-1deg"
+      ]
+    ]
+  },
+  "buy": {
+    "details": [
+      [
+        "Formats",
+        "{formats}"
+      ],
+      [
+        "Systems",
+        "{systems}"
+      ],
+      [
+        "Shapes",
+        "track volume"
+      ],
+      [
+        "Triggers",
+        "host tempo, MIDI notes, audio sidechain"
+      ],
+      [
+        "Presets",
+        "10 shapes"
+      ],
+      [
+        "Themes",
+        "light + dark"
+      ],
+      [
+        "Download",
+        "{download}"
+      ]
+    ],
+    "tint": "f",
+    "rotate": "-0.6deg",
+    "tape": {
+      "peach": true,
+      "rotate": "6deg"
+    },
+    "price": "free",
+    "note": "Free to download.",
+    "button": "download warabi",
+    "alt": null,
+    "foot": "No payment needed · just download and play",
+    "footIcon": "M6 11 V8 A6 6 0 0 1 18 8 V11 M5 11 H19 V21 H5 Z"
+  },
+  "pair": {
+    "other": "dango",
+    "text": "Let dango play the kick, and let warabi duck everything else around it."
+  }
+}

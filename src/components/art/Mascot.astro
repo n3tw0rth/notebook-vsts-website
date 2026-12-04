@@ -1,0 +1,17 @@
+---
+// A plugin's mascot, drawn as in the design. Faces come from src/data/mascots.json
+// (the home page plugin cards); `face` overrides it with a page's own drawing.
+import mascots from '../../data/mascots.json';
+import type { Product } from '../../site';
+
+interface Props {
+  kind: Product;
+  size: number;
+  face?: { viewBox: string; inner: string };
+  style?: string;
+}
+const { kind, size, face, style } = Astro.props;
+const art = face ?? mascots[kind];
+---
+
+<svg width={size} height={size} viewBox={art.viewBox} aria-hidden="true" style={style} set:html={art.inner} />

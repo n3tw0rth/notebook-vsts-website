@@ -1,7 +1,8 @@
 ---
+import { PLUGINS } from '../lib/plugins';
 import { url } from '../lib/url';
 import { type Page, site } from '../site';
-import Logo from './art/Logo.astro';
+import Mascot from './art/Mascot.astro';
 
 interface Props {
   page: Page;
@@ -15,35 +16,60 @@ const MOON = 'M20 14.5 A8.5 8.5 0 1 1 9.5 4 A7 7 0 0 0 20 14.5 Z';
 const links =
   page === 'home'
     ? [
-        { href: url('mochi/'), label: 'mochi' },
-        { href: url('daifuku/'), label: 'daifuku' },
-        { href: '#look', label: 'look inside' },
-        { href: '#bundle', label: 'pricing' },
+        { href: '#look', label: 'peek inside' },
         { href: '#faq', label: 'faq' },
       ]
     : [
-        { href: url('mochi/'), label: 'mochi', current: page === 'mochi' },
-        { href: url('daifuku/'), label: 'daifuku', current: page === 'daifuku' },
-        { href: '#look', label: 'look inside' },
+        { href: '#look', label: 'peek inside' },
         { href: '#buy', label: 'pricing' },
       ];
 
+// Free plugins say "get dango", paid ones "buy mochi", as in the design.
 const cta =
   page === 'home'
-    ? { href: site.checkout.bundle || '#bundle', label: 'get both' }
-    : { href: site.checkout[page] || '#buy', label: `buy ${page}` };
+    ? { href: '#bundle', label: 'bundles' }
+    : { href: site.checkout[page] || '#buy', label: `${site.prices[page] === 'free' ? 'get' : 'buy'} ${page}` };
 ---
 
-<header style="position: relative; z-index: 2">
+<header style="position: relative; z-index: 5">
   <nav aria-label="Main" class="wrap site-nav">
-    <a href={url()} class="brand">
-      <Logo />
-      <span class="brand-name hand">{site.name}</span>
+    <a href={url()} class="brand hand" aria-label={`${site.name}, home`}>
+      <span>notebook</span>
+      <span style="padding-left: 22px">vsts</span>
     </a>
     <div class="nav-links">
+      <div class="products" data-products>
+        <button type="button" class="products-btn wobble" aria-expanded="false" aria-controls="products-menu" data-products-btn>
+          products
+          <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 9 L12 16 L19 9" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="stroke: var(--line)"></path>
+          </svg>
+        </button>
+        <div id="products-menu" class="products-menu" hidden>
+          <span aria-hidden="true" class="tape" style="top: -11px; left: 28px; width: 76px; height: 20px; transform: rotate(-4deg)"></span>
+          <ul>
+            {
+              PLUGINS.map((p) => (
+                <li>
+                  <a href={url(`${p.id}/`)} aria-current={page === p.id ? 'page' : undefined}>
+                    <Mascot kind={p.id} size={38} style="flex: none" />
+                    <span style="display: flex; flex-direction: column; gap: 2px">
+                      <span class="hand" style="font-size: 28px; line-height: 0.9">
+                        {p.id}
+                      </span>
+                      <span style="font-size: 15px; line-height: 1.1">{p.sub}</span>
+                    </span>
+                  </a>
+                </li>
+              ))
+            }
+          </ul>
+          <a href={page === 'home' ? '#plugins' : url('#plugins')} class="products-all">all plugins →</a>
+        </div>
+      </div>
       {
         links.map((l) => (
-          <a href={l.href} class="nav-link" aria-current={'current' in l && l.current ? 'page' : undefined}>
+          <a href={l.href} class="nav-link">
             {l.label}
           </a>
         ))
@@ -62,7 +88,7 @@ const cta =
 </header>
 
 <script>
-  import { THEME_EVENT, THEME_KEY, readSiteTheme, type Theme } from '../lib/theme';
+  import { THEME_KEY, readSiteTheme, type Theme } from '../lib/theme';
 
   const root = document.documentElement;
   const btn = document.querySelector<HTMLButtonElement>('[data-theme-toggle]');
@@ -71,16 +97,6 @@ const cta =
     root.classList.remove('sw-light', 'sw-dark');
     root.classList.add(`sw-${theme}`);
     btn?.setAttribute('aria-label', theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme');
-    window.dispatchEvent(new CustomEvent(THEME_EVENT, { detail: theme }));
-  }
-
-  function stored(): Theme | null {
-    try {
-      const t = localStorage.getItem(THEME_KEY);
-      return t === 'light' || t === 'dark' ? t : null;
-    } catch {
-      return null;
-    }
   }
 
   btn?.setAttribute('aria-label', readSiteTheme() === 'dark' ? 'Switch to light theme' : 'Switch to dark theme');
@@ -95,8 +111,27 @@ const cta =
     apply(next);
   });
 
-  // Follow the OS setting until the visitor picks a theme themselves.
-  window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e) => {
-    if (!stored()) apply(e.matches ? 'dark' : 'light');
-  });
+  // Products menu: the button toggles it; Escape, a click outside or picking a link closes it.
+  const wrap = document.querySelector<HTMLElement>('[data-products]');
+  const menuBtn = wrap?.querySelector<HTMLButtonElement>('[data-products-btn]');
+  const menu = document.getElementById('products-menu');
+  if (wrap && menuBtn && menu) {
+    const setOpen = (open: boolean) => {
+      menu.hidden = !open;
+      menuBtn.setAttribute('aria-expanded', String(open));
+    };
+    menuBtn.addEventListener('click', () => setOpen(menu.hidden));
+    menu.addEventListener('click', (e) => {
+      if ((e.target as HTMLElement).closest('a')) setOpen(false);
+    });
+    document.addEventListener('click', (e) => {
+      if (!menu.hidden && !wrap.contains(e.target as Node)) setOpen(false);
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !menu.hidden) {
+        setOpen(false);
+        menuBtn.focus();
+      }
+    });
+  }
 </script>

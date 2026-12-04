@@ -1,0 +1,197 @@
+{
+  "id": "mochi",
+  "title": "mochi: pastel synth",
+  "tag": "pastel synth",
+  "lead": "A soft little synth for pads, basses and plucks. Two oscillators, a filter you steer by dragging a star, and effects that live on sticky notes.",
+  "titleSize": "clamp(80px, 10vw, 136px)",
+  "heroCta": "Buy mochi for {price}",
+  "note": {
+    "bg": "--n1",
+    "radius": "2px 2px 22px 2px",
+    "rotate": "1.5deg",
+    "tapePeach": false,
+    "tapeRotate": "-4deg"
+  },
+  "face": {
+    "viewBox": "0 0 44 44",
+    "inner": "<path d=\"M6 25 C 4 13, 13 5, 23 5 C 34 5, 40 13, 39 24 C 38 34, 30 39, 21 39 C 12 39, 7 33, 6 25 Z\" fill=\"#FFC2D6\" stroke-width=\"1.6\" stroke-linejoin=\"round\" style=\"stroke: var(--line)\"></path><ellipse cx=\"12.5\" cy=\"26\" rx=\"2.6\" ry=\"1.5\" fill=\"#FF8FB8\" opacity=\"0.6\"></ellipse><ellipse cx=\"31.5\" cy=\"26\" rx=\"2.6\" ry=\"1.5\" fill=\"#FF8FB8\" opacity=\"0.6\"></ellipse><circle cx=\"16\" cy=\"21\" r=\"2.2\" fill=\"#2B3A67\"></circle><circle cx=\"28\" cy=\"21\" r=\"2.2\" fill=\"#2B3A67\"></circle><path d=\"M18.5 26.5 Q 22 29.5 25.5 26.5\" fill=\"none\" stroke=\"#2B3A67\" stroke-width=\"1.6\" stroke-linecap=\"round\"></path>"
+  },
+  "inside": [
+    [
+      "2",
+      "oscillators, 4 waves each"
+    ],
+    [
+      "1",
+      "filter pad: LP, BP, HP"
+    ],
+    [
+      "1",
+      "envelope + 1 LFO"
+    ],
+    [
+      "3",
+      "effects: drive, delay, reverb"
+    ],
+    [
+      "8",
+      "presets to start from"
+    ],
+    [
+      "2",
+      "themes: light + dark"
+    ]
+  ],
+  "lookText": "The whole plugin on one notebook page, in light or dark.",
+  "lookTapes": [
+    {
+      "peach": true,
+      "style": "top: -12px; left: -18px; width: 90px; transform: rotate(-28deg)"
+    },
+    {
+      "peach": false,
+      "style": "top: -12px; right: -18px; width: 90px; transform: rotate(28deg)"
+    }
+  ],
+  "tour": [
+    {
+      "title": "Two oscillators",
+      "text": "Osc A and Osc B each pick sine, triangle, saw or square, with pitch, fine and level. Untick one to switch it off.",
+      "radius": "5px 9px 4px 8px",
+      "tint": "a",
+      "screenRadius": "3px 6px 4px 5px",
+      "art": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 90\" aria-hidden=\"true\"><g transform=\"translate(16 27) scale(2.2)\"><path d=\"M2 8 C 5 0, 9 0, 12 8 S 19 16, 22 8\" fill=\"none\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" vector-effect=\"non-scaling-stroke\" style=\"stroke: var(--line)\"></path></g><g transform=\"translate(82 27) scale(2.2)\"><path d=\"M2 12 L7 4 L12 12 L17 4 L22 12\" fill=\"none\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" vector-effect=\"non-scaling-stroke\" style=\"stroke: var(--line)\"></path></g><g transform=\"translate(148 27) scale(2.2)\"><path d=\"M2 13 L11 3 L11 13 L20 3 L20 13\" fill=\"none\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" vector-effect=\"non-scaling-stroke\" style=\"stroke: var(--line)\"></path></g><g transform=\"translate(214 27) scale(2.2)\"><path d=\"M2 12 L2 4 L9 4 L9 12 L16 12 L16 4 L22 4\" fill=\"none\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" vector-effect=\"non-scaling-stroke\" style=\"stroke: var(--line)\"></path></g></svg>"
+    },
+    {
+      "title": "The filter pad",
+      "text": "Drag the star: sideways for cutoff, up and down for resonance. Low-pass, band-pass or high-pass.",
+      "radius": "9px 5px 8px 4px",
+      "tint": "f",
+      "screenRadius": "6px 3px 5px 4px",
+      "art": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 90\" aria-hidden=\"true\"><path d=\"M0 34 L140 34 C 165 34, 172 12, 186 22 C 204 36, 222 76, 280 86 L280 90 L0 90 Z\" fill=\"rgba(196,178,255,0.45)\" stroke=\"none\"></path><path d=\"M0 34 L140 34 C 165 34, 172 12, 186 22 C 204 36, 222 76, 280 86\" fill=\"none\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"stroke: var(--line)\"></path><g transform=\"translate(180 18)\"><path d=\"M0 -13 L3.6 -4.6 L12.4 -3.8 L5.6 2.2 L7.6 11 L0 6.4 L-7.6 11 L-5.6 2.2 L-12.4 -3.8 L-3.6 -4.6 Z\" fill=\"#FFE15A\" stroke-width=\"2\" stroke-linejoin=\"round\" style=\"stroke: var(--line)\"></path></g></svg>"
+    },
+    {
+      "title": "Envelope",
+      "text": "Attack, decay, sustain and release, drawn live as you turn them. Shapes the amp and the filter.",
+      "radius": "4px 9px 6px 7px",
+      "tint": "e",
+      "screenRadius": "4px 6px 3px 5px",
+      "art": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 90\" aria-hidden=\"true\"><path d=\"M12 84 L62 10 L112 40 L206 40 L268 84 Z\" fill=\"rgba(150,226,190,0.55)\" stroke=\"none\"></path><path d=\"M12 84 L62 10 L112 40 L206 40 L268 84\" fill=\"none\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"stroke: var(--line)\"></path></svg>"
+    },
+    {
+      "title": "LFO",
+      "text": "Four shapes with rate and depth. Send it to cutoff for wobble, or to pitch for vibrato.",
+      "radius": "9px 5px 8px 4px",
+      "tint": "l",
+      "screenRadius": "5px 4px 6px 3px",
+      "art": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 90\" aria-hidden=\"true\"><path d=\"M0 45 C 23 8, 47 8, 70 45 S 117 82, 140 45 S 187 8, 210 45 S 257 82, 280 45\" fill=\"none\" stroke-width=\"2.6\" stroke-linecap=\"round\" style=\"stroke: var(--line)\"></path></svg>"
+    },
+    {
+      "title": "Sticky-note effects",
+      "text": "Drive, delay and reverb, one knob each. Tick a note to switch it on.",
+      "radius": "2px 2px 2px 18px",
+      "note": {
+        "bg": "--n2",
+        "rotate": "-0.8deg"
+      },
+      "art": "\n<span style=\"width: 74px; height: 74px; display: flex; align-items: center; justify-content: center; font-family: 'Caveat', cursive; font-weight: 700; font-size: 24px; background: #FFF3A0; box-shadow: 0 3px 6px rgba(43,58,103,0.18); transform: rotate(-4deg)\">drive</span>\n<span style=\"width: 74px; height: 74px; display: flex; align-items: center; justify-content: center; font-family: 'Caveat', cursive; font-weight: 700; font-size: 24px; background: #FFFEFA; box-shadow: 0 3px 6px rgba(43,58,103,0.18); transform: rotate(2deg)\">delay</span>\n<span style=\"width: 74px; height: 74px; display: flex; align-items: center; justify-content: center; font-family: 'Caveat', cursive; font-weight: 700; font-size: 24px; background: #CDF2E0; box-shadow: 0 3px 6px rgba(43,58,103,0.18); transform: rotate(-1deg)\">reverb</span>\n"
+    },
+    {
+      "title": "Keys + presets",
+      "text": "Play from the on-screen keys and shift octaves. Flip through presets with the arrows up top.",
+      "radius": "8px 4px 9px 5px",
+      "tint": "b",
+      "screen": false,
+      "art": "<div style=\"height: 96px; box-sizing: border-box; border: 2px solid var(--line); border-radius: 3px 6px 7px 5px; overflow: hidden; background: #FFFEFA\"><svg width=\"100%\" height=\"100%\" viewBox=\"0 0 280 90\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><path d=\"M28 0 V90 M56 0 V90 M84 0 V90 M112 0 V90 M140 0 V90 M168 0 V90 M196 0 V90 M224 0 V90 M252 0 V90\" fill=\"none\" stroke=\"#2B3A67\" stroke-width=\"2\"></path><rect x=\"84\" y=\"0\" width=\"28\" height=\"90\" fill=\"#FFE15A\"></rect><path d=\"M84 0 V90 M112 0 V90\" fill=\"none\" stroke=\"#2B3A67\" stroke-width=\"2\"></path><rect x=\"18\" y=\"-2\" width=\"20\" height=\"54\" rx=\"3\" fill=\"#2B3A67\"></rect><rect x=\"46\" y=\"-2\" width=\"20\" height=\"54\" rx=\"3\" fill=\"#2B3A67\"></rect><rect x=\"102\" y=\"-2\" width=\"20\" height=\"54\" rx=\"3\" fill=\"#2B3A67\"></rect><rect x=\"130\" y=\"-2\" width=\"20\" height=\"54\" rx=\"3\" fill=\"#FF9EC0\" stroke=\"#2B3A67\" stroke-width=\"2\"></rect><rect x=\"158\" y=\"-2\" width=\"20\" height=\"54\" rx=\"3\" fill=\"#2B3A67\"></rect><rect x=\"214\" y=\"-2\" width=\"20\" height=\"54\" rx=\"3\" fill=\"#2B3A67\"></rect><rect x=\"242\" y=\"-2\" width=\"20\" height=\"54\" rx=\"3\" fill=\"#2B3A67\"></rect></svg></div>"
+    }
+  ],
+  "presets": {
+    "heading": "Start from a preset",
+    "items": [
+      [
+        "Pad",
+        "Cloud Pad",
+        "-1deg"
+      ],
+      [
+        "Bass",
+        "Bubble Bass",
+        "1deg"
+      ],
+      [
+        "Pluck",
+        "Sugar Pluck",
+        "-0.5deg"
+      ],
+      [
+        "Lead",
+        "Moon Lead",
+        "1.2deg"
+      ],
+      [
+        "Keys",
+        "Glass Bells",
+        "-1.2deg"
+      ],
+      [
+        "Bass",
+        "Wobble Sub",
+        "0.6deg"
+      ],
+      [
+        "Pad",
+        "Dream Choir",
+        "-0.8deg"
+      ],
+      [
+        "Pluck",
+        "Pixel Arp",
+        "1deg"
+      ]
+    ]
+  },
+  "buy": {
+    "details": [
+      [
+        "Formats",
+        "{formats}"
+      ],
+      [
+        "Systems",
+        "{systems}"
+      ],
+      [
+        "Sound",
+        "2 oscillators, filter, envelope, LFO, 3 effects"
+      ],
+      [
+        "Presets",
+        "8"
+      ],
+      [
+        "Themes",
+        "light + dark"
+      ],
+      [
+        "Download",
+        "{download}"
+      ]
+    ],
+    "tint": "l",
+    "rotate": "-0.6deg",
+    "tape": {
+      "peach": true,
+      "rotate": "6deg"
+    },
+    "price": "{price}",
+    "note": "One-time price, in USD.",
+    "button": "buy mochi",
+    "alt": "or get the trio for {prices.all}",
+    "foot": "Secure checkout · license key sent to your email",
+    "footIcon": "M6 11 V8 A6 6 0 0 1 18 8 V11 M5 11 H19 V21 H5 Z"
+  },
+  "pair": {
+    "other": "daifuku",
+    "text": "Let daifuku write the chords and melody, export the .mid, and play it back on mochi."
+  }
+}

@@ -1,14 +1,16 @@
 ---
 import { url } from '../lib/url';
-import Sweet from './art/Sweet.astro';
+import type { Product } from '../site';
+import { plugin } from '../lib/plugins';
+import Mascot from './art/Mascot.astro';
 
-// Product page footer card linking to the other plugin.
+// Product page footer card linking to another plugin.
 interface Props {
-  other: 'mochi' | 'daifuku';
+  other: Product;
   text: string;
 }
 const { other, text } = Astro.props;
-const tint = other === 'mochi' ? 'a' : 'b';
+const tint = plugin(other).tint;
 ---
 
 <section aria-labelledby="pair-h" class="wrap" style="padding-top: 32px; padding-bottom: 80px">
@@ -16,7 +18,7 @@ const tint = other === 'mochi' ? 'a' : 'b';
     href={url(`${other}/`)}
     class={`card tint-${tint}`}
     style={`padding: 30px 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 20px 28px; text-decoration: none; color: var(--ink); background: var(--c-${tint}); border-radius: 8px 12px 6px 10px`}>
-    <Sweet kind={other} size={84} style="flex: none" />
+    <Mascot kind={other} size={84} style="flex: none" />
     <div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 6px">
       <h2 id="pair-h" class="hand" style="margin: 0; font-size: 40px; line-height: 1">Pairs well with {other}</h2>
       <p style="margin: 0; font-size: 18px; line-height: 1.45">{text}</p>
