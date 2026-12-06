@@ -4,7 +4,7 @@
   "tag": "formula shaper",
   "lead": "A volume shaper you can draw or write. Sketch a curve with points or type a formula, then let the beat, your MIDI notes or a sidechain kick play it.",
   "titleSize": "clamp(80px, 10vw, 136px)",
-  "heroCta": "Get warabi free",
+  "heroCta": "Buy warabi for {price}",
   "note": {
     "bg": "--n3",
     "radius": "2px 2px 22px 2px",
@@ -197,11 +197,11 @@
       "peach": true,
       "rotate": "6deg"
     },
-    "price": "free",
-    "note": "Free to download.",
-    "button": "download warabi",
-    "alt": null,
-    "foot": "No payment needed · just download and play",
+    "price": "{price}",
+    "note": "Launch price, normally {listPrice}. One-time, in USD.",
+    "button": "buy warabi",
+    "alt": "or get all six for {prices.all}",
+    "foot": "Secure checkout · license key sent to your email",
     "footIcon": "M6 11 V8 A6 6 0 0 1 18 8 V11 M5 11 H19 V21 H5 Z"
   },
   "pair": {

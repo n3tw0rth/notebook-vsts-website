@@ -184,9 +184,9 @@
       "rotate": "6deg"
     },
     "price": "{price}",
-    "note": "One-time price, in USD.",
+    "note": "Launch price, normally {listPrice}. One-time, in USD.",
     "button": "buy mochi",
-    "alt": "or get the trio for {prices.all}",
+    "alt": "or get all six for {prices.all}",
     "foot": "Secure checkout · license key sent to your email",
     "footIcon": "M6 11 V8 A6 6 0 0 1 18 8 V11 M5 11 H19 V21 H5 Z"
   },

@@ -3,6 +3,7 @@ import { fill } from '../lib/fill';
 import type { ProductData } from '../lib/products';
 import { url } from '../lib/url';
 import { site } from '../site';
+import BuyButton from './BuyButton.astro';
 
 // Product page "Take X home": spec list + price card.
 interface Props {
@@ -34,8 +35,9 @@ const f = (t: string) => fill(t, id);
       style={`padding: 30px 28px; display: flex; flex-direction: column; gap: 16px; background: var(--c-${buy.tint}); border-width: 2.5px; border-radius: 10px 6px 9px 7px; box-shadow: 0 6px 0 var(--shadow); transform: rotate(${buy.rotate})`}>
       <span aria-hidden="true" class:list={['tape', { 'tape--peach': buy.tape.peach }]} style={`top: -12px; right: 30px; width: 90px; transform: rotate(${buy.tape.rotate})`}></span>
       <span class="hand" style="font-size: 64px; line-height: 1"><span class="hl">{site.prices[id]}</span></span>
+      {site.listPrices[id] && <s style="font-size: 26px; line-height: 1">{site.listPrices[id]}</s>}
       <p style="margin: 0; font-size: 18px; line-height: 1.45">{f(buy.note)}</p>
-      <a href={site.checkout[id] || '#buy'} class="btn btn--cta btn--block">{f(buy.button)}</a>
+      <BuyButton href={site.checkout[id]} label={f(buy.button)} class="btn btn--cta btn--block" />
       {buy.alt && <a href={url('#bundle')} style="align-self: center; padding: 8px 0; font-size: 18px">{f(buy.alt)}</a>}
       <p style="margin: 0; display: flex; align-items: center; gap: 8px; font-size: 15px; line-height: 1.4">
         <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" style="flex: none"><path d={buy.footIcon} fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="stroke: var(--line)"></path></svg>

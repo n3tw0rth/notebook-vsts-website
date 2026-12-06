@@ -1,6 +1,6 @@
-// Every placeholder on the site lives here. Values in [BRACKETS] still need real content.
+// Every placeholder on the site lives here.
 
-export type Product = 'mochi' | 'daifuku' | 'kinako' | 'dango' | 'konpeito' | 'warabi' | 'tteokbokki' | 'kakigori';
+export type Product = 'mochi' | 'daifuku' | 'mitsu' | 'dango' | 'konpeito' | 'warabi' | 'wasabi' | 'kakigori';
 export type Page = 'home' | Product;
 
 export const site = {
@@ -10,42 +10,49 @@ export const site = {
   company: 'Ceymmetric',
 
   formats: 'VST3',
-  systems: '[macOS / Windows versions]',
-  systemsShort: '[macOS / Windows]',
-  daws: '[DAW LIST]',
-  download: '[SIGNED INSTALLER · SHA-256 CHECKSUM]',
-  latency: '[LATENCY, e.g. low enough to track live?]',
+  systems: 'macOS and Windows',
+  systemsShort: 'macOS and Windows',
+  daws: 'FL Studio',
+  download: 'Installer and checksum not yet available',
+  latency: 'low-latency mode for singing live, or studio mode for smoother tuning',
 
-  // One-time prices in USD.
+  // Launch prices in USD, one-time.
   prices: {
-    mochi: '$5',
-    daifuku: '$10',
-    kinako: '$10',
-    dango: 'free',
-    konpeito: '$5',
-    warabi: 'free',
-    tteokbokki: '$5',
+    mochi: '$10',
+    daifuku: '$19',
+    mitsu: '$15',
+    dango: '$15',
+    konpeito: 'free',
+    warabi: '$10',
+    wasabi: '$12',
     kakigori: 'free',
-    pair: '$12',
-    all: '$20',
+    all: '$49',
   },
+  // Normal prices, shown struck through next to the launch prices. Free plugins have none.
+  listPrices: {
+    mochi: '$15',
+    daifuku: '$29',
+    mitsu: '$24',
+    dango: '$24',
+    warabi: '$15',
+    wasabi: '$19',
+    all: '$69',
+  } as Partial<Record<Product | 'all', string>>,
   savings: {
-    pair: '$3',
-    all: '$5',
+    all: '$32',
   },
 
-  // Checkout URLs. While empty, buy buttons link to the pricing section of the page.
+  // Checkout URLs. While one is empty, its buy buttons show a disabled "coming soon" (BuyButton).
   // For the free plugins these are download links.
   checkout: {
     mochi: '',
     daifuku: '',
-    kinako: '',
+    mitsu: '',
     dango: '',
     konpeito: '',
     warabi: '',
-    tteokbokki: '',
+    wasabi: '',
     kakigori: '',
-    pair: '',
     all: '',
   },
 

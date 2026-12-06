@@ -1,4 +1,5 @@
 ---
+import BuyButton from '../components/BuyButton.astro';
 import Check from '../components/art/Check.astro';
 import HeroArt from '../components/art/HeroArt.astro';
 import Mascot from '../components/art/Mascot.astro';
@@ -26,7 +27,7 @@ const cards: Array<{ kind: Product; sub: string; text: string; features: string[
     tint: 'b', radius: '12px 6px 10px 7px', rotate: '0.6deg', tapePeach: false, tapeRotate: '2deg',
   },
   {
-    kind: 'kinako',
+    kind: 'mitsu',
     sub: 'pitch correction',
     text: 'Pitch correction that shows its work. Gentle tuning for vocals, or full robot when you want it.',
     features: ['Pitch graph: sung vs tuned, last 6 seconds', 'Chromatic, major, minor, dorian, or pick notes', 'Retune speed from natural to robotic', 'Voice ranges, transpose and formant', 'Vibrato on held notes, plus a tuner'],
@@ -54,7 +55,7 @@ const cards: Array<{ kind: Product; sub: string; text: string; features: string[
     tint: 'b', radius: '10px 7px 12px 6px', rotate: '0.4deg', tapePeach: false, tapeRotate: '2deg',
   },
   {
-    kind: 'tteokbokki',
+    kind: 'wasabi',
     sub: 'wobble bass',
     text: 'A spicy wobble bass. Draw the wobble, growl it, dirty it up.',
     features: ['Draw the wobble or write a formula', '16 steps locked to your host', 'Low-pass, notch, comb or talking vowel filter', 'Drive, fold, crush and squash', '6 presets, from Classic wub to Riddim'],
@@ -85,18 +86,17 @@ const faq = [
     q: 'Does daifuku make its own sound?',
     a: 'It previews ideas so you can hear them, then exports chords and melody as a .mid file. Drop that on any instrument, mochi included.',
   },
-  { q: 'Does kinako work on instruments?', a: 'Yes. Set the voice range to instrument so it listens in the right place.' },
+  { q: 'Does mitsu work on instruments?', a: 'Yes. Set the voice range to instrument so it listens in the right place.' },
   { q: 'Can I use my own samples in dango?', a: 'Yes. Drop a sample on any sound, or browse for a file. Each sound can be a sample or the built-in synth.' },
   { q: 'What is a seed in konpeito?', a: 'A number that builds a whole sound. There are over 4 billion of them. Star the ones you like and share any of them as a code.' },
   {
     q: "Is it safe to load someone else's formula?",
-    a: "Yes. Formulas in warabi and tteokbokki only use a short list of maths names and functions, with size limits. Anything else is rejected and the shape falls back to flat, so a preset can't run code.",
+    a: "Yes. Formulas in warabi and wasabi only use a short list of maths names and functions, with size limits. Anything else is rejected and the shape falls back to flat, so a preset can't run code.",
   },
   { q: 'How do I switch to dark mode?', a: 'Tap light / dark in the top-right of any plugin.' },
 ];
-const buy = (k: 'pair' | 'all') => site.checkout[k] || '#bundle';
-// Card button: checkout link when set, else the plugin page's buy box.
-const buyHref = (k: Product) => site.checkout[k] || url(`${k}/#buy`);
+const bundleKinds = cards.filter((c) => !isFree(c.kind)).map((c) => c.kind);
+const bundleList = `${bundleKinds.slice(0, -1).join(', ')} and ${bundleKinds.at(-1)}`;
 ---
 
 <Base title={`${site.name} — sweet little plugins, drawn by hand`} page="home">
@@ -123,7 +123,7 @@ const buyHref = (k: Product) => site.checkout[k] || url(`${k}/#buy`);
     <div class="stack" style="gap: 6px; margin-bottom: 40px">
       <h2 id="plugins-h" class="h-section">Meet the sweets</h2>
       <svg width="240" height="14" viewBox="0 0 240 14" aria-hidden="true"><path d="M3 9 C 40 3, 80 13, 120 7 S 200 4, 237 9" fill="none" stroke-width="4" stroke-linecap="round" style="stroke: var(--hl2)"></path></svg>
-      <p class="text" style="margin-top: 6px">One-time prices, in USD. {freeList} are free.</p>
+      <p class="text" style="margin-top: 6px">Launch prices for a limited time, one-time, in USD. {freeList} are free.</p>
     </div>
     <div class="grid" style="--min: 340px; --gap: 32px">
       {
@@ -151,12 +151,19 @@ const buyHref = (k: Product) => site.checkout[k] || url(`${k}/#buy`);
               ))}
             </ul>
             <div style="margin-top: auto; padding-top: 8px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 20px">
-              <span class="hand" style="font-size: 40px; line-height: 1">
-                {site.prices[c.kind]}
+              <span style="display: flex; align-items: baseline; gap: 8px">
+                <span class="hand" style="font-size: 40px; line-height: 1">
+                  {site.prices[c.kind]}
+                </span>
+                {site.listPrices[c.kind] && <s style="font-size: 18px; line-height: 1">{site.listPrices[c.kind]}</s>}
               </span>
-              <a href={buyHref(c.kind)} class="btn btn--cta btn--sm" style="box-shadow: 0 3px 0 var(--shadow)" aria-label={isFree(c.kind) ? `get ${c.kind} free` : `buy ${c.kind}`}>
-                {isFree(c.kind) ? 'get it free' : 'buy'}
-              </a>
+              <BuyButton
+                href={site.checkout[c.kind]}
+                label={isFree(c.kind) ? 'get it free' : 'buy'}
+                ariaLabel={isFree(c.kind) ? `get ${c.kind} free` : `buy ${c.kind}`}
+                class="btn btn--cta btn--sm"
+                style="box-shadow: 0 3px 0 var(--shadow)"
+              />
               <a href={url(`${c.kind}/`)} class="btn btn--sheet btn--sm">
                 see {c.kind} →
               </a>
@@ -195,40 +202,26 @@ const buyHref = (k: Product) => site.checkout[k] || url(`${k}/#buy`);
   <section id="bundle" aria-labelledby="bundle-h" class="wrap section">
     <div class="stack" style="gap: 6px; margin-bottom: 40px">
       <h2 id="bundle-h" class="h-section">Save with a bundle</h2>
-      <p class="text">Get the plugins that work best together for less.</p>
+      <p class="text">Every paid plugin for less than three of them.</p>
     </div>
-    <div class="grid" style="--min: 400px; --gap: 28px; align-items: stretch">
-      <article class="card" style="padding: 30px; display: flex; flex-direction: column; gap: 14px; background: var(--c-l); border-width: 2.5px; border-radius: 10px 6px 9px 7px; box-shadow: 0 6px 0 var(--shadow); transform: rotate(-0.6deg)">
+    <div class="grid" style="grid-template-columns: minmax(0, 640px); --gap: 28px">
+      <article class="card" style="padding: 32px; display: flex; flex-direction: column; gap: 14px; background: var(--c-l); border-width: 2.5px; border-radius: 10px 6px 9px 7px; box-shadow: 0 6px 0 var(--shadow); transform: rotate(-0.5deg)">
         <span class="tag" style="position: absolute; top: -18px; right: 22px; color: var(--cta-ink); background: var(--cta); transform: rotate(5deg)">save {site.savings.all}</span>
-        <div style="display: flex; align-items: center; gap: 4px">
-          <Mascot kind="mochi" size={44} style="flex: none" />
-          <Mascot kind="daifuku" size={44} style="flex: none" />
-          <Mascot kind="kinako" size={44} style="flex: none" />
+        <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px">
+          {bundleKinds.map((k) => <Mascot kind={k} size={40} style="flex: none" />)}
         </div>
-        <h3 class="hand" style="margin: 0; font-size: 44px; line-height: 1">the trio</h3>
-        <p style="margin: 0; font-size: 17px; line-height: 1.4">Write it in daifuku, play it on mochi, sing it in tune with kinako.</p>
-        <span class="hand" style="font-size: 60px; line-height: 1"><span class="hl">{site.prices.all}</span></span>
+        <h3 class="hand" style="margin: 0; font-size: 44px; line-height: 1">all six</h3>
+        <p style="margin: 0; font-size: 17px; line-height: 1.4">{bundleList}. Every paid plugin in one go.</p>
+        <span style="display: flex; align-items: baseline; gap: 10px">
+          <span class="hand" style="font-size: 60px; line-height: 1"><span class="hl">{site.prices.all}</span></span>
+          <s style="font-size: 22px; line-height: 1">{site.listPrices.all}</s>
+          <span style="font-size: 16px">launch price</span>
+        </span>
         <ul class="price-list">
-          <li>mochi + daifuku + kinako</li>
-          <li>all 24 presets</li>
+          <li>{bundleKinds.length} plugins, light + dark</li>
+          <li>all their presets</li>
         </ul>
-        <a href={buy('all')} class="btn btn--cta btn--block" style="margin-top: auto">buy all three</a>
-      </article>
-
-      <article class="card" style="padding: 30px; display: flex; flex-direction: column; gap: 14px; background: var(--sheet); border-radius: 6px 10px 7px 9px; box-shadow: 0 4px 0 var(--shadow)">
-        <span class="tag" style="position: absolute; top: -18px; right: 22px; transform: rotate(-4deg)">save {site.savings.pair}</span>
-        <div style="display: flex; align-items: center; gap: 4px">
-          <Mascot kind="mochi" size={44} style="flex: none" />
-          <Mascot kind="daifuku" size={44} style="flex: none" />
-        </div>
-        <h3 class="hand" style="margin: 0; font-size: 44px; line-height: 1">mochi + daifuku</h3>
-        <p style="margin: 0; font-size: 17px; line-height: 1.4">Write it in daifuku, play it on mochi.</p>
-        <span class="hand" style="font-size: 60px; line-height: 1">{site.prices.pair}</span>
-        <ul class="price-list">
-          <li>both plugins</li>
-          <li>all 17 presets</li>
-        </ul>
-        <a href={buy('pair')} class="btn btn--soft btn--block" style="margin-top: auto">buy the pair</a>
+        <BuyButton href={site.checkout.all} label="buy all six" class="btn btn--cta btn--block" style="margin-top: auto" />
       </article>
     </div>
     <p class="small" style="margin-top: 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px">

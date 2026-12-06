@@ -1,10 +1,10 @@
 {
-  "id": "kinako",
-  "title": "kinako: pitch correction",
+  "id": "mitsu",
+  "title": "mitsu: pitch correction",
   "tag": "pitch correction",
   "lead": "Pitch correction that shows its work. See what you sang next to what comes out, choose which notes count, and go from natural to full robot with one knob.",
   "titleSize": "clamp(80px, 10vw, 136px)",
-  "heroCta": "Buy kinako for {price}",
+  "heroCta": "Buy mitsu for {price}",
   "note": {
     "bg": "--n1",
     "radius": "2px 2px 22px 2px",
@@ -13,8 +13,8 @@
     "tapeRotate": "-3deg"
   },
   "face": {
-    "viewBox": "0 0 44 44",
-    "inner": "<path d=\"M6 25 C 4 13, 13 5, 23 5 C 34 5, 40 13, 39 24 C 38 34, 30 39, 21 39 C 12 39, 7 33, 6 25 Z\" fill=\"#F2DCA8\" stroke-width=\"1.6\" stroke-linejoin=\"round\" style=\"stroke: var(--line)\"></path><circle cx=\"12\" cy=\"13\" r=\"1.2\" fill=\"#B98A4A\"></circle><circle cx=\"19\" cy=\"9\" r=\"1.1\" fill=\"#B98A4A\"></circle><circle cx=\"27\" cy=\"10\" r=\"1.2\" fill=\"#B98A4A\"></circle><circle cx=\"33\" cy=\"15\" r=\"1.1\" fill=\"#B98A4A\"></circle><circle cx=\"23\" cy=\"14\" r=\"1\" fill=\"#B98A4A\"></circle><ellipse cx=\"12.5\" cy=\"26\" rx=\"2.6\" ry=\"1.5\" fill=\"#FF8FB8\" opacity=\"0.5\"></ellipse><ellipse cx=\"31.5\" cy=\"26\" rx=\"2.6\" ry=\"1.5\" fill=\"#FF8FB8\" opacity=\"0.5\"></ellipse><circle cx=\"16\" cy=\"21\" r=\"2.2\" fill=\"#2B3A67\"></circle><circle cx=\"28\" cy=\"21\" r=\"2.2\" fill=\"#2B3A67\"></circle><path d=\"M18.5 26.5 Q 22 29.5 25.5 26.5\" fill=\"none\" stroke=\"#2B3A67\" stroke-width=\"1.6\" stroke-linecap=\"round\"></path>"
+    "viewBox": "0 0 46 44",
+    "inner": "<path d=\"M30.5 1.5 L21 15\" fill=\"none\" stroke-width=\"2.4\" stroke-linecap=\"round\" style=\"stroke: var(--line)\"></path><ellipse cx=\"32.5\" cy=\"4\" rx=\"5.5\" ry=\"3.6\" transform=\"rotate(-34 32.5 4)\" fill=\"#E8A93A\" stroke-width=\"2\" style=\"stroke: var(--line)\"></ellipse><path d=\"M8 18 Q6 41 23 41.5 Q40 41 38 18 Z\" fill=\"#FFC94D\" stroke-width=\"2.2\" stroke-linejoin=\"round\" style=\"stroke: var(--line)\"></path><path d=\"M6 14 H40 Q41.5 18.5 38 19.5 L33 19.5 Q33 28 30.5 28 Q28 28 28 19.5 L18.5 19.5 Q18.5 25 16.3 25 Q14 25 14 19.5 L8 19.5 Q4.5 18.5 6 14 Z\" fill=\"#E8A93A\" stroke-width=\"2.2\" stroke-linejoin=\"round\" style=\"stroke: var(--line)\"></path><path d=\"M11 25 Q10.5 32 13 36\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"2.4\" stroke-linecap=\"round\" opacity=\"0.65\"></path><circle cx=\"18.5\" cy=\"31\" r=\"1.9\" fill=\"#2B3A67\"></circle><circle cx=\"27.5\" cy=\"31\" r=\"1.9\" fill=\"#2B3A67\"></circle><path d=\"M20 35 Q23 37.6 26 35\" fill=\"none\" stroke=\"#2B3A67\" stroke-width=\"1.8\" stroke-linecap=\"round\"></path>"
   },
   "inside": [
     [
@@ -80,7 +80,7 @@
     },
     {
       "title": "Voice",
-      "text": "Pick soprano, alto / tenor, low male or instrument so kinako listens in the right range. Transpose, fine-tune and shift formant.",
+      "text": "Pick soprano, alto / tenor, low male or instrument so mitsu listens in the right range. Transpose, fine-tune and shift formant.",
       "radius": "5px 9px 4px 8px",
       "tint": "a",
       "screenRadius": "3px 6px 4px 5px",
@@ -179,14 +179,14 @@
       "rotate": "6deg"
     },
     "price": "{price}",
-    "note": "One-time price, in USD.",
-    "button": "buy kinako",
-    "alt": "or get the trio for {prices.all}",
+    "note": "Launch price, normally {listPrice}. One-time, in USD.",
+    "button": "buy mitsu",
+    "alt": "or get all six for {prices.all}",
     "foot": "Secure checkout · license key sent to your email",
     "footIcon": "M6 11 V8 A6 6 0 0 1 18 8 V11 M5 11 H19 V21 H5 Z"
   },
   "pair": {
     "other": "daifuku",
-    "text": "Let daifuku write the melody, sing it, then let kinako keep it in tune."
+    "text": "Let daifuku write the melody, sing it, then let mitsu keep it in tune."
   }
 }

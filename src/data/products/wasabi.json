@@ -1,10 +1,10 @@
 {
-  "id": "tteokbokki",
-  "title": "tteokbokki: wobble bass",
+  "id": "wasabi",
+  "title": "wasabi: wobble bass",
   "tag": "wobble bass",
   "lead": "A spicy wobble bass. Draw the wobble or write it as a formula, push it through a growl filter and a dirt stack, then hold a note and let it chew.",
-  "titleSize": "clamp(56px, 6vw, 88px)",
-  "heroCta": "Buy tteokbokki for {price}",
+  "titleSize": "clamp(80px, 10vw, 136px)",
+  "heroCta": "Buy wasabi for {price}",
   "note": {
     "bg": "--n2",
     "radius": "2px 2px 22px 2px",
@@ -14,7 +14,7 @@
   },
   "face": {
     "viewBox": "0 0 48 46",
-    "inner": "<path d=\"M14 9 Q12 5 15 3 M24 8 Q22 4 25 1.5 M34 9 Q32 5 35 3\" fill=\"none\" stroke=\"#FF8A65\" stroke-width=\"2\" stroke-linecap=\"round\"></path><path d=\"M3 22 H45 Q44 40 24 42 Q4 40 3 22 Z\" fill=\"#FFFDF6\" stroke-width=\"2\" stroke-linejoin=\"round\" style=\"stroke: var(--line)\"></path><path d=\"M5 22 H43 Q42.5 27 40 30 Q24 33 8 30 Q5.5 27 5 22 Z\" fill=\"#FF6F5E\"></path><rect x=\"9\" y=\"14\" width=\"15\" height=\"7\" rx=\"3.5\" transform=\"rotate(-14 16 17)\" fill=\"#FFF3E0\" stroke-width=\"1.8\" style=\"stroke: var(--line)\"></rect><rect x=\"22\" y=\"12\" width=\"15\" height=\"7\" rx=\"3.5\" transform=\"rotate(10 29 15)\" fill=\"#FFF3E0\" stroke-width=\"1.8\" style=\"stroke: var(--line)\"></rect><rect x=\"15\" y=\"18\" width=\"15\" height=\"7\" rx=\"3.5\" fill=\"#FFF3E0\" stroke-width=\"1.8\" style=\"stroke: var(--line)\"></rect><circle cx=\"20\" cy=\"33.5\" r=\"1.3\" fill=\"#2B3A67\"></circle><circle cx=\"28\" cy=\"33.5\" r=\"1.3\" fill=\"#2B3A67\"></circle><path d=\"M21.5 36.5 Q24 38.3 26.5 36.5\" fill=\"none\" stroke=\"#2B3A67\" stroke-width=\"1.5\" stroke-linecap=\"round\"></path><path d=\"M3 22 H45\" fill=\"none\" stroke-width=\"2\" stroke-linecap=\"round\" style=\"stroke: var(--line)\"></path>"
+    "inner": "<path d=\"M41 9 Q39 6 41 3 M45 15 Q43 12 45 9\" fill=\"none\" stroke=\"#FF8A65\" stroke-width=\"2\" stroke-linecap=\"round\"></path><path d=\"M6 38 Q3 30 11 28 Q9 20 17 18 Q17 10 24 9 Q30 8 30.5 13.5 Q37.5 14 37 21.5 Q44 23.5 41.5 31 Q45 40 34.5 41 H11.5 Q6 41 6 38 Z\" fill=\"#A6D86E\" stroke-width=\"2.3\" stroke-linejoin=\"round\" style=\"stroke: var(--line)\"></path><path d=\"M24 9 Q26.5 3 31.5 3.5\" fill=\"none\" stroke-width=\"2.2\" stroke-linecap=\"round\" style=\"stroke: var(--line)\"></path><path d=\"M12.5 33 Q14 26.5 20 24.5\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"2.4\" stroke-linecap=\"round\" opacity=\"0.6\"></path><path d=\"M17 28.5 L21.5 30 M31.5 28.5 L27 30\" fill=\"none\" stroke=\"#2B3A67\" stroke-width=\"1.7\" stroke-linecap=\"round\"></path><circle cx=\"20\" cy=\"32.5\" r=\"1.8\" fill=\"#2B3A67\"></circle><circle cx=\"28.5\" cy=\"32.5\" r=\"1.8\" fill=\"#2B3A67\"></circle><path d=\"M21.5 36 Q24.3 38.4 27 36 Z\" fill=\"#2B3A67\" stroke=\"#2B3A67\" stroke-width=\"1.4\" stroke-linejoin=\"round\"></path>"
   },
   "inside": [
     [
@@ -178,9 +178,9 @@
       "rotate": "6deg"
     },
     "price": "{price}",
-    "note": "One-time price, in USD.",
-    "button": "buy tteokbokki",
-    "alt": null,
+    "note": "Launch price, normally {listPrice}. One-time, in USD.",
+    "button": "buy wasabi",
+    "alt": "or get all six for {prices.all}",
     "foot": "Secure checkout · license key sent to your email",
     "footIcon": "M6 11 V8 A6 6 0 0 1 18 8 V11 M5 11 H19 V21 H5 Z"
   },

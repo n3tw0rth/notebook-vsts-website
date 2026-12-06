@@ -1,0 +1,25 @@
+---
+// A buy / get button. Until the plugin has a checkout link it is a disabled
+// "coming soon" button, as in the design.
+interface Props {
+  /** Checkout or download URL from `site.checkout`. Empty: not on sale yet. */
+  href: string;
+  label: string;
+  class: string;
+  style?: string;
+  ariaLabel?: string;
+}
+const { href, label, class: cls, style, ariaLabel } = Astro.props;
+---
+
+{
+  href ? (
+    <a href={href} class={cls} style={style} aria-label={ariaLabel}>
+      {label}
+    </a>
+  ) : (
+    <button type="button" disabled title="Not on sale yet" class={cls} style={style}>
+      coming soon
+    </button>
+  )
+}

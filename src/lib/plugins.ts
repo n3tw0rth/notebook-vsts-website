@@ -5,16 +5,16 @@ import mochiLight from '../assets/shots/mochi-light.png';
 import mochiDark from '../assets/shots/mochi-dark.png';
 import daifukuLight from '../assets/shots/daifuku-light.png';
 import daifukuDark from '../assets/shots/daifuku-dark.png';
-import kinakoLight from '../assets/shots/kinako-light.png';
-import kinakoDark from '../assets/shots/kinako-dark.png';
+import mitsuLight from '../assets/shots/mitsu-light.png';
+import mitsuDark from '../assets/shots/mitsu-dark.png';
 import dangoLight from '../assets/shots/dango-light.png';
 import dangoDark from '../assets/shots/dango-dark.png';
 import konpeitoLight from '../assets/shots/konpeito-light.png';
 import konpeitoDark from '../assets/shots/konpeito-dark.png';
 import warabiLight from '../assets/shots/warabi-light.png';
 import warabiDark from '../assets/shots/warabi-dark.png';
-import tteokbokkiLight from '../assets/shots/tteokbokki-light.png';
-import tteokbokkiDark from '../assets/shots/tteokbokki-dark.png';
+import wasabiLight from '../assets/shots/wasabi-light.png';
+import wasabiDark from '../assets/shots/wasabi-dark.png';
 import kakigoriLight from '../assets/shots/kakigori-light.png';
 import kakigoriDark from '../assets/shots/kakigori-dark.png';
 import type { Product } from '../site';
@@ -53,13 +53,13 @@ export const PLUGINS: Plugin[] = [
     shot: { light: daifukuLight, dark: daifukuDark },
   },
   {
-    id: 'kinako',
+    id: 'mitsu',
     tint: 'l',
     sub: 'pitch correction',
-    fill: '#F2DCA8',
+    fill: '#FFC94D',
     hint: 'Pitch graph · key & notes · tuning · voice · vibrato · tuner',
-    alt: 'The kinako interface: pitch graph, key and notes, tuning, voice, vibrato and tuner',
-    shot: { light: kinakoLight, dark: kinakoDark },
+    alt: 'The mitsu interface: pitch graph, key and notes, tuning, voice, vibrato and tuner',
+    shot: { light: mitsuLight, dark: mitsuDark },
   },
   {
     id: 'dango',
@@ -89,13 +89,13 @@ export const PLUGINS: Plugin[] = [
     shot: { light: warabiLight, dark: warabiDark },
   },
   {
-    id: 'tteokbokki',
+    id: 'wasabi',
     tint: 'a',
     sub: 'wobble bass',
-    fill: '#FF6F5E',
+    fill: '#A6D86E',
     hint: 'Wobble · source · growl filter · dirt stack · sub · pitch · keys',
-    alt: 'The tteokbokki interface: wobble shape, source, growl filter, dirt stack, sub, pitch and keyboard',
-    shot: { light: tteokbokkiLight, dark: tteokbokkiDark },
+    alt: 'The wasabi interface: wobble shape, source, growl filter, dirt stack, sub, pitch and keyboard',
+    shot: { light: wasabiLight, dark: wasabiDark },
   },
   {
     id: 'kakigori',

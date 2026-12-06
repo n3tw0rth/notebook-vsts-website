@@ -4,7 +4,7 @@
   "tag": "seed synth",
   "lead": "Every number is a sound. Roll a seed and konpeito builds a whole patch from it. Mutate the ones you like, blend two together, and star your favourites.",
   "titleSize": "clamp(80px, 10vw, 136px)",
-  "heroCta": "Buy konpeito for {price}",
+  "heroCta": "Get konpeito free",
   "note": {
     "bg": "--n1",
     "radius": "2px 2px 22px 2px",
@@ -142,11 +142,11 @@
       "peach": true,
       "rotate": "6deg"
     },
-    "price": "{price}",
-    "note": "One-time price, in USD.",
-    "button": "buy konpeito",
+    "price": "free",
+    "note": "Free to download.",
+    "button": "download konpeito",
     "alt": null,
-    "foot": "Secure checkout · license key sent to your email",
+    "foot": "No payment needed · just download and play",
     "footIcon": "M6 11 V8 A6 6 0 0 1 18 8 V11 M5 11 H19 V21 H5 Z"
   },
   "pair": {

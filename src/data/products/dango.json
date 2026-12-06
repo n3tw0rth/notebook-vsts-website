@@ -4,7 +4,7 @@
   "tag": "drum machine",
   "lead": "A 16-step drum machine with eight sounds, four patterns and a groove section. Use the built-in synth drums or drop in your own samples.",
   "titleSize": "clamp(80px, 10vw, 136px)",
-  "heroCta": "Get dango free",
+  "heroCta": "Buy dango for {price}",
   "note": {
     "bg": "--n2",
     "radius": "2px 2px 22px 2px",
@@ -151,7 +151,7 @@
       ],
       [
         "Samples",
-        "[SUPPORTED FILE TYPES]"
+        "most common audio files"
       ],
       [
         "Kits",
@@ -172,11 +172,11 @@
       "peach": true,
       "rotate": "6deg"
     },
-    "price": "free",
-    "note": "Free to download.",
-    "button": "download dango",
-    "alt": null,
-    "foot": "No payment needed · just download and play",
+    "price": "{price}",
+    "note": "Launch price, normally {listPrice}. One-time, in USD.",
+    "button": "buy dango",
+    "alt": "or get all six for {prices.all}",
+    "foot": "Secure checkout · license key sent to your email",
     "footIcon": "M6 11 V8 A6 6 0 0 1 18 8 V11 M5 11 H19 V21 H5 Z"
   },
   "pair": {

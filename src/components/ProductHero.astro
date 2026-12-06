@@ -2,6 +2,7 @@
 import { url } from '../lib/url';
 import type { Product } from '../site';
 import Mascot from './art/Mascot.astro';
+import BuyButton from './BuyButton.astro';
 
 // Product page hero: mascot + name on the left, a "what's inside" sticky note on the right.
 interface Props {
@@ -11,6 +12,7 @@ interface Props {
   face: { viewBox: string; inner: string };
   tag: string;
   lead: string;
+  /** Checkout URL; empty shows "coming soon". */
   buyHref: string;
   buyLabel: string;
   inside: Array<[string, string]>;
@@ -32,7 +34,7 @@ const { kind, face, tag, lead, buyHref, buyLabel, inside, note, titleSize } = As
     </div>
     <p class="lead">{lead}</p>
     <div style="display: flex; flex-wrap: wrap; gap: 14px">
-      <a href={buyHref} class="btn btn--cta" style="padding: 0 26px">{buyLabel}</a>
+      <BuyButton href={buyHref} label={buyLabel} class="btn btn--cta" style="padding: 0 26px" />
       <a href="#look" class="btn btn--soft">
         <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12 C 5 6, 9 4, 12 4 C 15 4, 19 6, 22 12 C 19 18, 15 20, 12 20 C 9 20, 5 18, 2 12 Z M15 12 A3 3 0 1 1 9 12 A3 3 0 1 1 15 12 Z" fill="none" stroke-width="2.2" stroke-linejoin="round" style="stroke: var(--line)"></path></svg>
         Peek inside
